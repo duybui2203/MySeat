@@ -12,7 +12,7 @@ public class SplashLoading : MonoBehaviour
     
     [Header("Settings")]
     public float loadingTime = 2f; // Thời gian chạy (2 giây)
-    public string nextSceneName = "MainMenuScene"; // Tên scene tiếp theo
+    public string nextSceneName = "HomeScene"; // Tên scene tiếp theo
 
     void Start()
     {
@@ -32,6 +32,11 @@ public class SplashLoading : MonoBehaviour
     {
         float timer = 0f;
         string originalText = "Your journey begins soon"; // Nội dung gốc
+
+        // BẮT ĐẦU TẢI NGẦM MÀN HOME TỪ SỚM:
+        // Động tác này dời toàn bộ sự giật lag lúc load sang chạy ngầm phía sau thanh Loading
+        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(nextSceneName);
+        asyncLoad.allowSceneActivation = false; // Chốt khóa: Tải xong 100% vẫn không được phép sang màn mới
 
         // Chạy vòng lặp trong đúng 2 giây
         while (timer < loadingTime)
@@ -77,6 +82,15 @@ public class SplashLoading : MonoBehaviour
         }
 
         Debug.Log("Loading xong 100%! Chuẩn bị chuyển cảnh...");
-        // SceneManager.LoadScene(nextSceneName);
+        
+        // Kéo bức màn đen che lại trước khi chuyển
+        if (SceneTransitionManager.Instance != null)
+        {
+            yield return StartCoroutine(SceneTransitionManager.Instance.CoverScreen());
+        }
+
+        // Bức màn đã che kín bưng -> Mở khóa cho HomeScene lập tức hiện ra
+        // Vì đã tải ngầm xong xuôi từ nãy, thao tác này diễn ra trong nháy mắt, KHÔNG HỀ CÓ SỰ KHỰNG LẠI (Freeze)
+        asyncLoad.allowSceneActivation = true;
     }
 }

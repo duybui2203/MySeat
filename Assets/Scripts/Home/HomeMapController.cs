@@ -2,17 +2,23 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 
-[DefaultExecutionOrder(100)] // Chạy SAU ScrollRect của Unity để đè lại vị trí
 public class HomeMapController : MonoBehaviour
 {
     public GameObject seatPrefab;
     public Transform contentContainer;
     public ScrollRect scrollRect;
 
-    void Start()
+    IEnumerator Start()
     {
-        // Chạy thuật toán đẻ map ngay lập tức (không đợi qua frame) để chống giật hình (flicker)
         BuildMap();
+
+        yield return null;
+        yield return null;
+
+        if (scrollRect != null)
+        {
+            scrollRect.verticalNormalizedPosition = 0f;
+        }
     }
 
     void BuildMap()
@@ -60,24 +66,5 @@ public class HomeMapController : MonoBehaviour
         {
             layout.padding.top = -Mathf.RoundToInt(hiddenPadding);
         }
-        
-        // BẮT BUỘC ÉP UNITY TÍNH TOÁN LẠI CHIỀU CAO CỦA CONTENT NGAY LẬP TỨC
-        RectTransform contentRect = contentContainer.GetComponent<RectTransform>();
-        LayoutRebuilder.ForceRebuildLayoutImmediate(contentRect);
-        Canvas.ForceUpdateCanvases(); // Bắt buộc ScrollRect phải nhận diện được chiều cao mới
-
-        // 7. TỰ ÉP VỊ TRÍ CUỘN XUỐNG ĐÁY BẰNG TỌA ĐỘ THỰC TẾ (Không dùng verticalNormalizedPosition vì dễ bị bug)
-        if (scrollRect.viewport != null)
-        {
-            float contentHeight = contentRect.rect.height;
-            float viewportH = scrollRect.viewport.rect.height;
-            float targetY = Mathf.Max(0, contentHeight - viewportH);
-            Vector2 pos = contentRect.anchoredPosition;
-            pos.y = targetY;
-            contentRect.anchoredPosition = pos;
-            
-            Debug.Log($"[HomeMapController] BuildMap DONE -> requiredSeats: {requiredSeats}, cHeight: {contentHeight}, vHeight: {viewportH}, targetY: {targetY}, pos.y set to: {contentRect.anchoredPosition.y}");
-        }
-        scrollRect.verticalNormalizedPosition = 0f;
     }
 }

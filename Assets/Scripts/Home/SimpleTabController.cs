@@ -11,7 +11,6 @@ public class TabItem
     public RectTransform iconToMove;    // Icon (Đẩy lên/Kéo xuống)
 }
 
-[DefaultExecutionOrder(-50)] // Chạy trước tất cả mọi người nhưng PHẢI SAU CanvasScaler (CanvasScaler chạy ở Awake/OnEnable)
 public class SimpleTabController : MonoBehaviour
 {
     public List<TabItem> tabs;
@@ -26,7 +25,7 @@ public class SimpleTabController : MonoBehaviour
 
     private Coroutine animCoroutine;
 
-    void Start()
+    IEnumerator Start()
     {
         for (int i = 0; i < tabs.Count; i++)
         {
@@ -37,31 +36,29 @@ public class SimpleTabController : MonoBehaviour
             }
         }
         
-        // Ép Unity xếp hàng Horizontal Layout Group NGAY LẬP TỨC (Không cần chờ 1 frame)
-        if (tabs.Count > 0 && tabs[0].tabButton != null)
-        {
-            RectTransform parentRect = tabs[0].tabButton.transform.parent.GetComponent<RectTransform>();
-            if (parentRect != null)
-            {
-                LayoutRebuilder.ForceRebuildLayoutImmediate(parentRect);
-            }
-        }
-        
-        // Link ViewPager
+        // Cấu hình ViewPager
         if (viewPager != null)
         {
             viewPager.Setup(tabs.Count, defaultTabIndex);
-            // Lắng nghe sự kiện khi người dùng vuốt chuyển trang
             viewPager.OnPageChanged = (pageIndex) => 
             {
-                // Chỉ chạy animation các icon ở Bottom Nav, không gọi ngược lại ViewPager
                 if (animCoroutine != null) StopCoroutine(animCoroutine);
                 animCoroutine = StartCoroutine(AnimateBottomNavOnly(pageIndex));
             };
         }
-        else
+        
+        // ĐỢI 2 FRAME: Nhường cho Unity tính toán kích thước UI (Không ép buộc nữa)
+        yield return null; 
+        yield return null; 
+
+        // Set Tab mặc định
+        if (viewPager != null) viewPager.SetPageInstant(defaultTabIndex);
+        else InstantSetTab(defaultTabIndex);
+
+        // KHI UI ĐÃ CHUẨN XÁC -> MỞ MÀN ĐEN RA LỘ DIỆN
+        if (SceneTransitionManager.Instance != null)
         {
-            InstantSetTab(defaultTabIndex);
+            yield return StartCoroutine(SceneTransitionManager.Instance.RevealScreen());
         }
     }
 

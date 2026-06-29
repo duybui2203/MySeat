@@ -1,0 +1,1716 @@
+fileFormatVersion: 2
+guid: 5510155d9b4634d45bdb84e8428b9c7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8589775135002141433
+    second: Duck_Char_0
+  - first:
+      213: -7831233194671711982
+    second: Duck_Char_1
+  - first:
+      213: 81625659116885430
+    second: Duck_Char_2
+  - first:
+      213: -1777094511806067381
+    second: Duck_Char_3
+  - first:
+      213: -3422061083009407687
+    second: Duck_Char_4
+  - first:
+      213: -3234448084115379626
+    second: Duck_Char_5
+  - first:
+      213: -4376236981577712906
+    second: Duck_Char_6
+  - first:
+      213: 6153291952172836628
+    second: Duck_Char_7
+  - first:
+      213: -490790896466229239
+    second: Duck_Char_8
+  - first:
+      213: -3416001087974678595
+    second: Duck_Char_9
+  - first:
+      213: 979767334129136675
+    second: Duck_Char_10
+  - first:
+      213: 5136482709207240240
+    second: Duck_Char_11
+  - first:
+      213: -6539343836499505169
+    second: Duck_Char_12
+  - first:
+      213: 7631722412860083330
+    second: Duck_Char_13
+  - first:
+      213: -5506761307266538976
+    second: Duck_Char_14
+  - first:
+      213: -5756776066307753261
+    second: Duck_Char_15
+  - first:
+      213: 7487476404812943888
+    second: Duck_Char_16
+  - first:
+      213: 1859547541319888833
+    second: Duck_Char_17
+  - first:
+      213: -7312375819033508402
+    second: Duck_Char_18
+  - first:
+      213: -2775163684794428446
+    second: Duck_Char_19
+  - first:
+      213: -3758840827595069251
+    second: Duck_Char_20
+  - first:
+      213: 7730650107892841763
+    second: Duck_Char_21
+  - first:
+      213: 6774292524136287887
+    second: Duck_Char_22
+  - first:
+      213: 7062251060929866604
+    second: Duck_Char_23
+  - first:
+      213: 4526950212232421504
+    second: Duck_Char_24
+  - first:
+      213: 7612400018042446699
+    second: Duck_Char_25
+  - first:
+      213: -6738079393125983176
+    second: Duck_Char_26
+  - first:
+      213: -4826906458931584788
+    second: Duck_Char_27
+  - first:
+      213: -3511055394352890651
+    second: Duck_Char_28
+  - first:
+      213: 4032428811580525005
+    second: Duck_Char_29
+  - first:
+      213: 2190784616598697127
+    second: Duck_Char_30
+  - first:
+      213: -3577311524509990442
+    second: Duck_Char_31
+  - first:
+      213: 2955271396421622061
+    second: Duck_Char_32
+  - first:
+      213: -476520767178138190
+    second: Duck_Char_33
+  - first:
+      213: -5845076182819142313
+    second: Duck_Char_34
+  - first:
+      213: 2807209568511011718
+    second: Duck_Char_35
+  - first:
+      213: 5163912624689335856
+    second: Duck_Char_36
+  - first:
+      213: 2691673470187151060
+    second: Duck_Char_37
+  - first:
+      213: 3903946345025699009
+    second: Duck_Char_38
+  - first:
+      213: 9151557063404352779
+    second: Duck_Char_39
+  - first:
+      213: -1059306388874985299
+    second: Duck_Char_40
+  - first:
+      213: -6740671359965440723
+    second: Duck_Char_41
+  - first:
+      213: 7847887514213716872
+    second: Duck_Char_42
+  - first:
+      213: -8425631588016983505
+    second: Duck_Char_43
+  - first:
+      213: -7704618912206651354
+    second: Duck_Char_44
+  - first:
+      213: 1119109933294515952
+    second: Duck_Char_45
+  - first:
+      213: 7281949867961518715
+    second: Duck_Char_46
+  - first:
+      213: 534164841661585026
+    second: Duck_Char_47
+  - first:
+      213: -8208898590851469098
+    second: Duck_Char_48
+  - first:
+      213: 2409103575630116466
+    second: Duck_Char_49
+  - first:
+      213: 3011144861922088907
+    second: Duck_Char_50
+  - first:
+      213: 7126808201232791117
+    second: Duck_Char_51
+  - first:
+      213: -1305678036661059980
+    second: Duck_Char_52
+  - first:
+      213: 1544224981573730835
+    second: Duck_Char_53
+  - first:
+      213: 6091700239371360203
+    second: Duck_Char_54
+  - first:
+      213: -4896467685304105355
+    second: Duck_Char_55
+  - first:
+      213: 5298874644840078945
+    second: Duck_Char_56
+  - first:
+      213: -1443531767928962372
+    second: Duck_Char_57
+  - first:
+      213: -6778029308532565929
+    second: Duck_Char_58
+  - first:
+      213: 928230567757825164
+    second: Duck_Char_59
+  - first:
+      213: -9220308393817458639
+    second: Duck_Char_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Duck_Char_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 150
+        width: 130
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2294689f2053770800000000000000
+      internalID: 8589775135002141433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 150
+        width: 130
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219585ea6eed15390800000000000000
+      internalID: -7831233194671711982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_2
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 148
+        width: 130
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b51830ca1ef12100800000000000000
+      internalID: 81625659116885430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_3
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 132
+        width: 118
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dc08bf4fd7657e0800000000000000
+      internalID: -1777094511806067381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_4
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 245
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935298b63956280d0800000000000000
+      internalID: -3422061083009407687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_5
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 245
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a2cd5ba9eec13d0800000000000000
+      internalID: -3234448084115379626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 218
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faf12cc6ab7443c0800000000000000
+      internalID: -4376236981577712906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_7
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 210
+        width: 39
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4172880dd62e46550800000000000000
+      internalID: 6153291952172836628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 227
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908822da74c5039f0800000000000000
+      internalID: -490790896466229239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_9
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 236
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfdbe6fb1de790d0800000000000000
+      internalID: -3416001087974678595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_10
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 246
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3247c490335d89d00800000000000000
+      internalID: 979767334129136675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_11
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 132
+        width: 33
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ecb3d4fc3784740800000000000000
+      internalID: 5136482709207240240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_12
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 217
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef8e497d659f35a0800000000000000
+      internalID: -6539343836499505169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_13
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 201
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c89e2991359e960800000000000000
+      internalID: 7631722412860083330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_14
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 228
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022238164cd0493b0800000000000000
+      internalID: -5506761307266538976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_15
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 232
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da714c1ba2db10b0800000000000000
+      internalID: -5756776066307753261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_16
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 183
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0129efcae1cd8e760800000000000000
+      internalID: 7487476404812943888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_17
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 175
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfa253f2a07ec910800000000000000
+      internalID: 1859547541319888833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_18
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 175
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec50a5a6fe8358a90800000000000000
+      internalID: -7312375819033508402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 177
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e393460553ac79d0800000000000000
+      internalID: -2775163684794428446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_20
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 201
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8e5f7be2ae5dbc0800000000000000
+      internalID: -3758840827595069251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_21
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 197
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db9cb7059c84b60800000000000000
+      internalID: 7730650107892841763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_22
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 191
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e4ab1b82f130e50800000000000000
+      internalID: 6774292524136287887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_23
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 179
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ba9592ce7220260800000000000000
+      internalID: 7062251060929866604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_24
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 163
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0802ef3bb35f2de30800000000000000
+      internalID: 4526950212232421504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_25
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 182
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63e893fb7da4a960800000000000000
+      internalID: 7612400018042446699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_26
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 162
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c9858ed788d72a0800000000000000
+      internalID: -6738079393125983176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_27
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 148
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0285f4622630db0800000000000000
+      internalID: -4826906458931584788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 115
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec70e0a8b9364fc0800000000000000
+      internalID: -3511055394352890651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_29
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 2
+        width: 115
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9ce40b3a016f730800000000000000
+      internalID: 4032428811580525005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_30
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 148
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a471c3600b376e10800000000000000
+      internalID: 2190784616598697127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_31
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 132
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1cba23f16da5ec0800000000000000
+      internalID: -3577311524509990442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_32
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 131
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2955966dab330920800000000000000
+      internalID: 2955271396421622061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_33
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 131
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd104013ee0369f0800000000000000
+      internalID: -476520767178138190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_34
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 130
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75508f52e2e12eea0800000000000000
+      internalID: -5845076182819142313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_35
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 111
+        width: 61
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b2d25ba3635f620800000000000000
+      internalID: 2807209568511011718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_36
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1
+        width: 115
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e43cd2c27e9a740800000000000000
+      internalID: 5163912624689335856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_37
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 131
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de19d192ceba5520800000000000000
+      internalID: 2691673470187151060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_38
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 132
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccf07d448a9d2630800000000000000
+      internalID: 3903946345025699009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_39
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 109
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05fee189acd00f70800000000000000
+      internalID: 9151557063404352779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_40
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 2
+        width: 118
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da00ec6a3769c41f0800000000000000
+      internalID: -1059306388874985299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_41
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 2
+        width: 118
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d255c999c135472a0800000000000000
+      internalID: -6740671359965440723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_42
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 88
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8839ee14d1c49ec60800000000000000
+      internalID: 7847887514213716872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_43
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 84
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22ffeb26b4221b80800000000000000
+      internalID: -8425631588016983505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 58
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6208a209be1b31590800000000000000
+      internalID: -7704618912206651354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_45
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 70
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f671a61e80e78f00800000000000000
+      internalID: 1119109933294515952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_46
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 53
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a8c00d2deae0560800000000000000
+      internalID: 7281949867961518715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_47
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 46
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286ddb6e71cb96700800000000000000
+      internalID: 534164841661585026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_48
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 2
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0f7176932241e80800000000000000
+      internalID: -8208898590851469098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_49
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 48
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2767e8420fade6120800000000000000
+      internalID: 2409103575630116466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_50
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 38
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7db165c4cb9c920800000000000000
+      internalID: 3011144861922088907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_51
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 42
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4632d0bc4287e260800000000000000
+      internalID: 7126808201232791117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_52
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 46
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47eb9c15ebc41ede0800000000000000
+      internalID: -1305678036661059980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_53
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3128cf760703e6510800000000000000
+      internalID: 1544224981573730835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_54
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 2
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc754eda7111a8450800000000000000
+      internalID: 6091700239371360203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_55
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 2
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576054335904c0cb0800000000000000
+      internalID: -4896467685304105355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_56
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 20
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e54033a62698940800000000000000
+      internalID: 5298874644840078945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_57
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 20
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb24a96518b87fbe0800000000000000
+      internalID: -1443531767928962372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_58
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 2
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758dab3614a9fe1a0800000000000000
+      internalID: -6778029308532565929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_59
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 2
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c844ddc88ccb1ec00800000000000000
+      internalID: 928230567757825164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Duck_Char_60
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13835fafd52ea0080800000000000000
+      internalID: -9220308393817458639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Duck_Char_0: 8589775135002141433
+      Duck_Char_1: -7831233194671711982
+      Duck_Char_10: 979767334129136675
+      Duck_Char_11: 5136482709207240240
+      Duck_Char_12: -6539343836499505169
+      Duck_Char_13: 7631722412860083330
+      Duck_Char_14: -5506761307266538976
+      Duck_Char_15: -5756776066307753261
+      Duck_Char_16: 7487476404812943888
+      Duck_Char_17: 1859547541319888833
+      Duck_Char_18: -7312375819033508402
+      Duck_Char_19: -2775163684794428446
+      Duck_Char_2: 81625659116885430
+      Duck_Char_20: -3758840827595069251
+      Duck_Char_21: 7730650107892841763
+      Duck_Char_22: 6774292524136287887
+      Duck_Char_23: 7062251060929866604
+      Duck_Char_24: 4526950212232421504
+      Duck_Char_25: 7612400018042446699
+      Duck_Char_26: -6738079393125983176
+      Duck_Char_27: -4826906458931584788
+      Duck_Char_28: -3511055394352890651
+      Duck_Char_29: 4032428811580525005
+      Duck_Char_3: -1777094511806067381
+      Duck_Char_30: 2190784616598697127
+      Duck_Char_31: -3577311524509990442
+      Duck_Char_32: 2955271396421622061
+      Duck_Char_33: -476520767178138190
+      Duck_Char_34: -5845076182819142313
+      Duck_Char_35: 2807209568511011718
+      Duck_Char_36: 5163912624689335856
+      Duck_Char_37: 2691673470187151060
+      Duck_Char_38: 3903946345025699009
+      Duck_Char_39: 9151557063404352779
+      Duck_Char_4: -3422061083009407687
+      Duck_Char_40: -1059306388874985299
+      Duck_Char_41: -6740671359965440723
+      Duck_Char_42: 7847887514213716872
+      Duck_Char_43: -8425631588016983505
+      Duck_Char_44: -7704618912206651354
+      Duck_Char_45: 1119109933294515952
+      Duck_Char_46: 7281949867961518715
+      Duck_Char_47: 534164841661585026
+      Duck_Char_48: -8208898590851469098
+      Duck_Char_49: 2409103575630116466
+      Duck_Char_5: -3234448084115379626
+      Duck_Char_50: 3011144861922088907
+      Duck_Char_51: 7126808201232791117
+      Duck_Char_52: -1305678036661059980
+      Duck_Char_53: 1544224981573730835
+      Duck_Char_54: 6091700239371360203
+      Duck_Char_55: -4896467685304105355
+      Duck_Char_56: 5298874644840078945
+      Duck_Char_57: -1443531767928962372
+      Duck_Char_58: -6778029308532565929
+      Duck_Char_59: 928230567757825164
+      Duck_Char_6: -4376236981577712906
+      Duck_Char_60: -9220308393817458639
+      Duck_Char_7: 6153291952172836628
+      Duck_Char_8: -490790896466229239
+      Duck_Char_9: -3416001087974678595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

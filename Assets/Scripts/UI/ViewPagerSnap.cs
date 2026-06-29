@@ -6,7 +6,6 @@ using System.Collections;
 
 // Script này giúp tạo hiệu ứng "Hút trang" (Snap) giống ViewPager khi vuốt ScrollRect
 [ExecuteAlways]
-[DefaultExecutionOrder(100)] // Chạy SAU ScrollRect của Unity để đè lại vị trí
 [RequireComponent(typeof(ScrollRect))]
 public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
 {
@@ -57,8 +56,6 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
                     layout.preferredHeight = screenHeight;
                 }
             }
-            // Ép Unity xếp lại kích thước ngay lập tức
-            LayoutRebuilder.ForceRebuildLayoutImmediate(contentRect);
         }
 
         if (pageCount <= 1) return;
@@ -127,21 +124,6 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
         if (pageCount <= 1) return;
         pageIndex = Mathf.Clamp(pageIndex, 0, pageCount - 1);
         currentPage = pageIndex;
-        
-        Canvas.ForceUpdateCanvases(); // Bắt buộc ScrollRect nhận diện kích thước mới
-
-        // TỰ TÍNH TOÁN VÀ ÉP VỊ TRÍ (Bỏ qua giới hạn của ScrollRect ở Frame 0)
-        if (scrollRect.content != null && scrollRect.viewport != null)
-        {
-            float contentWidth = scrollRect.content.rect.width;
-            float viewportWidth = scrollRect.viewport.rect.width;
-            float targetX = -pagePositions[pageIndex] * Mathf.Max(0, contentWidth - viewportWidth);
-            Vector2 pos = scrollRect.content.anchoredPosition;
-            pos.x = targetX;
-            scrollRect.content.anchoredPosition = pos;
-            
-            Debug.Log($"[ViewPagerSnap] SetPageInstant({pageIndex}) -> pagePos: {pagePositions[pageIndex]}, cWidth: {contentWidth}, vWidth: {viewportWidth}, targetX: {targetX}, pos.x set to: {scrollRect.content.anchoredPosition.x}");
-        }
 
         scrollRect.horizontalNormalizedPosition = pagePositions[pageIndex];
         scrollRect.velocity = Vector2.zero;
