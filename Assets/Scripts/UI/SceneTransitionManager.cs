@@ -95,4 +95,24 @@ public class SceneTransitionManager : MonoBehaviour
         // Ẩn đi khi xong
         transitionImage.gameObject.SetActive(false);
     }
+
+    /// <summary>
+    /// Kéo màn đen xuống, chuyển cảnh, rồi màn đen tự kéo lên ở Scene mới
+    /// </summary>
+    public void LoadScene(string sceneName)
+    {
+        StartCoroutine(TransitionAndLoad(sceneName));
+    }
+
+    private IEnumerator TransitionAndLoad(string sceneName)
+    {
+        // 1. Chờ màn đen che kín
+        yield return StartCoroutine(CoverScreen());
+        
+        // 2. Load Scene mới
+        UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
+
+        // 3. Mở rèm (Có thể gọi ở Start của Scene mới cũng được, nhưng gọi luôn ở đây cho tiện)
+        yield return StartCoroutine(RevealScreen());
+    }
 }

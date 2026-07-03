@@ -204,8 +204,8 @@ namespace Spine.Unity.Editor {
 #endif
 
 #if UNITY_2021_2_OR_NEWER
-			DragAndDrop.RemoveDropHandler(HierarchyHandler.HandleDragAndDrop);
-			DragAndDrop.AddDropHandler(HierarchyHandler.HandleDragAndDrop);
+			// DragAndDrop.RemoveDropHandler(HierarchyHandler.HandleDragAndDrop);
+			// DragAndDrop.AddDropHandler(HierarchyHandler.HandleDragAndDrop);
 #else
 			EditorApplication.hierarchyWindowItemOnGUI -= HierarchyHandler.HandleDragAndDrop;
 			EditorApplication.hierarchyWindowItemOnGUI += HierarchyHandler.HandleDragAndDrop;
