@@ -1,0 +1,418 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class LevelIntroManager : MonoBehaviour
+{
+    [Header("--- TAXI SETTINGS ---")]
+    public Transform taxiContainer;
+    public GameObject doorClose;
+    public GameObject doorOpen;
+    public float taxiSlideDistance = 15f; // Khoảng cách xe trượt từ ngoài vào
+    public float taxiSlideDuration = 1f;  // Thời gian trượt (giây)
+    public Transform carBody; // Chứa toàn bộ thân xe (ngoại trừ bánh xe)
+
+    [Header("--- UI SETTINGS ---")]
+    public RectTransform topBar;
+    public GameObject textIntro;
+    public GameObject handPick;
+    public float topBarSlideDistance = 400f; // Khoảng cách TopBar nằm giấu trên cùng
+    public float topBarSlideDuration = 0.5f;
+
+    public Collider2D duckCollider; // Kéo BoxCollider2D của con vịt vào đây
+    public GameObject infoBubble;   // Bảng thông báo yêu cầu của vịt
+
+    [Header("--- TUTORIAL DRAG ---")]
+    public GameObject handDragTutorial; // Kéo icon bàn tay (ic_hand_drag) vào đây
+    public Transform seatTarget;        // Kéo cái ghế mục tiêu vào đây (ví dụ: car_seat_0)
+
+    // Biến lưu vị trí chuẩn ban đầu
+    private Vector3 taxiOriginalPos;
+    private Vector2 topBarOriginalPos;
+    private Vector3 textIntroOriginalScale;
+    private Vector3 handPickOriginalScale;
+    private Vector3 carBodyOriginalLocalPos;
+    private Coroutine handAnimCoroutine;
+    private bool hasTappedDuckOnce = false;
+    private bool isIntroFinished = false;
+    private Vector2 touchStartPos;
+    private Coroutine bubbleAnimCoroutine;
+    private Vector3 bubbleOriginalScale;
+    private bool isBubbleOpen = false;
+    
+    private Coroutine dragTutorialCoroutine;
+    private Vector3 handDragOriginalScale;
+    private Vector3 handDragOffset;
+
+    void Start()
+    {
+        // 1. Lưu lại vị trí/kích thước chuẩn (đã thiết kế)
+        taxiOriginalPos = taxiContainer.position;
+        topBarOriginalPos = topBar.anchoredPosition;
+        textIntroOriginalScale = textIntro.transform.localScale;
+        handPickOriginalScale = handPick.transform.localScale;
+        if (carBody != null) carBodyOriginalLocalPos = carBody.localPosition;
+
+        // 2. Set trạng thái ban đầu: Giấu xe sang tận bên trái màn hình
+        taxiContainer.position = taxiOriginalPos + Vector3.left * taxiSlideDistance;
+        
+        // Giấu TopBar vuốt lên trên khỏi màn hình
+        topBar.anchoredPosition = topBarOriginalPos + Vector2.up * topBarSlideDistance;
+
+        // Đóng cửa, đặt Text và Bàn tay về Scale 0 để chuẩn bị mọc lên
+        doorClose.SetActive(true);
+        doorOpen.SetActive(false);
+        
+        textIntro.transform.localScale = Vector3.zero;
+        handPick.transform.localScale = Vector3.zero;
+        textIntro.SetActive(true);
+        handPick.SetActive(true);
+        
+        if (infoBubble != null)
+        {
+            bubbleOriginalScale = infoBubble.transform.localScale;
+            infoBubble.transform.localScale = Vector3.zero;
+            infoBubble.SetActive(false);
+        }
+
+        if (handDragTutorial != null)
+        {
+            handDragOriginalScale = handDragTutorial.transform.localScale;
+            // Lưu lại vị trí lệch (offset) chính xác mà bạn đã kéo bằng tay trên Scene so với con vịt
+            if (duckCollider != null) handDragOffset = handDragTutorial.transform.position - duckCollider.transform.position;
+            
+            handDragTutorial.SetActive(false);
+        }
+
+        // 3. Khởi động chuỗi hành động Intro
+        StartCoroutine(IntroSequence());
+        
+        // Bắt đầu hiệu ứng rung xe (nếu đã gán carBody)
+        if (carBody != null) StartCoroutine(CarEngineVibration());
+    }
+
+    IEnumerator IntroSequence()
+    {
+        // Đợi 0.1s cho mượt ngay khi vừa load
+        yield return new WaitForSeconds(0.1f);
+
+        // HÀNH ĐỘNG 1: Xe trượt vào từ bên trái và DỪNG HẲN
+        float time = 0;
+        Vector3 startTaxiPos = taxiContainer.position;
+        while (time < taxiSlideDuration)
+        {
+            time += Time.deltaTime;
+            float tTaxi = Mathf.Clamp01(time / taxiSlideDuration);
+            tTaxi = 1f - (1f - tTaxi) * (1f - tTaxi); // Công thức Ease Out Quad cho mượt
+            taxiContainer.position = Vector3.Lerp(startTaxiPos, taxiOriginalPos, tTaxi);
+            yield return null;
+        }
+        taxiContainer.position = taxiOriginalPos; // Chốt vị trí xe
+
+        // Nghỉ 1 nhịp nhỏ để thấy xe đã dừng hẳn
+        yield return new WaitForSeconds(0.2f);
+
+        // HÀNH ĐỘNG 2: Mở cửa (Hiệu ứng Lật - Flip 2D)
+        // Bóp dẹp cửa đóng
+        float flipDuration = 0.15f;
+        time = 0;
+        Vector3 closeOriginalScale = doorClose.transform.localScale;
+        while (time < flipDuration)
+        {
+            time += Time.deltaTime;
+            float t = Mathf.Clamp01(time / flipDuration);
+            doorClose.transform.localScale = new Vector3(closeOriginalScale.x * (1f - t), closeOriginalScale.y, closeOriginalScale.z);
+            yield return null;
+        }
+        
+        // Tráo ảnh
+        doorClose.SetActive(false);
+        doorOpen.SetActive(true);
+        
+        // Phóng to cửa mở từ 0 lên
+        Vector3 openOriginalScale = doorOpen.transform.localScale;
+        doorOpen.transform.localScale = new Vector3(0, openOriginalScale.y, openOriginalScale.z);
+        
+        time = 0;
+        while (time < flipDuration)
+        {
+            time += Time.deltaTime;
+            float t = Mathf.Clamp01(time / flipDuration);
+            // Dùng Ease Out để cửa văng ra dứt khoát
+            float easeT = 1f - (1f - t) * (1f - t); 
+            doorOpen.transform.localScale = new Vector3(openOriginalScale.x * easeT, openOriginalScale.y, openOriginalScale.z);
+            yield return null;
+        }
+        doorOpen.transform.localScale = openOriginalScale;
+        doorClose.transform.localScale = closeOriginalScale; // Reset lại phòng trường hợp chơi lại
+
+        // Nghỉ 1 nhịp nhỏ sau khi mở cửa
+        yield return new WaitForSeconds(0.1f);
+
+        // HÀNH ĐỘNG 3: TopBar rơi xuống 
+        time = 0;
+        Vector2 startTopBar = topBar.anchoredPosition;
+        while (time < topBarSlideDuration)
+        {
+            time += Time.deltaTime;
+            float tTopBar = Mathf.Clamp01(time / topBarSlideDuration);
+            tTopBar = 1f - (1f - tTopBar) * (1f - tTopBar); // Ease Out Quad
+            topBar.anchoredPosition = Vector2.Lerp(startTopBar, topBarOriginalPos, tTopBar);
+            yield return null;
+        }
+        topBar.anchoredPosition = topBarOriginalPos; // Chốt Topbar
+
+        // HÀNH ĐỘNG 4: Pop-in Bàn tay và Text
+        if (!hasTappedDuckOnce) 
+        {
+            handAnimCoroutine = StartCoroutine(HandAnimation()); // Cho bàn tay mọc lên
+        }
+
+        time = 0;
+        float popDuration = 0.3f;
+        while (time < popDuration)
+        {
+            time += Time.deltaTime;
+            float tUI = Mathf.Clamp01(time / popDuration);
+            
+            // Công thức Ease Out Back tạo độ nảy
+            float c1 = 1.70158f;
+            float c3 = c1 + 1f;
+            float easeBack = 1f + c3 * Mathf.Pow(tUI - 1f, 3f) + c1 * Mathf.Pow(tUI - 1f, 2f);
+            if (tUI >= 1f) easeBack = 1f;
+
+            if (!hasTappedDuckOnce) textIntro.transform.localScale = textIntroOriginalScale * easeBack;
+            yield return null;
+        }
+        if (!hasTappedDuckOnce) textIntro.transform.localScale = textIntroOriginalScale;
+
+        // Đánh dấu intro đã xong, cho phép tương tác
+        isIntroFinished = true;
+    }
+
+    // Hiệu ứng bàn tay ấn ấn liên tục
+    IEnumerator HandAnimation()
+    {
+        float time = 0;
+        while (true) // Lặp vô hạn
+        {
+            time += Time.deltaTime;
+            // Lúc mới pop-in, hand mọc lên từ 0. Sau đó chuyển sang hàm Sin
+            float baseScale = Mathf.Clamp01(time / 0.3f); 
+            
+            // Hàm sóng Sin tạo nhịp đập to nhỏ
+            float scaleModifier = baseScale + Mathf.Sin(time * 6f) * 0.15f * baseScale; 
+            handPick.transform.localScale = handPickOriginalScale * scaleModifier;
+            
+            yield return null;
+        }
+    }
+
+    // Hiệu ứng xe rung bần bật nhẹ (như nổ máy)
+    IEnumerator CarEngineVibration()
+    {
+        while (true)
+        {
+            // Sóng Sin chạy cực nhanh (30f) nhưng biên độ cực nhỏ (0.03f) để tạo cảm giác máy nổ
+            float yOffset = Mathf.Sin(Time.time * 30f) * 0.03f; 
+            carBody.localPosition = carBodyOriginalLocalPos + new Vector3(0, yOffset, 0);
+            yield return null;
+        }
+    }
+
+    void Update()
+    {
+        // Không cho phép bấm linh tinh khi intro chưa chạy xong
+        if (!isIntroFinished) return;
+
+        // Đảm bảo hệ thống Input (Chuột/Cảm ứng) đang hoạt động
+        if (Pointer.current == null) return;
+
+        // Lưu lại vị trí lúc bắt đầu chạm tay (Down)
+        if (Pointer.current.press.wasPressedThisFrame)
+        {
+            touchStartPos = Pointer.current.position.ReadValue();
+        }
+
+        // Chỉ xử lý tương tác khi NHẢ TAY (Up)
+        if (Pointer.current.press.wasReleasedThisFrame)
+        {
+            // Tính toán khoảng cách ngón tay đã rê đi
+            Vector2 touchEndPos = Pointer.current.position.ReadValue();
+            float dragDistance = Vector2.Distance(touchStartPos, touchEndPos);
+
+            // NẾU KÉO ĐI XA (ví dụ > 20 pixel) THÌ LÀ DRAG CHỨ KHÔNG PHẢI TAP -> BỎ QUA
+            if (dragDistance > 20f) return;
+
+            // Đổi tọa độ màn hình sang không gian 2D
+            Vector2 worldPos = Camera.main.ScreenToWorldPoint(touchEndPos);
+            Collider2D hitCollider = Physics2D.OverlapPoint(worldPos);
+
+            // Kiểm tra xem vị trí chạm có dính vào Collider của con Vịt không
+            if (hitCollider != null && hitCollider == duckCollider)
+            {
+                // 1. Nếu đây là lần bấm đầu tiên -> TẮT vĩnh viễn bàn tay và text
+                if (!hasTappedDuckOnce)
+                {
+                    hasTappedDuckOnce = true;
+                    if (handAnimCoroutine != null) StopCoroutine(handAnimCoroutine);
+                    handPick.SetActive(false);
+                    textIntro.SetActive(false);
+                }
+
+                // 2. BẬT/TẮT bảng thông báo mượt mà
+                if (infoBubble != null)
+                {
+                    isBubbleOpen = !isBubbleOpen;
+                    ToggleBubble(isBubbleOpen);
+                }
+            }
+            else
+            {
+                // 3. Nếu bấm trượt ra ngoài con vịt -> ĐÓNG bảng thông báo mượt mà
+                if (isBubbleOpen)
+                {
+                    isBubbleOpen = false;
+                    ToggleBubble(false);
+                }
+            }
+        }
+    }
+
+    // Hàm gọi để Bật/Tắt bong bóng thông báo có Animation
+    private void ToggleBubble(bool show)
+    {
+        if (bubbleAnimCoroutine != null) StopCoroutine(bubbleAnimCoroutine);
+        bubbleAnimCoroutine = StartCoroutine(AnimateBubble(show));
+
+        // Bật/tắt vòng lặp hướng dẫn kéo (Drag Tutorial)
+        if (handDragTutorial != null && seatTarget != null)
+        {
+            if (show)
+            {
+                if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
+                dragTutorialCoroutine = StartCoroutine(DragTutorialSequence());
+            }
+            else
+            {
+                if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
+                handDragTutorial.SetActive(false);
+            }
+        }
+    }
+
+    IEnumerator AnimateBubble(bool show)
+    {
+        float time = 0;
+        float duration = 0.4f; // Kéo dài thời gian ra 0.4s để nhìn rõ hiệu ứng hơn
+
+        if (show)
+        {
+            // Bật GameObject lên trước
+            infoBubble.SetActive(true);
+            infoBubble.transform.localScale = Vector3.zero;
+            
+            while (time < duration)
+            {
+                time += Time.deltaTime;
+                float t = Mathf.Clamp01(time / duration);
+                
+                // Công thức Ease Out Back (Nảy ra quá đà một xíu rồi thụt lại)
+                float c1 = 1.70158f;
+                float c3 = c1 + 1f;
+                float ease = 1f + c3 * Mathf.Pow(t - 1f, 3f) + c1 * Mathf.Pow(t - 1f, 2f);
+                if (t >= 1f) ease = 1f;
+
+                // Cập nhật Scale liên tục mỗi khung hình
+                infoBubble.transform.localScale = bubbleOriginalScale * ease;
+                yield return null;
+            }
+            infoBubble.transform.localScale = bubbleOriginalScale;
+        }
+        else
+        {
+            Vector3 startScale = infoBubble.transform.localScale;
+            while (time < duration)
+            {
+                time += Time.deltaTime;
+                float t = Mathf.Clamp01(time / duration);
+                
+                // Thu về nhanh dần đều
+                float ease = t * t;
+                infoBubble.transform.localScale = Vector3.Lerp(startScale, Vector3.zero, ease);
+                yield return null;
+            }
+            infoBubble.transform.localScale = Vector3.zero;
+            infoBubble.SetActive(false);
+        }
+    }
+
+    // Hiệu ứng bàn tay mô phỏng Kéo Thả
+    IEnumerator DragTutorialSequence()
+    {
+        while (true)
+        {
+            // 1. Xuất hiện ở đúng vị trí tương đối bạn đã setup trên Scene
+            handDragTutorial.transform.position = duckCollider.transform.position + handDragOffset; 
+            handDragTutorial.transform.localScale = handDragOriginalScale;
+            handDragTutorial.SetActive(true);
+
+            yield return new WaitForSeconds(0.3f);
+
+            // 2. Mô phỏng hành động BẤM XUỐNG (Bóp Scale nhỏ lại)
+            float actionTime = 0.15f;
+            float t = 0;
+            while (t < actionTime)
+            {
+                t += Time.deltaTime;
+                handDragTutorial.transform.localScale = Vector3.Lerp(handDragOriginalScale, handDragOriginalScale * 0.8f, t / actionTime);
+                yield return null;
+            }
+            
+            yield return new WaitForSeconds(0.2f); // Giữ một nhịp
+
+            // 3. Kéo ngón tay tới cái ghế
+            Vector3 startPos = handDragTutorial.transform.position;
+            Vector3 endPos = seatTarget.position;
+            float dragDuration = 1.2f;
+            t = 0;
+            while (t < dragDuration)
+            {
+                t += Time.deltaTime;
+                // Hàm SmoothStep giúp chuyển động trượt mượt mà (chậm ở 2 đầu, nhanh ở giữa)
+                float ease = Mathf.SmoothStep(0f, 1f, t / dragDuration);
+                handDragTutorial.transform.position = Vector3.Lerp(startPos, endPos, ease);
+                yield return null;
+            }
+
+            // 4. Nhả ngón tay ra (Phóng Scale về bình thường)
+            t = 0;
+            while (t < actionTime)
+            {
+                t += Time.deltaTime;
+                handDragTutorial.transform.localScale = Vector3.Lerp(handDragOriginalScale * 0.8f, handDragOriginalScale, t / actionTime);
+                yield return null;
+            }
+
+            // 5. Nghỉ 1 nhịp rồi tắt bàn tay đi
+            yield return new WaitForSeconds(0.2f);
+            handDragTutorial.SetActive(false);
+
+            // Đợi 1 giây rồi vòng lặp sẽ tự động quay lại bước 1
+            yield return new WaitForSeconds(1f);
+        }
+    }
+
+    // Hàm này cho phép các Script khác (DuckDragController) ép tắt cái thông báo
+    public void ForceHideTutorial()
+    {
+        if (isBubbleOpen)
+        {
+            isBubbleOpen = false;
+            ToggleBubble(false);
+        }
+        
+        // Chắc chắn giấu bàn tay hướng dẫn
+        if (handDragTutorial != null) handDragTutorial.SetActive(false);
+    }
+}
