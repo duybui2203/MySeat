@@ -13,9 +13,9 @@ public class LevelIntroManager : MonoBehaviour
     public Transform carBody; // Chứa toàn bộ thân xe (ngoại trừ bánh xe)
 
     [Header("--- UI SETTINGS ---")]
-    public RectTransform topBar;
-    public GameObject textIntro;
-    public GameObject handPick;
+    [HideInInspector] public RectTransform topBar;
+    [HideInInspector] public GameObject textIntro;
+    [HideInInspector] public GameObject handPick;
     public float topBarSlideDistance = 400f; // Khoảng cách TopBar nằm giấu trên cùng
     public float topBarSlideDuration = 0.5f;
 
@@ -27,7 +27,7 @@ public class LevelIntroManager : MonoBehaviour
     public Transform seatTarget;        // Kéo cái ghế mục tiêu vào đây (ví dụ: car_seat_0)
 
     [Header("--- WIN SCREEN ---")]
-    public GameObject winPanel;         // Kéo cục WinPanel ở ngoài màn hình vào đây
+    [HideInInspector] public GameObject winPanel;         // Kéo cục WinPanel ở ngoài màn hình vào đây
 
     // Biến lưu vị trí chuẩn ban đầu
     private Vector3 taxiOriginalPos;
@@ -50,6 +50,19 @@ public class LevelIntroManager : MonoBehaviour
 
     [Header("--- CHỐNG RUNG (TỰ ĐỘNG TÌM GHẾ & VỊT) ---")]
     public Transform[] nonShakingParts;
+
+    void Awake()
+    {
+        // TỰ ĐỘNG TÌM ĐẾN TRẠM THU PHÁT SÓNG UI ĐỂ LẤY DATA
+        // Việc này giúp Prefab khi đẻ ra không bị Missing Reference
+        if (PlaySceneUI.Instance != null)
+        {
+            topBar = PlaySceneUI.Instance.topBar;
+            textIntro = PlaySceneUI.Instance.textIntro;
+            handPick = PlaySceneUI.Instance.handPick;
+            winPanel = PlaySceneUI.Instance.winPanel;
+        }
+    }
 
     void Start()
     {
