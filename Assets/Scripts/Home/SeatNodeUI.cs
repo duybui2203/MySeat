@@ -19,7 +19,7 @@ public class SeatNodeUI : MonoBehaviour
     /// <summary>
     /// Hàm này để MapController gọi và nhét Data vào ghế
     /// </summary>
-    public void SetupNode(int levelNumber, bool isCurrentLevel)
+    public void SetupNode(int levelNumber, bool isCurrentLevel, bool isTopLevel = false)
     {
         // 1. Cập nhật Số Level
         if (levelText != null)
@@ -27,7 +27,13 @@ public class SeatNodeUI : MonoBehaviour
             levelText.text = levelNumber.ToString("00");
         }
 
-        // 2. Cập nhật Ghế và Đường Nối
+        // 2. Ẩn đường dây nối nếu đây là Level cao nhất (Trần nhà)
+        if (lineUpObj != null)
+        {
+            lineUpObj.SetActive(!isTopLevel);
+        }
+
+        // 3. Cập nhật Ghế và Đường Nối
         if (isCurrentLevel)
         {
             if (seatImage != null) seatImage.sprite = seatUnlocked;

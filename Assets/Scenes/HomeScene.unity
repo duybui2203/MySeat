@@ -2940,9 +2940,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 935458804}
-        m_TargetAssemblyTypeName: ButtonClickLoadScene, Assembly-CSharp
-        m_MethodName: LoadTargetScene
+      - m_Target: {fileID: 1364258314}
+        m_TargetAssemblyTypeName: HomeMapController, Assembly-CSharp
+        m_MethodName: OnPlayButtonClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4231,7 +4231,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -4271,6 +4271,9 @@ MonoBehaviour:
   seatPrefab: {fileID: 55216236426622344, guid: 108109e27b5354214978af461b13df94, type: 3}
   contentContainer: {fileID: 596098202}
   scrollRect: {fileID: 1364258311}
+  coinPrefab: {fileID: 7882374305558212680, guid: 2f8425dbc6b3a4e50baa1012eda349ed, type: 3}
+  topBarCoinIcon: {fileID: 786691113}
+  topBarCoinText: {fileID: 1978267132}
 --- !u!1 &1399463270
 GameObject:
   m_ObjectHideFlags: 0
@@ -5467,7 +5470,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 10000
+  m_text: 10
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
   m_sharedMaterial: {fileID: -4852173892204133944, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}

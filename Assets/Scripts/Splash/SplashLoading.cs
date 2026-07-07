@@ -13,9 +13,22 @@ public class SplashLoading : MonoBehaviour
     [Header("Settings")]
     public float loadingTime = 2f; // Thời gian chạy (2 giây)
     public string nextSceneName = "HomeScene"; // Tên scene tiếp theo
+    
+    [Header("--- DEV HACK ---")]
+    [Tooltip("Tích vào đây để XÓA SẠCH DATA mỗi khi chạy game từ màn Splash này")]
+    public bool clearDataOnLaunch = true;
 
     void Start()
     {
+        // 1. Dọn dẹp dữ liệu nếu được yêu cầu
+        if (clearDataOnLaunch)
+        {
+            GameDataManager.ResetData();
+            // Tặng ngay 20 xu làm vốn khởi nghiệp cho người chơi mới
+            GameDataManager.TotalCoins = 20;
+            Debug.Log("[Splash] Đã xóa sạch Data game (Tặng 20 xu khởi nghiệp)");
+        }
+
         // Đảm bảo thanh bắt đầu từ 0
         if (loadingFill != null)
         {

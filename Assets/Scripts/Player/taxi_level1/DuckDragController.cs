@@ -159,15 +159,15 @@ public class DuckDragController : MonoBehaviour
                 }
             }
 
-            // IN LOG ĐỂ BẮT BỆNH
-            if (bestSeat != null)
-            {
-                Debug.Log($"[KẾT QUẢ RAYCAST] Quét thấy {debugSeatCount} ghế ({debugSeatNames}). ĐÃ CHỐT GHẾ: {bestSeat.gameObject.name}");
-            }
-            else
-            {
-                Debug.Log($"[KẾT QUẢ RAYCAST] Bắn hụt toàn bộ! (Ngón tay đang ở ngoài không khí)");
-            }
+            // // IN LOG ĐỂ BẮT BỆNH
+            // if (bestSeat != null)
+            // {
+            //     Debug.Log($"[KẾT QUẢ RAYCAST] Quét thấy {debugSeatCount} ghế ({debugSeatNames}). ĐÃ CHỐT GHẾ: {bestSeat.gameObject.name}");
+            // }
+            // else
+            // {
+            //     Debug.Log($"[KẾT QUẢ RAYCAST] Bắn hụt toàn bộ! (Ngón tay đang ở ngoài không khí)");
+            // }
 
             // Cập nhật Highlight
             if (bestSeat != currentHoveredSeat)
@@ -207,6 +207,12 @@ public class DuckDragController : MonoBehaviour
 
         // Gọi Spine: Vào trạng thái bị nhấc bổng
         SetSpineAnimation("Body/Body_drag", true);
+
+        // Tắt cái bóng dưới chân đi khi nhấc lên
+        if (skeletonAnimation != null)
+        {
+            skeletonAnimation.skeleton.SetAttachment("shadow", null);
+        }
 
         // Bật cái khung hình vuông mờ mờ để lại chỗ gốc
         if (placeholderSquare != null)
@@ -265,9 +271,14 @@ public class DuckDragController : MonoBehaviour
             if (t >= 1f) break;
             yield return null;
         }
-        
         transform.position = originalPosition;
         transform.rotation = Quaternion.identity;
+
+        // Bật lại cái bóng dưới chân khi đã VỀ ĐÚNG CHỖ GỐC
+        if (skeletonAnimation != null)
+        {
+            skeletonAnimation.skeleton.SetAttachment("shadow", "shadow");
+        }
     }
 
     void WinGame(SeatController seat)
@@ -285,6 +296,12 @@ public class DuckDragController : MonoBehaviour
         // Bắn pháo hoa
         if (winFireworks != null) winFireworks.Play();
 
+        // Chắc chắn tắt cái bóng khi ngồi vào xe
+        if (skeletonAnimation != null)
+        {
+            skeletonAnimation.skeleton.SetAttachment("shadow", null);
+        }
+
         // Kịch bản Spine: Ngồi xuống xong nhảy múa ăn mừng
         if (skeletonAnimation != null)
         {
@@ -292,11 +309,17 @@ public class DuckDragController : MonoBehaviour
             skeletonAnimation.state.SetAnimation(0, "Body/Body_sitdown_true", false);
             
             // Random chọn 1 trong 3 điệu nhảy
-            int randomDance = Random.Range(1, 4); // Random ra số 1, 2, hoặc 3
-            string danceAnim = $"Body/Body_dance_{randomDance}";
+         //   int randomDance = Random.Range(1, 4); // Random ra số 1, 2, hoặc 3
+            string faceAnim = $"Face/Face_happy";
 
             // Ngồi xuống xong thì quẩy luôn
-            skeletonAnimation.state.AddAnimation(0, danceAnim, true, 0f);
+            skeletonAnimation.state.AddAnimation(0, faceAnim, true, 0f);
+        }
+
+        // Gọi kịch bản Đóng Cửa Xe và chuyển màn hình Win
+        if (introManager != null)
+        {
+            introManager.PlayWinSequence();
         }
     }
 
