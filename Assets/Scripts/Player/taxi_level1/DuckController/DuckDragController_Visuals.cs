@@ -37,12 +37,55 @@ public partial class DuckDragController : MonoBehaviour
         txt.maxVisibleCharacters = 99999; 
     }
 
+    public void ShowPointer()
+    {
+        if (pointDuck != null)
+        {
+            pointDuck.SetActive(true);
+            if (bounceCoroutine != null) StopCoroutine(bounceCoroutine);
+            bounceCoroutine = StartCoroutine(BouncingPointer());
+        }
+    }
+
+    public void HidePointer()
+    {
+        if (pointDuck != null)
+        {
+            pointDuck.SetActive(false);
+            if (bounceCoroutine != null) StopCoroutine(bounceCoroutine);
+        }
+    }
+
+    private Coroutine bounceCoroutine;
+    private IEnumerator BouncingPointer()
+    {
+        Vector3 startPos = pointDuck.transform.localPosition;
+        float speed = 6f; // Tốc độ nhún nhảy
+        float height = 0.3f; // Độ cao nhún nhảy
+
+        while (true)
+        {
+            float newY = startPos.y + Mathf.Sin(Time.time * speed) * height;
+            pointDuck.transform.localPosition = new Vector3(startPos.x, newY, startPos.z);
+            yield return null;
+        }
+    }
+
     private void ToggleInfoBubble()
     {
         if (infoBubble != null)
         {
             bool isActive = infoBubble.activeSelf;
             infoBubble.SetActive(!isActive);
+
+            // Bật/Tắt mũi tên trỏ vào người bạn thân
+            if (targetFriend != null)
+            {
+                if (!isActive) // Vừa được bật lên
+                    targetFriend.ShowPointer();
+                else
+                    targetFriend.HidePointer();
+            }
 
             // Báo cáo lại cho Quản lý (để tắt Text intro và bật Bàn tay kéo)
             if (introManager != null)
@@ -56,9 +99,10 @@ public partial class DuckDragController : MonoBehaviour
                 DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
                 foreach (var duck in allDucks)
                 {
-                    if (duck != this && duck.infoBubble != null)
+                    if (duck != this)
                     {
-                        duck.infoBubble.SetActive(false);
+                        if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
+                        if (duck.targetFriend != null) duck.targetFriend.HidePointer();
                     }
                 }
             }

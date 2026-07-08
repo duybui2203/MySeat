@@ -36,6 +36,8 @@ public partial class DuckDragController : MonoBehaviour
                 return currentSeat.isWindowSeat;
             case DuckRequirementType.IsolatedSeat:
                 return CheckIsolatedSeatByRaycast();
+            case DuckRequirementType.NextToFriend:
+                return CheckNextToFriendByRaycast();
             case DuckRequirementType.AnySeat:
             default:
                 return true;
@@ -84,5 +86,49 @@ public partial class DuckDragController : MonoBehaviour
         }
         
         return true; // Ngồi 1 mình -> Vui
+    }
+
+    private bool CheckNextToFriendByRaycast()
+    {
+        if (currentSeat == null || targetFriend == null) return false;
+
+        // 4 hướng chuẩn xác: Lên, Xuống, Trái, Phải
+        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
+        
+        foreach (Vector2 dir in directions)
+        {
+            // Bắn Laser (dài 10f bao trọn xe) theo 4 hướng từ TÂM CỦA CÁI GHẾ
+            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, 10.0f);
+            
+            SeatController closestSeat = null;
+            float minDistance = float.MaxValue;
+
+            // Lọc ra cái ghế GẦN NHẤT trúng tia (Chính là ghế sát vách ở hướng đó)
+            foreach (var hit in hits)
+            {
+                SeatController seat = hit.collider.GetComponent<SeatController>();
+                if (seat != null && seat != currentSeat)
+                {
+                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
+                    if (dist < minDistance)
+                    {
+                        minDistance = dist;
+                        closestSeat = seat;
+                    }
+                }
+            }
+
+            // Nếu hướng này TỒN TẠI 1 cái ghế bên cạnh
+            if (closestSeat != null)
+            {
+                // Kiểm tra xem người ngồi ở ghế đó CÓ PHẢI LÀ BẠN MÌNH KHÔNG
+                if (closestSeat.currentOccupant != null && closestSeat.currentOccupant == targetFriend)
+                {
+                    return true; // Tìm thấy bạn ngồi sát vách -> Vui
+                }
+            }
+        }
+        
+        return false; // Quét hết 4 hướng không thấy bạn -> Buồn
     }
 }

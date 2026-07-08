@@ -189,6 +189,14 @@ public partial class DuckDragController : MonoBehaviour
         // Ép tắt cái thông báo và cái bàn tay hướng dẫn
         if (introManager != null) introManager.ForceHideTutorial();
 
+        // Ẩn tất cả bong bóng chat và mũi tên của các con vịt khác khi bắt đầu kéo
+        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        foreach (var duck in allDucks)
+        {
+            if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
+            duck.HidePointer();
+        }
+
         // Gọi Spine: Vào trạng thái bị nhấc bổng
         SetSpineAnimation("Body/Body_drag", true);
 
@@ -387,6 +395,11 @@ public partial class DuckDragController : MonoBehaviour
                 msg = "có phải cạnh cửa sổ đâu";
             else if (requirementType == DuckRequirementType.IsolatedSeat)
                 msg = "Tôi muốn ngồi 1 mình";
+            else if (requirementType == DuckRequirementType.NextToFriend)
+            {
+                // Nếu muốn chuyên nghiệp hơn có thể lấy: targetFriend.gameObject.name.Replace("_Player", "")
+                msg = "Honk, bạn đâu rồi ?"; 
+            }
 
             if (!string.IsNullOrEmpty(msg) && infoBubbleWrong != null)
             {

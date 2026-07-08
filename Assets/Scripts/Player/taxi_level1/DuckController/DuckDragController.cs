@@ -5,7 +5,8 @@ public enum DuckRequirementType
 {
     AnySeat,
     WindowSeat,
-    IsolatedSeat
+    IsolatedSeat,
+    NextToFriend
 }
 
 public partial class DuckDragController : MonoBehaviour
@@ -17,6 +18,8 @@ public partial class DuckDragController : MonoBehaviour
     public GameObject infoBubble;               // Kéo cái InfoBubble (nằm trong con Vịt) vào đây
     public GameObject infoBubbleWrong;          // Kéo cái InfoBubbleWrong (mới tạo) vào đây
     public GameObject icHandDrag;               // Bàn tay lúc đang kéo 
+    public DuckDragController targetFriend;     // Đối tượng bạn bè cần ngồi cạnh (Dành cho luật NextToFriend)
+    public GameObject pointDuck;                // Mũi tên chỉ vào đầu con vịt này (Dành cho hiệu ứng chỉ điểm)
 
     [Header("--- DRAG PHYSICS ---")]
     public float tiltMultiplier = 3f;           // Độ nhạy nghiêng lắc của vịt
