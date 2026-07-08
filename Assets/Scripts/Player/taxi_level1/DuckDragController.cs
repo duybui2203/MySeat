@@ -18,6 +18,7 @@ public class DuckDragController : MonoBehaviour
     public SkeletonAnimation skeletonAnimation; // Kéo bộ Spine của con vịt vào đây
     public GameObject placeholderSquare;        // 1 cái ô vuông (Sprite) nhạt màu để lại gốc
     public GameObject infoBubble;               // Kéo cái InfoBubble (nằm trong con Vịt) vào đây
+    public GameObject infoBubbleWrong;          // Kéo cái InfoBubbleWrong (mới tạo) vào đây
     public GameObject icHandDrag;               // Bàn tay lúc đang kéo 
 
     [Header("--- DRAG PHYSICS ---")]
@@ -78,6 +79,7 @@ public class DuckDragController : MonoBehaviour
         // Giấu các UI hỗ trợ
         if (placeholderSquare != null) placeholderSquare.SetActive(false);
         if (infoBubble != null) infoBubble.SetActive(false);
+        if (infoBubbleWrong != null) infoBubbleWrong.SetActive(false);
         if (icHandDrag != null) 
         {
             icHandDrag.SetActive(false);
@@ -95,17 +97,33 @@ public class DuckDragController : MonoBehaviour
             Vector2 mousePos = Pointer.current.position.ReadValue();
             Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
             
-            // Check xem ngón tay có ấn trúng Collider của con Vịt không
+            // Check xem ngón tay có ấn trúng Collider của con Vịt nào không
             Collider2D[] hits = Physics2D.OverlapPointAll(worldPos);
+            
+            // Lọc ra con vịt nằm TRÊN CÙNG (Sorting Order cao nhất) để tránh 1 ngón tay bốc 2 con
+            DuckDragController topDuck = null;
+            int maxOrder = int.MinValue;
+
             foreach(var hit in hits)
             {
-                if (hit != null && hit.gameObject == gameObject)
+                DuckDragController duck = hit.GetComponent<DuckDragController>();
+                if (duck != null && !duck.hasWon)
                 {
-                    isPointerDown = true;
-                    pointerDownPos = mousePos;
-                    // LƯU Ý: Không gọi StartDrag() ở đây, tránh bị nhầm với việc Bấm để mở thông báo!
-                    break;
+                    MeshRenderer mr = duck.skeletonAnimation != null ? duck.skeletonAnimation.GetComponent<MeshRenderer>() : null;
+                    int order = mr != null ? mr.sortingOrder : 0;
+                    if (order > maxOrder)
+                    {
+                        maxOrder = order;
+                        topDuck = duck;
+                    }
                 }
+            }
+
+            // Chỉ cho phép con Vịt nằm trên cùng nhận thao tác
+            if (topDuck == this)
+            {
+                isPointerDown = true;
+                pointerDownPos = mousePos;
             }
         }
 
@@ -490,6 +508,56 @@ public class DuckDragController : MonoBehaviour
             // Trừ đi 1 lượt Moves (Bên trong sẽ tự bắt trường hợp hết lượt -> Lose)
             introManager.OnDuckPlaced(); 
         }
+
+        // KIỂM TRA NẾU NGỒI SAI THÌ HIỆN THÔNG BÁO BONG BÓNG (Hiệu ứng gõ chữ)
+        if (!IsHappy() && currentSeat != null)
+        {
+            string msg = "";
+            if (requirementType == DuckRequirementType.WindowSeat)
+                msg = "có phải cạnh cửa sổ đâu";
+            else if (requirementType == DuckRequirementType.IsolatedSeat)
+                msg = "Tôi muốn ngồi 1 mình";
+
+            if (!string.IsNullOrEmpty(msg) && infoBubbleWrong != null)
+            {
+                if (typingCoroutine != null) StopCoroutine(typingCoroutine);
+                typingCoroutine = StartCoroutine(TypewriterEffect(msg));
+            }
+        }
+    }
+
+    private Coroutine typingCoroutine;
+
+    private IEnumerator TypewriterEffect(string message)
+    {
+        // Tự động tìm TextMeshPro bên trong infoBubbleWrong (Dùng TMP_Text để hỗ trợ cả 3D Text và UI Text)
+        TMPro.TMP_Text txt = infoBubbleWrong.GetComponentInChildren<TMPro.TMP_Text>(true);
+        if (txt == null)
+        {
+            Debug.LogWarning("Chưa có TextMeshPro bên trong infoBubbleWrong!");
+            yield break;
+        }
+
+        infoBubbleWrong.SetActive(true);
+        txt.gameObject.SetActive(true);
+        
+        // CÁCH MỚI: Hiển thị sẵn toàn bộ text ẩn để cố định khung Bubble không bị co dãn
+        txt.text = message;
+        txt.maxVisibleCharacters = 0;
+
+        // Hiệu ứng gõ từng chữ bằng cách hiện dần các ký tự từ trái qua phải
+        for (int i = 0; i <= message.Length; i++)
+        {
+            txt.maxVisibleCharacters = i;
+            yield return new WaitForSeconds(0.04f); // Tốc độ gõ chữ
+        }
+
+        // Đợi 1 giây sau khi gõ xong
+        yield return new WaitForSeconds(1.0f);
+
+        // Ẩn đi và Reset
+        infoBubbleWrong.SetActive(false);
+        txt.maxVisibleCharacters = 99999; 
     }
 
     private bool CheckGlobalWinCondition()
