@@ -87,7 +87,7 @@ public class LevelIntroManager : MonoBehaviour
 
         // 1. Lưu lại vị trí/kích thước chuẩn (đã thiết kế)
         taxiOriginalPos = taxiContainer.position;
-        topBarOriginalPos = topBar.anchoredPosition;
+        if (topBar != null) topBarOriginalPos = topBar.anchoredPosition;
         textIntroOriginalScale = textIntro.transform.localScale;
         handPickOriginalScale = handPick.transform.localScale;
         if (carBody != null) carBodyOriginalLocalPos = carBody.localPosition;
@@ -105,7 +105,7 @@ public class LevelIntroManager : MonoBehaviour
         taxiContainer.position = taxiOriginalPos + Vector3.left * taxiSlideDistance;
         
         // Giấu TopBar vuốt lên trên khỏi màn hình
-        topBar.anchoredPosition = topBarOriginalPos + Vector2.up * topBarSlideDistance;
+        if (topBar != null) topBar.anchoredPosition = topBarOriginalPos + Vector2.up * topBarSlideDistance;
 
         // Đóng cửa, đặt Text và Bàn tay về Scale 0 để chuẩn bị mọc lên
         doorClose.SetActive(true);
@@ -194,17 +194,19 @@ public class LevelIntroManager : MonoBehaviour
         yield return new WaitForSeconds(0.1f);
 
         // HÀNH ĐỘNG 3: TopBar rơi xuống 
-        time = 0;
-        Vector2 startTopBar = topBar.anchoredPosition;
-        while (time < topBarSlideDuration)
+        if (topBar != null)
         {
-            time += Time.deltaTime;
-            float tTopBar = Mathf.Clamp01(time / topBarSlideDuration);
-            tTopBar = 1f - (1f - tTopBar) * (1f - tTopBar); // Ease Out Quad
-            topBar.anchoredPosition = Vector2.Lerp(startTopBar, topBarOriginalPos, tTopBar);
-            yield return null;
+            time = 0;
+            while (time < topBarSlideDuration)
+            {
+                time += Time.deltaTime;
+                float tTopBar = Mathf.Clamp01(time / topBarSlideDuration);
+                tTopBar = 1f - (1f - tTopBar) * (1f - tTopBar); // Ease Out Quad
+                topBar.anchoredPosition = Vector2.Lerp(topBarOriginalPos + Vector2.up * topBarSlideDistance, topBarOriginalPos, tTopBar);
+                yield return null;
+            }
+            topBar.anchoredPosition = topBarOriginalPos; // Chốt Topbar
         }
-        topBar.anchoredPosition = topBarOriginalPos; // Chốt Topbar
 
         // HÀNH ĐỘNG 4: Pop-in Bàn tay và Text
         if (!hasTappedDuckOnce && !GameDataManager.HasShownDragTutorial) 

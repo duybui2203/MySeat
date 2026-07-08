@@ -1,91 +1,10 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using Spine.Unity; // Dùng thư viện Spine
+using Spine.Unity;
 
-public enum DuckRequirementType
+public partial class DuckDragController : MonoBehaviour
 {
-    AnySeat,
-    WindowSeat,
-    IsolatedSeat
-}
-
-public class DuckDragController : MonoBehaviour
-{
-    [Header("--- CORE COMPONENTS ---")]
-    public LevelIntroManager introManager;      // Kéo script LevelIntroManager vào đây để tắt thông báo khi kéo
-    public SkeletonAnimation skeletonAnimation; // Kéo bộ Spine của con vịt vào đây
-    public GameObject placeholderSquare;        // 1 cái ô vuông (Sprite) nhạt màu để lại gốc
-    public GameObject infoBubble;               // Kéo cái InfoBubble (nằm trong con Vịt) vào đây
-    public GameObject infoBubbleWrong;          // Kéo cái InfoBubbleWrong (mới tạo) vào đây
-    public GameObject icHandDrag;               // Bàn tay lúc đang kéo 
-
-    [Header("--- DRAG PHYSICS ---")]
-    public float tiltMultiplier = 3f;           // Độ nhạy nghiêng lắc của vịt
-    public float maxTiltAngle = 45f;            // Nghiêng tối đa 45 độ
-    public float snapBackSpeed = 8f;            // Tốc độ bay về gốc
-    public float raycastThickness = 0.05f;      // Độ béo của tia Laser (Giúp bù trừ độ rung của xe)
-
-    [Header("--- VỊ TRÍ & OFFSET ---")]
-    public Vector3 icHandDragOffset = new Vector3(0.5f, 0.5f, 0f); // Chỉnh trên Inspector cho chuẩn
-    [Tooltip("Điều chỉnh độ lún của vịt khi ngồi vào ghế. Số âm càng lớn, vịt càng lún sâu xuống đệm.")]
-    public Vector3 sitOffset = new Vector3(0f, -0.1f, 0f); 
-
-    private Vector3 originalPosition;
-    private int originalSortingOrder = 0;
-    private string initialAnimationName;
-    private string baseSkinName;
-    private bool isDragging = false;
-    [HideInInspector] public bool hasWon = false;
-    
-    // Phân biệt Tap và Drag
-    private bool isPointerDown = false;
-    private Vector2 pointerDownPos;
-    private float dragThreshold = 20f; // Ngón tay phải di chuyển 20 pixel mới tính là kéo
-
-    // Tính toán lực quán tính
-    private Vector2 lastMousePosition;
-    private Vector3 targetRotation = Vector3.zero;
-
-    // Tương tác với ghế
-    private SeatController currentHoveredSeat;
-    [HideInInspector] public SeatController currentSeat; // Ghế đang ngồi
-    
-    [Header("--- SỞ THÍCH CHỖ NGỒI ---")]
-    public DuckRequirementType requirementType = DuckRequirementType.AnySeat;
-
-    void Start()
-    {
-        // Lưu lại vị trí xuất phát
-        originalPosition = transform.position;
-
-        if (skeletonAnimation != null)
-        {
-            MeshRenderer mr = skeletonAnimation.GetComponent<MeshRenderer>();
-            if (mr != null) originalSortingOrder = mr.sortingOrder;
-            
-            // Lưu lại tên Animation gốc (thường là Idle)
-            initialAnimationName = skeletonAnimation.AnimationName;
-
-            // Lưu lại tên Skin gốc (ví dụ: Skin_03)
-            baseSkinName = skeletonAnimation.initialSkinName;
-            if (string.IsNullOrEmpty(baseSkinName) && skeletonAnimation.Skeleton != null && skeletonAnimation.Skeleton.Skin != null)
-            {
-                baseSkinName = skeletonAnimation.Skeleton.Skin.Name;
-            }
-        }
-
-        // Giấu các UI hỗ trợ
-        if (placeholderSquare != null) placeholderSquare.SetActive(false);
-        if (infoBubble != null) infoBubble.SetActive(false);
-        if (infoBubbleWrong != null) infoBubbleWrong.SetActive(false);
-        if (icHandDrag != null) 
-        {
-            icHandDrag.SetActive(false);
-        }
-    }
-
     void Update()
     {
         if (hasWon) return; // Nếu đã thắng thì cấm bế vịt đi chỗ khác
@@ -177,22 +96,14 @@ public class DuckDragController : MonoBehaviour
             SeatController bestSeat = null;
             float closestDist = float.MaxValue;
             
-            int debugSeatCount = 0;
-            string debugSeatNames = "";
-
             foreach (var hit in hits)
             {
                 SeatController seat = hit.collider.GetComponent<SeatController>();
                 if (seat != null)
                 {
-                    debugSeatCount++;
-                    debugSeatNames += seat.gameObject.name + " ";
-
                     float dist = Vector2.Distance(worldPos, seat.transform.position);
                     
                     // CHỐNG NHẤP NHÁY GIỮA 2 GHẾ (SNAP BIAS):
-                    // Thiên vị cái ghế đang được chọn bằng cách trừ đi một khoảng ảo (0.15f).
-                    // Tức là ghế mới muốn "cướp" quyền phát sáng thì ngón tay phải thực sự nhích hẳn sang ghế mới.
                     if (seat == currentHoveredSeat)
                     {
                         dist -= 0.15f; 
@@ -215,21 +126,10 @@ public class DuckDragController : MonoBehaviour
                     if (hit.collider.GetComponent<SeatController>() == currentHoveredSeat)
                     {
                         bestSeat = currentHoveredSeat; // Cứu lại! Vẫn đang ở mép ghế, không tắt màu!
-                    //    Debug.Log("[CHỐNG RUNG] Đã cứu lại ghế do xe rung làm trượt raycast!");
                         break;
                     }
                 }
             }
-
-            // // IN LOG ĐỂ BẮT BỆNH
-            // if (bestSeat != null)
-            // {
-            //     Debug.Log($"[KẾT QUẢ RAYCAST] Quét thấy {debugSeatCount} ghế ({debugSeatNames}). ĐÃ CHỐT GHẾ: {bestSeat.gameObject.name}");
-            // }
-            // else
-            // {
-            //     Debug.Log($"[KẾT QUẢ RAYCAST] Bắn hụt toàn bộ! (Ngón tay đang ở ngoài không khí)");
-            // }
 
             // Cập nhật Highlight
             if (bestSeat != currentHoveredSeat)
@@ -261,34 +161,6 @@ public class DuckDragController : MonoBehaviour
                 ToggleInfoBubble();
             }
             isPointerDown = false; // Reset trạng thái
-        }
-    }
-
-    private void ToggleInfoBubble()
-    {
-        if (infoBubble != null)
-        {
-            bool isActive = infoBubble.activeSelf;
-            infoBubble.SetActive(!isActive);
-
-            // Báo cáo lại cho Quản lý (để tắt Text intro và bật Bàn tay kéo)
-            if (introManager != null)
-            {
-                introManager.OnDuckTapped(this, !isActive);
-            }
-
-            // Tắt bong bóng của mấy con Vịt khác (nếu đang mở) để màn hình không bị rối
-            if (!isActive)
-            {
-                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-                foreach (var duck in allDucks)
-                {
-                    if (duck != this && duck.infoBubble != null)
-                    {
-                        duck.infoBubble.SetActive(false);
-                    }
-                }
-            }
         }
     }
 
@@ -475,8 +347,6 @@ public class DuckDragController : MonoBehaviour
         transform.position = seat.transform.position + sitOffset;
         transform.rotation = Quaternion.identity; // Dựng thẳng đứng
         
-        Debug.Log($"[SIT LOG] Tọa độ ghế ({seat.gameObject.name}): {seat.transform.position} | Tọa độ đít vịt ({gameObject.name}): {transform.position}");
-
         // Tự động phân lớp Z-Order: Con nào ngồi ghế DƯỚI (Y nhỏ) sẽ đè lên con ngồi ghế TRÊN (Y lớn). Cộng 50 để ko bao giờ bị lún xuống gầm ghế.
         if (skeletonAnimation != null)
         {
@@ -522,209 +392,6 @@ public class DuckDragController : MonoBehaviour
             {
                 if (typingCoroutine != null) StopCoroutine(typingCoroutine);
                 typingCoroutine = StartCoroutine(TypewriterEffect(msg));
-            }
-        }
-    }
-
-    private Coroutine typingCoroutine;
-
-    private IEnumerator TypewriterEffect(string message)
-    {
-        // Tự động tìm TextMeshPro bên trong infoBubbleWrong (Dùng TMP_Text để hỗ trợ cả 3D Text và UI Text)
-        TMPro.TMP_Text txt = infoBubbleWrong.GetComponentInChildren<TMPro.TMP_Text>(true);
-        if (txt == null)
-        {
-            Debug.LogWarning("Chưa có TextMeshPro bên trong infoBubbleWrong!");
-            yield break;
-        }
-
-        infoBubbleWrong.SetActive(true);
-        txt.gameObject.SetActive(true);
-        
-        // CÁCH MỚI: Hiển thị sẵn toàn bộ text ẩn để cố định khung Bubble không bị co dãn
-        txt.text = message;
-        txt.maxVisibleCharacters = 0;
-
-        // Hiệu ứng gõ từng chữ bằng cách hiện dần các ký tự từ trái qua phải
-        for (int i = 0; i <= message.Length; i++)
-        {
-            txt.maxVisibleCharacters = i;
-            yield return new WaitForSeconds(0.04f); // Tốc độ gõ chữ
-        }
-
-        // Đợi 1 giây sau khi gõ xong
-        yield return new WaitForSeconds(1.0f);
-
-        // Ẩn đi và Reset
-        infoBubbleWrong.SetActive(false);
-        txt.maxVisibleCharacters = 99999; 
-    }
-
-    private bool CheckGlobalWinCondition()
-    {
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-
-        // 1. Kiểm tra xem TẤT CẢ vịt đã ngồi và đã vui chưa?
-        foreach (var duck in allDucks)
-        {
-            if (duck.currentSeat == null || !duck.IsHappy())
-            {
-                return false; // Có 1 đứa buồn hoặc chưa có ghế -> Dừng lại, chưa thắng
-            }
-        }
-
-        // 2. TẤT CẢ ĐỀU VUI! -> CHIẾN THẮNG
-        foreach (var duck in allDucks)
-        {
-            duck.hasWon = true; // Khóa lại, không cho nhấc lên nữa
-        }
-
-        return true;
-    }
-
-    // Hàm kiểm tra nhanh xem con vịt có đang vui với chỗ ngồi hiện tại không
-    public bool IsHappy()
-    {
-        if (currentSeat == null) return false;
-
-        switch (requirementType)
-        {
-            case DuckRequirementType.WindowSeat:
-                return currentSeat.isWindowSeat;
-            case DuckRequirementType.IsolatedSeat:
-                return CheckIsolatedSeatByRaycast();
-            case DuckRequirementType.AnySeat:
-            default:
-                return true;
-        }
-    }
-
-    public void UpdateFaceExpression()
-    {
-        if (skeletonAnimation == null) return;
-
-        // Nếu ĐANG BỊ KÉO -> Xóa bỏ Track 1 (mặt) để Animation "Body_drag" được hiển thị nguyên vẹn (bao gồm cả mắt hốt hoảng)!
-        if (isDragging)
-        {
-            skeletonAnimation.state.SetEmptyAnimation(1, 0f);
-            SetSpineSkin(baseSkinName);
-            return;
-        }
-
-        // Nếu chưa có ghế (đang đứng ở vỉa hè chờ) -> Tắt Track 1 để mặt bình thường
-        if (currentSeat == null)
-        {
-            skeletonAnimation.state.SetEmptyAnimation(1, 0f);
-            SetSpineSkin(baseSkinName);
-            return;
-        }
-
-        // Nếu ĐÃ NGỒI VÀO GHẾ -> Kiểm tra điều kiện vui buồn
-        bool isHappy = IsHappy();
-
-        // Track 1: Mặt vui/buồn chỉ hiện lên KHI ĐANG NGỒI TRÊN GHẾ
-        string faceAnim = isHappy ? "Face/Face_happy" : "Face/Face_sad";
-        skeletonAnimation.state.SetAnimation(1, faceAnim, true);
-
-        // ĐỔI SKIN: Nếu buồn thì gắn thêm _purple, nếu vui thì trả về Skin gốc
-        if (!isHappy)
-        {
-            SetSpineSkin(baseSkinName + "_purple");
-        }
-        else
-        {
-            SetSpineSkin(baseSkinName);
-        }
-    }
-
-    private void SetSpineSkin(string skinName)
-    {
-        if (string.IsNullOrEmpty(skinName) || skeletonAnimation == null) return;
-        
-        // Bỏ qua nếu Skin hiện tại đã đúng
-        if (skeletonAnimation.Skeleton != null && skeletonAnimation.Skeleton.Skin != null && skeletonAnimation.Skeleton.Skin.Name == skinName) return;
-
-        try
-        {
-            skeletonAnimation.Skeleton.SetSkin(skinName);
-            skeletonAnimation.Skeleton.SetSlotsToSetupPose();
-            skeletonAnimation.LateUpdate(); // Force cập nhật hình ảnh ngay
-        }
-        catch (System.Exception)
-        {
-            // Bỏ qua nếu Spine không có Skin này (chống lỗi đỏ màn hình)
-        }
-    }
-
-    private bool CheckIsolatedSeatByRaycast()
-    {
-        if (currentSeat == null) return true;
-
-        // 4 hướng chuẩn xác: Lên, Xuống, Trái, Phải
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        string logMsg = $"[ISOLATED CHECK] '{gameObject.name}' đang kiểm tra từ ghế {currentSeat.gameObject.name}:\n";
-
-        foreach (Vector2 dir in directions)
-        {
-            // Bắn Laser (dài 10f bao trọn xe) theo 4 hướng từ TÂM CỦA CÁI GHẾ
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, 10.0f);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            // Lọc ra cái ghế GẦN NHẤT trúng tia (Chính là ghế sát vách ở hướng đó)
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            // Nếu hướng này TỒN TẠI 1 cái ghế bên cạnh
-            if (closestSeat != null)
-            {
-                logMsg += $"- Hướng {dir} có ghế sát cạnh: '{closestSeat.gameObject.name}' | Có người ngồi: {closestSeat.currentOccupant != null}\n";
-                
-                // Kiểm tra xem ghế liền kề đó có người ngồi không
-                if (closestSeat.currentOccupant != null)
-                {
-                    logMsg += $"==> BỊ LÀM PHIỀN BỞI {closestSeat.currentOccupant.gameObject.name}! Vịt BUỒN.\n";
-                    Debug.Log(logMsg);
-                    return false;
-                }
-            }
-        }
-        
-        logMsg += $"==> 4 BỀ TRỐNG TRẢI! Vịt VUI.\n";
-        Debug.Log(logMsg);
-        return true; // Ngồi 1 mình -> Vui
-    }
-
-    private void NotifyAllDucksToUpdateFace()
-    {
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-        foreach (var duck in allDucks)
-        {
-            duck.UpdateFaceExpression();
-        }
-    }
-
-    // Hàm phụ trợ để đổi Spine Animation an toàn
-    private void SetSpineAnimation(string animName, bool loop)
-    {
-        if (skeletonAnimation != null)
-        {
-            if (skeletonAnimation.AnimationName != animName)
-            {
-                skeletonAnimation.state.SetAnimation(0, animName, loop);
             }
         }
     }
