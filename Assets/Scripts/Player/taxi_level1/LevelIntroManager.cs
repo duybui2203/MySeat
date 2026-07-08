@@ -12,6 +12,10 @@ public class LevelIntroManager : MonoBehaviour
     public float taxiSlideDuration = 1f;  // Thời gian trượt (giây)
     public Transform carBody; // Chứa toàn bộ thân xe (ngoại trừ bánh xe)
 
+    [Header("--- LEVEL SETTINGS (MOVES) ---")]
+    public int maxMoves = 10;
+    private int currentMoves;
+
     [Header("--- UI SETTINGS ---")]
     [HideInInspector] public RectTransform topBar;
     [HideInInspector] public GameObject textIntro;
@@ -19,15 +23,13 @@ public class LevelIntroManager : MonoBehaviour
     public float topBarSlideDistance = 400f; // Khoảng cách TopBar nằm giấu trên cùng
     public float topBarSlideDuration = 0.5f;
 
-    public Collider2D duckCollider; // Kéo BoxCollider2D của con vịt vào đây
-    public GameObject infoBubble;   // Bảng thông báo yêu cầu của vịt
-
     [Header("--- TUTORIAL DRAG ---")]
     public GameObject handDragTutorial; // Kéo icon bàn tay (ic_hand_drag) vào đây
     public Transform seatTarget;        // Kéo cái ghế mục tiêu vào đây (ví dụ: car_seat_0)
 
     [Header("--- WIN SCREEN ---")]
-    [HideInInspector] public GameObject winPanel;         // Kéo cục WinPanel ở ngoài màn hình vào đây
+    [HideInInspector] public GameObject winPanel;         // Lấy từ PlaySceneUI
+    [HideInInspector] public ParticleSystem winFireworks; // Lấy từ PlaySceneUI
 
     // Biến lưu vị trí chuẩn ban đầu
     private Vector3 taxiOriginalPos;
@@ -36,12 +38,10 @@ public class LevelIntroManager : MonoBehaviour
     private Vector3 handPickOriginalScale;
     private Vector3 carBodyOriginalLocalPos;
     private Coroutine handAnimCoroutine;
-    private bool hasTappedDuckOnce = false;
-    private bool isIntroFinished = false;
+    [HideInInspector] public bool hasTappedDuckOnce = false;
+    [HideInInspector] public bool isIntroFinished = false;
     private Vector2 touchStartPos;
-    private Coroutine bubbleAnimCoroutine;
-    private Vector3 bubbleOriginalScale;
-    private bool isBubbleOpen = false;
+    
     private bool hasPlayedWinSequence = false; // Chống gọi 2 lần
     
     private Coroutine dragTutorialCoroutine;
@@ -61,6 +61,7 @@ public class LevelIntroManager : MonoBehaviour
             textIntro = PlaySceneUI.Instance.textIntro;
             handPick = PlaySceneUI.Instance.handPick;
             winPanel = PlaySceneUI.Instance.winPanel;
+            winFireworks = PlaySceneUI.Instance.winFireworks;
         }
     }
 
@@ -91,6 +92,15 @@ public class LevelIntroManager : MonoBehaviour
         handPickOriginalScale = handPick.transform.localScale;
         if (carBody != null) carBodyOriginalLocalPos = carBody.localPosition;
 
+        // Reset số lượt đi (Moves)
+        currentMoves = maxMoves;
+        if (PlaySceneUI.Instance != null)
+        {
+            PlaySceneUI.Instance.UpdateMovesText(currentMoves);
+            if (PlaySceneUI.Instance.losePanel != null)
+                PlaySceneUI.Instance.losePanel.SetActive(false);
+        }
+
         // 2. Set trạng thái ban đầu: Giấu xe sang tận bên trái màn hình
         taxiContainer.position = taxiOriginalPos + Vector3.left * taxiSlideDistance;
         
@@ -105,20 +115,16 @@ public class LevelIntroManager : MonoBehaviour
         handPick.transform.localScale = Vector3.zero;
         textIntro.SetActive(true);
         handPick.SetActive(true);
-        
-        if (infoBubble != null)
-        {
-            bubbleOriginalScale = infoBubble.transform.localScale;
-            infoBubble.transform.localScale = Vector3.zero;
-            infoBubble.SetActive(false);
-        }
 
         if (handDragTutorial != null)
         {
             handDragOriginalScale = handDragTutorial.transform.localScale;
-            // Lưu lại vị trí lệch (offset) chính xác mà bạn đã kéo bằng tay trên Scene so với con vịt
-            if (duckCollider != null) handDragOffset = handDragTutorial.transform.position - duckCollider.transform.position;
-            
+            // Đo đạc ban đầu với con vịt đầu tiên tìm thấy
+            DuckDragController firstDuck = FindObjectOfType<DuckDragController>();
+            if (firstDuck != null)
+            {
+                handDragOffset = handDragTutorial.transform.position - firstDuck.transform.position;
+            }
             handDragTutorial.SetActive(false);
         }
 
@@ -281,12 +287,17 @@ public class LevelIntroManager : MonoBehaviour
         }
     }
 
+    public bool CanDrag()
+    {
+        return isIntroFinished && hasTappedDuckOnce;
+    }
+
     void Update()
     {
         // Không cho phép bấm linh tinh khi intro chưa chạy xong
         if (!isIntroFinished) return;
 
-        // Đảm bảo hệ thống Input (Chuột/Cảm ứng) đang hoạt động
+        // Đảm bảo hệ thống Input đang hoạt động
         if (Pointer.current == null) return;
 
         // Lưu lại vị trí lúc bắt đầu chạm tay (Down)
@@ -295,128 +306,85 @@ public class LevelIntroManager : MonoBehaviour
             touchStartPos = Pointer.current.position.ReadValue();
         }
 
-        // Chỉ xử lý tương tác khi NHẢ TAY (Up)
+        // Chỉ xử lý khi NHẢ TAY
         if (Pointer.current.press.wasReleasedThisFrame)
         {
-            // Tính toán khoảng cách ngón tay đã rê đi
             Vector2 touchEndPos = Pointer.current.position.ReadValue();
             float dragDistance = Vector2.Distance(touchStartPos, touchEndPos);
 
-            // NẾU KÉO ĐI XA (ví dụ > 20 pixel) THÌ LÀ DRAG CHỨ KHÔNG PHẢI TAP -> BỎ QUA
-            if (dragDistance > 20f) return;
+            if (dragDistance > 20f) return; // Nếu kéo -> Vịt sẽ lo xử lý
 
-            // Đổi tọa độ màn hình sang không gian 2D
             Vector2 worldPos = Camera.main.ScreenToWorldPoint(touchEndPos);
-            Collider2D hitCollider = Physics2D.OverlapPoint(worldPos);
-
-            // Kiểm tra xem vị trí chạm có dính vào Collider của con Vịt không
-            if (hitCollider != null && hitCollider == duckCollider)
-            {
-                // 1. Nếu đây là lần bấm đầu tiên -> TẮT vĩnh viễn bàn tay và text
-                if (!hasTappedDuckOnce)
-                {
-                    hasTappedDuckOnce = true;
-                    if (handAnimCoroutine != null) StopCoroutine(handAnimCoroutine);
-                    handPick.SetActive(false);
-                    textIntro.SetActive(false);
-                }
-
-                // 2. BẬT/TẮT bảng thông báo mượt mà
-                if (infoBubble != null)
-                {
-                    isBubbleOpen = !isBubbleOpen;
-                    ToggleBubble(isBubbleOpen);
-                }
-            }
-            else
-            {
-                // 3. Nếu bấm trượt ra ngoài con vịt -> ĐÓNG bảng thông báo mượt mà
-                if (isBubbleOpen)
-                {
-                    isBubbleOpen = false;
-                    ToggleBubble(false);
-                }
-            }
-        }
-    }
-
-    // Hàm gọi để Bật/Tắt bong bóng thông báo có Animation
-    private void ToggleBubble(bool show)
-    {
-        if (bubbleAnimCoroutine != null) StopCoroutine(bubbleAnimCoroutine);
-        bubbleAnimCoroutine = StartCoroutine(AnimateBubble(show));
-
-        // Bật/tắt vòng lặp hướng dẫn kéo (Drag Tutorial)
-        if (handDragTutorial != null && seatTarget != null)
-        {
-            if (show)
-            {
-                if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
-                dragTutorialCoroutine = StartCoroutine(DragTutorialSequence());
-            }
-            else
-            {
-                if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
-                handDragTutorial.SetActive(false);
-            }
-        }
-    }
-
-    IEnumerator AnimateBubble(bool show)
-    {
-        float time = 0;
-        float duration = 0.4f; // Kéo dài thời gian ra 0.4s để nhìn rõ hiệu ứng hơn
-
-        if (show)
-        {
-            // Bật GameObject lên trước
-            infoBubble.SetActive(true);
-            infoBubble.transform.localScale = Vector3.zero;
+            Collider2D[] hits = Physics2D.OverlapPointAll(worldPos);
+            bool hitAnyDuck = false;
             
-            while (time < duration)
+            foreach (var hit in hits)
             {
-                time += Time.deltaTime;
-                float t = Mathf.Clamp01(time / duration);
-                
-                // Công thức Ease Out Back (Nảy ra quá đà một xíu rồi thụt lại)
-                float c1 = 1.70158f;
-                float c3 = c1 + 1f;
-                float ease = 1f + c3 * Mathf.Pow(t - 1f, 3f) + c1 * Mathf.Pow(t - 1f, 2f);
-                if (t >= 1f) ease = 1f;
-
-                // Cập nhật Scale liên tục mỗi khung hình
-                infoBubble.transform.localScale = bubbleOriginalScale * ease;
-                yield return null;
+                if (hit.GetComponent<DuckDragController>() != null)
+                {
+                    hitAnyDuck = true;
+                    break;
+                }
             }
-            infoBubble.transform.localScale = bubbleOriginalScale;
+
+            // Nếu bấm trượt ra ngoài không trung
+            if (!hitAnyDuck)
+            {
+                // Tắt tất cả bảng thông báo
+                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+                foreach (var duck in allDucks)
+                {
+                    if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
+                }
+
+                // Tắt luôn tutorial
+                HideTutorialHand();
+            }
+        }
+    }
+
+    // Được gọi TỪ BÊN TRONG DuckDragController khi 1 con Vịt bị bấm
+    public void OnDuckTapped(DuckDragController duck, bool isBubbleOpening)
+    {
+        // 1. Tắt text intro nếu là lần bấm đầu tiên
+        if (!hasTappedDuckOnce)
+        {
+            hasTappedDuckOnce = true;
+            if (handAnimCoroutine != null) StopCoroutine(handAnimCoroutine);
+            if (handPick != null) handPick.SetActive(false);
+            if (textIntro != null) textIntro.SetActive(false);
+        }
+
+        // 2. Bật/Tắt hướng dẫn kéo thả (ic_hand_drag)
+        if (isBubbleOpening)
+        {
+            if (handDragTutorial != null && seatTarget != null)
+            {
+                if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
+                dragTutorialCoroutine = StartCoroutine(DragTutorialSequence(duck.transform));
+            }
         }
         else
         {
-            Vector3 startScale = infoBubble.transform.localScale;
-            while (time < duration)
-            {
-                time += Time.deltaTime;
-                float t = Mathf.Clamp01(time / duration);
-                
-                // Thu về nhanh dần đều
-                float ease = t * t;
-                infoBubble.transform.localScale = Vector3.Lerp(startScale, Vector3.zero, ease);
-                yield return null;
-            }
-            infoBubble.transform.localScale = Vector3.zero;
-            infoBubble.SetActive(false);
+            HideTutorialHand();
         }
     }
 
+    private void HideTutorialHand()
+    {
+        if (dragTutorialCoroutine != null) StopCoroutine(dragTutorialCoroutine);
+        if (handDragTutorial != null) handDragTutorial.SetActive(false);
+    }
+
     // Hiệu ứng bàn tay mô phỏng Kéo Thả
-    IEnumerator DragTutorialSequence()
+    IEnumerator DragTutorialSequence(Transform duckTransform)
     {
         if (GameDataManager.HasShownDragTutorial) yield break;
 
         while (true)
         {
             // 1. Xuất hiện ở đúng vị trí tương đối bạn đã setup trên Scene
-            handDragTutorial.transform.position = duckCollider.transform.position + handDragOffset; 
+            handDragTutorial.transform.position = duckTransform.position + handDragOffset; 
             handDragTutorial.transform.localScale = handDragOriginalScale;
             handDragTutorial.SetActive(true);
 
@@ -471,19 +439,78 @@ public class LevelIntroManager : MonoBehaviour
         // LƯU LẠI: Đã hướng dẫn kéo thả xong, sau này không bao giờ hiện nữa
         GameDataManager.HasShownDragTutorial = true;
 
-        if (isBubbleOpen)
+        // ĐÓNG tất cả bảng thông báo của tất cả con vịt khi bắt đầu kéo
+        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        foreach (var duck in allDucks)
         {
-            isBubbleOpen = false;
-            ToggleBubble(false);
+            if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
         }
         
         // Chắc chắn giấu bàn tay hướng dẫn
-        if (handDragTutorial != null) handDragTutorial.SetActive(false);
+        HideTutorialHand();
     }
 
     // ==========================================
     // KỊCH BẢN CHIẾN THẮNG (WIN SEQUENCE)
     // ==========================================
+    private bool hasPlayedLoseSequence = false;
+
+    public void OnDuckPlaced()
+    {
+        if (hasPlayedWinSequence || hasPlayedLoseSequence) return;
+
+        currentMoves--;
+        if (PlaySceneUI.Instance != null)
+        {
+            PlaySceneUI.Instance.UpdateMovesText(currentMoves);
+        }
+
+        if (currentMoves <= 0)
+        {
+            PlayLoseSequence();
+        }
+    }
+
+    public void PlayLoseSequence()
+    {
+        if (hasPlayedLoseSequence) return;
+        hasPlayedLoseSequence = true;
+        
+        // Khóa tất cả các con vịt lại không cho kéo nữa
+        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        foreach (var duck in allDucks)
+        {
+            duck.hasWon = true; 
+        }
+
+        StartCoroutine(LoseSequenceCoroutine());
+    }
+
+    private IEnumerator LoseSequenceCoroutine()
+    {
+        // Chờ 0.5s cho con vịt yên vị
+        yield return new WaitForSeconds(0.5f);
+
+        if (PlaySceneUI.Instance != null && PlaySceneUI.Instance.losePanel != null)
+        {
+            PlaySceneUI.Instance.losePanel.SetActive(true);
+            
+            // Hiệu ứng Pop-up y như WinPanel
+            PlaySceneUI.Instance.losePanel.transform.localScale = Vector3.zero;
+            float time = 0;
+            float duration = 0.5f;
+            while (time < duration)
+            {
+                time += Time.deltaTime;
+                float t = time / duration;
+                t = Mathf.Sin(t * Mathf.PI * 0.5f);
+                PlaySceneUI.Instance.losePanel.transform.localScale = Vector3.Lerp(Vector3.zero, Vector3.one, t);
+                yield return null;
+            }
+            PlaySceneUI.Instance.losePanel.transform.localScale = Vector3.one;
+        }
+    }
+
     public void PlayWinSequence()
     {
         if (hasPlayedWinSequence) return;
@@ -494,7 +521,14 @@ public class LevelIntroManager : MonoBehaviour
 
     private IEnumerator WinSequenceCoroutine()
     {
-        // 1. Giảm thời gian đợi xuống còn 1.5 giây
+        // 0. Bắn pháo hoa ăn mừng NGAY LẬP TỨC
+        if (winFireworks != null)
+        {
+            winFireworks.gameObject.SetActive(true);
+            winFireworks.Play(true);
+        }
+
+        // 1. Giảm thời gian đợi xuống còn 1.5 giây để tận hưởng pháo hoa và Vịt nhún nhảy
         yield return new WaitForSeconds(1.5f);
 
         // 2. Đóng cửa xe lại

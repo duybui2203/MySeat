@@ -2,6 +2,12 @@ using UnityEngine;
 
 public class SeatController : MonoBehaviour
 {
+    [Header("--- SEAT LOGIC ---")]
+    public bool isWindowSeat = false; // Tích vào nếu là ghế sát cửa sổ
+    
+    [HideInInspector]
+    public DuckDragController currentOccupant; // Ghi nhớ con vịt nào đang ngồi đây
+
     private SpriteRenderer spriteRenderer;
 
     [Header("--- COLORS ---")]

@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8258427869983937270}
   - component: {fileID: 6128502378689415840}
   m_Layer: 0
-  m_Name: Duck_Player
+  m_Name: Puddle_Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31,7 +31,7 @@ Transform:
   m_GameObject: {fileID: 217656552849959443}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.58, y: -3.23002, z: 0}
+  m_LocalPosition: {x: 0.23, y: -3.23002, z: 0}
   m_LocalScale: {x: 0.41007918, y: 0.41007918, z: 0.41007918}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -100,7 +100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SkeletonAnimation
   skeletonDataAsset: {fileID: 11400000, guid: effad32ea8c6341cab5e3b8e86a11fb2, type: 2}
-  initialSkinName: Skin_01
+  initialSkinName: Skin_03
   fixPrefabOverrideViaMeshFilter: 2
   initialFlipX: 0
   initialFlipY: 0
@@ -127,7 +127,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Body/Body_dance_1
+  _animationName: Body/Body_stand_idle
   loop: 1
   timeScale: 1
 --- !u!33 &3228744318073685101
@@ -226,12 +226,17 @@ MonoBehaviour:
   introManager: {fileID: 8736747391664319372}
   skeletonAnimation: {fileID: 4079465496444810588}
   placeholderSquare: {fileID: 8600514798443250675}
+  infoBubble: {fileID: 6557110135906706150}
   icHandDrag: {fileID: 4536903775505280100}
-  winFireworks: {fileID: 0}
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  sitOffset: {x: 0, y: -0.1, z: 0}
+  hasWon: 0
+  currentSeat: {fileID: 0}
+  requirementType: 2
 --- !u!1 &531691224567406878
 GameObject:
   m_ObjectHideFlags: 0
@@ -1058,7 +1063,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Quack
+  m_text: Waddle
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
   m_sharedMaterial: {fileID: -4852173892204133944, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
@@ -1392,7 +1397,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -125, y: 17}
+  m_AnchoredPosition: {x: -152, y: 17}
   m_SizeDelta: {x: 100, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1016911141092219579
@@ -1423,7 +1428,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "K\xE9o t\xF4i v\xE0o ch\u1ED7 ng\u1ED3i c\u1EE7a t\xF4i"
+  m_text: "T\xF4i mu\u1ED1n ng\u1ED3i 1 m\xECnh"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
   m_sharedMaterial: {fileID: -4852173892204133944, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
@@ -1646,6 +1651,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f11111f8b055e4e519b7c5137f72c055, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
+  isWindowSeat: 1
+  currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
 --- !u!1 &3704703700817305911
@@ -1664,7 +1671,7 @@ GameObject:
   - component: {fileID: 4031324233878651784}
   - component: {fileID: 3327312681894658406}
   m_Layer: 0
-  m_Name: flash_Player
+  m_Name: Waddle_Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1679,7 +1686,7 @@ Transform:
   m_GameObject: {fileID: 3704703700817305911}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.07, y: -3.23002, z: 0}
+  m_LocalPosition: {x: -0.79, y: -3.23002, z: 0}
   m_LocalScale: {x: 0.41007918, y: 0.41007918, z: 0.41007918}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1732,7 +1739,7 @@ MeshRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 7
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &1766602017671893896
@@ -1775,7 +1782,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Body/Body_dance_1
+  _animationName: Body/Body_stand_idle
   loop: 1
   timeScale: 1
 --- !u!33 &6373089337719922734
@@ -1874,12 +1881,17 @@ MonoBehaviour:
   introManager: {fileID: 8736747391664319372}
   skeletonAnimation: {fileID: 1766602017671893896}
   placeholderSquare: {fileID: 8600514798443250675}
+  infoBubble: {fileID: 8795385577926110943}
   icHandDrag: {fileID: 4536903775505280100}
-  winFireworks: {fileID: 0}
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  sitOffset: {x: 0, y: -0.1, z: 0}
+  hasWon: 0
+  currentSeat: {fileID: 0}
+  requirementType: 1
 --- !u!1 &4025184920680738226
 GameObject:
   m_ObjectHideFlags: 0
@@ -2036,7 +2048,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "K\xE9o t\xF4i v\xE0o ch\u1ED7 ng\u1ED3i c\u1EE7a t\xF4i"
+  m_text: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh c\u1EEDa s\u1ED5"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
   m_sharedMaterial: {fileID: -4852173892204133944, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
@@ -3328,6 +3340,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f11111f8b055e4e519b7c5137f72c055, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
+  isWindowSeat: 0
+  currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
 --- !u!1 &8005000053597276042
@@ -3380,16 +3394,18 @@ MonoBehaviour:
   taxiSlideDistance: 15
   taxiSlideDuration: 1
   carBody: {fileID: 1765579471350851361}
+  maxMoves: 10
   topBar: {fileID: 0}
   textIntro: {fileID: 0}
   handPick: {fileID: 0}
   topBarSlideDistance: 400
   topBarSlideDuration: 0.5
-  duckCollider: {fileID: 1511247545150563508}
-  infoBubble: {fileID: 6557110135906706150}
   handDragTutorial: {fileID: 4536903775505280100}
   seatTarget: {fileID: 5806393449575916531}
   winPanel: {fileID: 0}
+  winFireworks: {fileID: 0}
+  hasTappedDuckOnce: 0
+  isIntroFinished: 0
   nonShakingParts: []
 --- !u!1 &8132661388259775275
 GameObject:
@@ -3456,7 +3472,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Quack
+  m_text: Puddle
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
   m_sharedMaterial: {fileID: -4852173892204133944, guid: 423c3d63a398a41b2a84902bcd097c8e, type: 2}
@@ -3679,6 +3695,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f11111f8b055e4e519b7c5137f72c055, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
+  isWindowSeat: 1
+  currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
 --- !u!1 &8406048736019589457

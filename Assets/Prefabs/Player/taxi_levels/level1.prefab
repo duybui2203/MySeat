@@ -225,7 +225,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: -269.95718, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &1905245811032412252
@@ -686,7 +686,7 @@ MonoBehaviour:
   physicsMovementRelativeTo: {fileID: 0}
   updateTiming: 1
   unscaledTime: 0
-  _animationName: Body/Body_dance_1
+  _animationName: Body/Body_stand_idle
   loop: 1
   timeScale: 1
 --- !u!33 &36198836852460462
@@ -785,12 +785,17 @@ MonoBehaviour:
   introManager: {fileID: 550760347344187042}
   skeletonAnimation: {fileID: 4156426895760180896}
   placeholderSquare: {fileID: 2044969456716963825}
+  infoBubble: {fileID: 5105191180219421999}
   icHandDrag: {fileID: 9037439607626961523}
-  winFireworks: {fileID: 0}
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  sitOffset: {x: 0, y: -0.1, z: 0}
+  hasWon: 0
+  currentSeat: {fileID: 0}
+  requirementType: 0
 --- !u!1 &2749987158822772450
 GameObject:
   m_ObjectHideFlags: 0
@@ -1285,16 +1290,18 @@ MonoBehaviour:
   taxiSlideDistance: 15
   taxiSlideDuration: 1
   carBody: {fileID: 272856379236314080}
+  maxMoves: 10
   topBar: {fileID: 0}
   textIntro: {fileID: 0}
   handPick: {fileID: 0}
   topBarSlideDistance: 400
   topBarSlideDuration: 0.5
-  duckCollider: {fileID: 3926465529769907377}
-  infoBubble: {fileID: 5105191180219421999}
   handDragTutorial: {fileID: 9037439607626961523}
   seatTarget: {fileID: 9116556835165167331}
   winPanel: {fileID: 0}
+  winFireworks: {fileID: 0}
+  hasTappedDuckOnce: 0
+  isIntroFinished: 0
   nonShakingParts: []
 --- !u!1 &3897988448756632370
 GameObject:
