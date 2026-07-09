@@ -12,6 +12,7 @@ public class SeatNodeUI : MonoBehaviour
     [Header("--- Kéo thả Ảnh Vàng/Xám vào đây ---")]
     public Sprite seatUnlocked; // Hình ghế vàng
     public Sprite seatLocked;   // Hình ghế xám
+    public Sprite seatHard;     // Hình ghế đỏ (ic_seat_red) cho màn khó
     [Header("--- Màu sắc Đường nối (Line) ---")]
     public Color activeLineColor = new Color(58f/255f, 58f/255f, 58f/255f); // #3A3A3A
     public Color inactiveLineColor = new Color(217f/255f, 217f/255f, 217f/255f); // #D9D9D9
@@ -36,7 +37,11 @@ public class SeatNodeUI : MonoBehaviour
         // 3. Cập nhật Ghế và Đường Nối
         if (isCurrentLevel)
         {
-            if (seatImage != null) seatImage.sprite = seatUnlocked;
+            if (seatImage != null) 
+            {
+                if (levelNumber == 6 && seatHard != null) seatImage.sprite = seatHard;
+                else seatImage.sprite = seatUnlocked;
+            }
             
             if (lineUpObj != null) 
             {
@@ -46,7 +51,12 @@ public class SeatNodeUI : MonoBehaviour
         }
         else
         {
-            if (seatImage != null) seatImage.sprite = seatLocked;
+            if (seatImage != null) 
+            {
+                // Nếu muốn màn chưa mở khóa cũng hiện màu đỏ cho ngầu thì dùng dòng này:
+                if (levelNumber == 6 && seatHard != null) seatImage.sprite = seatHard;
+                else seatImage.sprite = seatLocked;
+            }
             
             if (lineUpObj != null) 
             {

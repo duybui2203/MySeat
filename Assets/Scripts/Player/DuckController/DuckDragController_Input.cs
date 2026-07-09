@@ -164,10 +164,16 @@ public partial class DuckDragController : MonoBehaviour
         }
     }
 
+    // Lưu lại cái ghế cũ trước khi bị nhấc bổng
+    private SeatController previousSeat = null;
+
     void StartDrag(Vector2 screenMousePos)
     {
         isDragging = true;
         lastMousePosition = screenMousePos;
+
+        // Lưu lại cái ghế mình đang ngồi (nếu có)
+        previousSeat = currentSeat;
 
         // Nâng sorting order lên cao nhất để không bị đè nhấp nháy (Z-fighting)
         if (skeletonAnimation != null)
@@ -231,16 +237,27 @@ public partial class DuckDragController : MonoBehaviour
             {
                 DuckDragController oldOccupant = currentHoveredSeat.currentOccupant;
                 
-                // Đổi chỗ vị trí đứng gốc (vỉa hè) cho nhau
-                Vector3 tempPos = this.originalPosition;
-                this.originalPosition = oldOccupant.originalPosition;
-                oldOccupant.originalPosition = tempPos;
+                // KIỂM TRA: Mình được nhấc từ ĐÂU vào cái ghế này?
+                if (this.previousSeat != null)
+                {
+                    // Trưởng hợp 1: Mình cũng đến từ 1 cái ghế!
+                    // -> Nhét thằng cũ sang cái ghế cũ của mình (BAY SANG GHẾ ĐÓ)
+                    oldOccupant.StartCoroutine(oldOccupant.FlyToSeat(this.previousSeat));
+                }
+                else
+                {
+                    // Trường hợp 2: Mình được bốc từ vỉa hè lên!
+                    // -> Đổi chỗ vị trí đứng gốc (vỉa hè) cho nhau và đá thằng cũ về vỉa hè
+                    Vector3 tempPos = this.originalPosition;
+                    this.originalPosition = oldOccupant.originalPosition;
+                    oldOccupant.originalPosition = tempPos;
 
-                // Bật con vịt cũ về vị trí vỉa hè mới của nó
-                oldOccupant.StartCoroutine(oldOccupant.SnapBackToOrigin());
+                    // Bật con vịt cũ về vị trí vỉa hè mới của nó
+                    oldOccupant.StartCoroutine(oldOccupant.SnapBackToOrigin());
+                }
             }
 
-            // Mình chính thức cướp ghế
+            // Mình chính thức cướp ghế mới
             SitOnSeat(currentHoveredSeat);
         }
         else
@@ -260,17 +277,40 @@ public partial class DuckDragController : MonoBehaviour
 
             if (targetDuck != null)
             {
-                // Tráo đổi vị trí gốc trên vỉa hè
-                Vector3 tempPos = this.originalPosition;
-                this.originalPosition = targetDuck.originalPosition;
-                targetDuck.originalPosition = tempPos;
+                if (this.previousSeat != null)
+                {
+                    // Mình đang từ GHẾ bị kéo ra và ném lên người 1 con vịt ở vỉa hè
+                    // -> Con vịt vỉa hè sẽ bay lên chiếm ghế cũ của mình, còn mình thay chỗ nó ở vỉa hè
+                    this.originalPosition = targetDuck.originalPosition;
+                    targetDuck.StartCoroutine(targetDuck.FlyToSeat(this.previousSeat));
+                    StartCoroutine(this.SnapBackToOrigin());
+                }
+                else
+                {
+                    // Cả 2 đều từ vỉa hè -> Tráo đổi vị trí gốc trên vỉa hè
+                    Vector3 tempPos = this.originalPosition;
+                    this.originalPosition = targetDuck.originalPosition;
+                    targetDuck.originalPosition = tempPos;
 
-                // Bắt con kia nhường chỗ và bay sang chỗ mới
-                targetDuck.StartCoroutine(targetDuck.SnapBackToOrigin());
+                    // Bắt con kia nhường chỗ và bay sang chỗ mới
+                    targetDuck.StartCoroutine(targetDuck.SnapBackToOrigin());
+                    StartCoroutine(this.SnapBackToOrigin());
+                }
             }
-
-            // Thả trượt ra ngoài -> Bật ngược về chỗ gốc (vỉa hè)
-            StartCoroutine(SnapBackToOrigin());
+            else
+            {
+                // Thả trượt ra ngoài, không trúng ghế cũng không trúng vịt nào trên vỉa hè
+                if (this.previousSeat != null)
+                {
+                    // Nếu trước đó đang ngồi ghế -> Quay về ghế đó!
+                    StartCoroutine(FlyToSeat(this.previousSeat));
+                }
+                else
+                {
+                    // Nếu trước đó đứng ở vỉa hè -> Bật ngược về chỗ gốc (vỉa hè)
+                    StartCoroutine(SnapBackToOrigin());
+                }
+            }
         }
     }
 
@@ -333,6 +373,49 @@ public partial class DuckDragController : MonoBehaviour
         UpdateFaceExpression();
     }
 
+    // Coroutine dùng để bay mượt mà từ ghế này sang ghế kia khi bị cướp chỗ
+    public IEnumerator FlyToSeat(SeatController targetSeat)
+    {
+        // Xóa logic ghế hiện tại (nếu có)
+        if (currentSeat != null && currentSeat.currentOccupant == this)
+        {
+            currentSeat.currentOccupant = null;
+            currentSeat = null;
+        }
+
+        // Ép vào trạng thái bay
+        SetSpineAnimation("Body/Body_drag", true);
+        if (skeletonAnimation != null) skeletonAnimation.skeleton.SetAttachment("shadow", null);
+
+        // Nâng Sorting Order lên để lúc bay không bị chìm
+        if (skeletonAnimation != null)
+        {
+            MeshRenderer mr = skeletonAnimation.GetComponent<MeshRenderer>();
+            if (mr != null) mr.sortingOrder = 100;
+        }
+
+        float time = 0;
+        Vector3 startPos = transform.position;
+        Vector3 targetPos = targetSeat.transform.position + sitOffset;
+        Quaternion startRot = transform.rotation;
+
+        while (time < 1f)
+        {
+            time += Time.deltaTime * snapBackSpeed;
+            float t = Mathf.Clamp01(time);
+            float ease = 1f - (1f - t) * (1f - t); 
+            
+            transform.position = Vector3.Lerp(startPos, targetPos, ease);
+            transform.rotation = Quaternion.Lerp(startRot, Quaternion.identity, ease);
+            
+            if (t >= 1f) break;
+            yield return null;
+        }
+        
+        // Bay tới nơi thì hạ cánh và chiếm ghế
+        SitOnSeat(targetSeat);
+    }
+
     // Hàm gọi khi thả trúng ghế
     void SitOnSeat(SeatController seat)
     {
@@ -387,18 +470,76 @@ public partial class DuckDragController : MonoBehaviour
             introManager.OnDuckPlaced(); 
         }
 
-        // KIỂM TRA NẾU NGỒI SAI THÌ HIỆN THÔNG BÁO BONG BÓNG (Hiệu ứng gõ chữ)
-        if (!IsHappy() && currentSeat != null)
+        // KIỂM TRA NẾU NGỒI SAI THÌ HIỆN THÔNG BÁO BONG BÓNG (Kiểm tra cho TẤT CẢ con Vịt trên bàn)
+        // Vì hành động của con Vịt này (ví dụ Ồn ào) có thể làm con Vịt khác đang vui thành buồn!
+        DuckDragController[] allDucksForHint = FindObjectsOfType<DuckDragController>();
+        foreach(var duck in allDucksForHint)
+        {
+            duck.CheckAndShowMyWrongHint();
+        }
+    }
+
+    public void CheckAndShowMyWrongHint()
+    {
+        if (currentSeat == null || IsHappy()) return;
+
+        int failedIndex = GetFailedRequirementIndex();
+        if (failedIndex != -1)
         {
             string msg = "";
-            if (requirementType == DuckRequirementType.WindowSeat)
-                msg = "có phải cạnh cửa sổ đâu";
-            else if (requirementType == DuckRequirementType.IsolatedSeat)
-                msg = "Tôi muốn ngồi 1 mình";
-            else if (requirementType == DuckRequirementType.NextToFriend)
+
+            if (hintProfiles != null && failedIndex < hintProfiles.Count && hintProfiles[failedIndex] != null)
             {
-                // Nếu muốn chuyên nghiệp hơn có thể lấy: targetFriend.gameObject.name.Replace("_Player", "")
-                msg = "Honk, bạn đâu rồi ?"; 
+                msg = hintProfiles[failedIndex].wrongHint;
+            }
+            else 
+            {
+                if (requirementTypes != null && failedIndex < requirementTypes.Count)
+                {
+                    var failedReq = requirementTypes[failedIndex];
+                    if (failedReq == DuckRequirementType.WindowSeat)
+                        msg = "có phải cạnh cửa sổ đâu";
+                    else if (failedReq == DuckRequirementType.IsolatedSeat)
+                        msg = "Tôi muốn ngồi 1 mình";
+                    else if (failedReq == DuckRequirementType.NextToFriend)
+                    {
+                        string friendName = targetFriend != null ? targetFriend.GetDuckName() : "bạn";
+                        msg = friendName + ", bạn đâu rồi ?"; 
+                    }
+                    else if (failedReq == DuckRequirementType.NotNextToEnemy)
+                    {
+                        string enemyName = targetEnemy != null ? targetEnemy.GetDuckName() : "người đó";
+                        msg = "Tôi đã bảo không ngồi cạnh " + enemyName + " mà!"; 
+                    }
+                    else if (failedReq == DuckRequirementType.HatesLoudMusic)
+                        msg = "Ồn ào quá!";
+                    else if (failedReq == DuckRequirementType.Row1Seat)
+                        msg = "Đây không phải hàng số 1";
+                    else if (failedReq == DuckRequirementType.Row2Seat)
+                        msg = "Đây không phải hàng số 2";
+                    else if (failedReq == DuckRequirementType.Row3Seat)
+                        msg = "Đây không phải hàng số 3";
+                    else if (failedReq == DuckRequirementType.HatesBadSmell)
+                        msg = "Hôi quá!";
+                    else if (failedReq == DuckRequirementType.LikesPerfume)
+                        msg = "Ở đây không có mùi nước hoa";
+                }
+            }
+
+            if (!string.IsNullOrEmpty(msg) && targetFriend != null)
+            {
+                msg = msg.Replace("{friend}", targetFriend.GetDuckName());
+            }
+            if (!string.IsNullOrEmpty(msg) && targetEnemy != null)
+            {
+                msg = msg.Replace("{enemy}", targetEnemy.GetDuckName());
+            }
+
+            // Trỏ mũi tên nếu lỗi liên quan đến bạn bè
+            if (requirementTypes != null && failedIndex >= 0 && failedIndex < requirementTypes.Count 
+                && requirementTypes[failedIndex] == DuckRequirementType.NextToFriend && targetFriend != null)
+            {
+                targetFriend.ShowPointer();
             }
 
             if (!string.IsNullOrEmpty(msg) && infoBubbleWrong != null)

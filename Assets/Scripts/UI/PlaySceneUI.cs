@@ -17,6 +17,7 @@ public class PlaySceneUI : MonoBehaviour
     public GameObject losePanel;      // Kéo panel Lose vào đây
     public Button btnExit;            // Kéo nút Home/Exit trên Lose Panel vào đây
     public ParticleSystem winFireworks; // Kéo cục MyAwesomeFirework từ Canvas vào đây
+    public CanvasGroup hardPanel;     // Kéo cái HardPanel ở ngoài PlayScene vào đây (Nhớ Add Component CanvasGroup cho nó)
 
     void Awake()
     {

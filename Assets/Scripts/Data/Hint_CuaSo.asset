@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d9348c9211c46d09530029ec210040, type: 3}
+  m_Name: Hint_CuaSo
+  m_EditorClassIdentifier: Assembly-CSharp::HintProfile
+  normalHint: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh c\u1EEDa s\u1ED5"
+  wrongHint: "c\xF3 ph\u1EA3i c\u1EA1nh c\u1EEDa s\u1ED5 \u0111\xE2u"

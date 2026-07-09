@@ -57,6 +57,7 @@ MonoBehaviour:
   levelText: {fileID: 2666312477015407407}
   seatUnlocked: {fileID: 4914274000900275955, guid: fdb080b97ddef49838c84ac422d8efc0, type: 3}
   seatLocked: {fileID: 710241408594546819, guid: 26e88ba1c5eb6404aa199f53b23ce6d5, type: 3}
+  seatHard: {fileID: -644320813905827209, guid: 71bb2fb35c4814e1bb546ccdae3600de, type: 3}
   activeLineColor: {r: 0.22745098, g: 0.22745098, b: 0.22745098, a: 1}
   inactiveLineColor: {r: 0.8509804, g: 0.8509804, b: 0.8509804, a: 1}
 --- !u!114 &4607289828717058438

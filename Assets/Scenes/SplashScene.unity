@@ -366,7 +366,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SplashLoading
   loadingFill: {fileID: 1516019317}
   loadingText: {fileID: 0}
-  loadingTime: 2
+  loadingTime: 1
   nextSceneName: HomeScene
   clearDataOnLaunch: 1
 --- !u!4 &247010758

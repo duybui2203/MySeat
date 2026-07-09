@@ -15,6 +15,25 @@ public partial class DuckDragController : MonoBehaviour
             yield break;
         }
 
+        // Bổ sung: Ép Bong bóng sai lên lớp trên (Dùng cho Canvas)
+        Canvas canvas = infoBubbleWrong.GetComponent<Canvas>();
+        if (canvas != null)
+        {
+            canvas.overrideSorting = true;
+            canvas.sortingOrder = 100; // Đẩy hẳn lên 100 để đè vịt
+        }
+        else
+        {
+            // Dự phòng nếu không phải Canvas thì dùng SortingGroup
+            UnityEngine.Rendering.SortingGroup sg = infoBubbleWrong.GetComponent<UnityEngine.Rendering.SortingGroup>();
+            if (sg == null) sg = infoBubbleWrong.AddComponent<UnityEngine.Rendering.SortingGroup>();
+            sg.sortingOrder = 100;
+        }
+        
+        // SỬA LỖI Z-AXIS: Kéo Bong bóng nhô hẳn ra phía trước Camera để dứt điểm vụ bị đè
+        Vector3 localPos = infoBubbleWrong.transform.localPosition;
+        localPos.z = -5f; // Trục Z càng âm thì càng gần mặt người chơi
+        infoBubbleWrong.transform.localPosition = localPos;
         infoBubbleWrong.SetActive(true);
         txt.gameObject.SetActive(true);
         
@@ -37,11 +56,38 @@ public partial class DuckDragController : MonoBehaviour
         txt.maxVisibleCharacters = 99999; 
     }
 
-    public void ShowPointer()
+    [Header("--- HÌNH MŨI TÊN ---")]
+    public Sprite arrowWhite;
+    public Sprite arrowRed;
+
+    public void ShowPointer(bool isEnemy = false)
     {
         if (pointDuck != null)
         {
             pointDuck.SetActive(true);
+            
+            // Đổi hình ảnh mũi tên dựa vào việc chỉ bạn hay chỉ thù
+            Transform arrowObj = pointDuck.transform.Find("arrow");
+            if (arrowObj != null)
+            {
+                // Kiểm tra xem mũi tên đang dùng Image (UI) hay SpriteRenderer (2D)
+                UnityEngine.UI.Image img = arrowObj.GetComponent<UnityEngine.UI.Image>();
+                if (img != null)
+                {
+                    if (isEnemy && arrowRed != null) img.sprite = arrowRed;
+                    else if (!isEnemy && arrowWhite != null) img.sprite = arrowWhite;
+                }
+                else
+                {
+                    SpriteRenderer sr = arrowObj.GetComponent<SpriteRenderer>();
+                    if (sr != null)
+                    {
+                        if (isEnemy && arrowRed != null) sr.sprite = arrowRed;
+                        else if (!isEnemy && arrowWhite != null) sr.sprite = arrowWhite;
+                    }
+                }
+            }
+
             if (bounceCoroutine != null) StopCoroutine(bounceCoroutine);
             bounceCoroutine = StartCoroutine(BouncingPointer());
         }
@@ -60,13 +106,20 @@ public partial class DuckDragController : MonoBehaviour
     private IEnumerator BouncingPointer()
     {
         Vector3 startPos = pointDuck.transform.localPosition;
-        float speed = 6f; // Tốc độ nhún nhảy
-        float height = 0.3f; // Độ cao nhún nhảy
+        float speed = 8f; // Tốc độ nhún
+        float distance = 0.2f; // Quãng đường nhún
+
+        // BÍ QUYẾT TẠI ĐÂY:
+        // Thay vì dùng trục Y thẳng đứng, chúng ta sẽ lấy hướng đâm thẳng từ mũi tên vào con Vịt!
+        // startPos.normalized chính là đường chéo nối từ vị trí bạn đặt mũi tên đến tâm con vịt.
+        Vector3 bounceDirection = startPos.normalized;
 
         while (true)
         {
-            float newY = startPos.y + Mathf.Sin(Time.time * speed) * height;
-            pointDuck.transform.localPosition = new Vector3(startPos.x, newY, startPos.z);
+            float wave = Mathf.Sin(Time.time * speed) * distance;
+            
+            // Mũi tên sẽ trượt theo đúng đường chéo nối vào con vịt
+            pointDuck.transform.localPosition = startPos + (bounceDirection * wave);
             yield return null;
         }
     }
@@ -78,33 +131,58 @@ public partial class DuckDragController : MonoBehaviour
             bool isActive = infoBubble.activeSelf;
             infoBubble.SetActive(!isActive);
 
-            // Bật/Tắt mũi tên trỏ vào người bạn thân
-            if (targetFriend != null)
+            if (!isActive) // Vừa được bật lên
             {
-                if (!isActive) // Vừa được bật lên
-                    targetFriend.ShowPointer();
+                // Bổ sung: Ép Bong bóng gợi ý lên lớp trên (Dùng cho Canvas)
+                Canvas canvas = infoBubble.GetComponent<Canvas>();
+                if (canvas != null)
+                {
+                    canvas.overrideSorting = true;
+                    canvas.sortingOrder = 100;
+                }
                 else
-                    targetFriend.HidePointer();
+                {
+                    UnityEngine.Rendering.SortingGroup sg = infoBubble.GetComponent<UnityEngine.Rendering.SortingGroup>();
+                    if (sg == null) sg = infoBubble.AddComponent<UnityEngine.Rendering.SortingGroup>();
+                    sg.sortingOrder = 100;
+                }
+                
+                // SỬA LỖI Z-AXIS: Kéo Bong bóng nhô hẳn ra phía trước Camera
+                Vector3 localPos = infoBubble.transform.localPosition;
+                localPos.z = -5f; // Kéo ra đằng trước
+                infoBubble.transform.localPosition = localPos;
+
+                // Tắt tất cả bong bóng và mũi tên của các con Vịt khác trước
+                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+                foreach (var duck in allDucks)
+                {
+                    if (duck != this && duck.infoBubble != null)
+                    {
+                        duck.infoBubble.SetActive(false);
+                    }
+                    duck.HidePointer(); // Tắt toàn bộ mũi tên trên sân
+                }
+
+                // Sau đó mới BẬT mũi tên của con bạn/kẻ thù lên
+                if (targetFriend != null)
+                {
+                    targetFriend.ShowPointer(false);
+                }
+                if (targetEnemy != null)
+                {
+                    targetEnemy.ShowPointer(true);
+                }
+            }
+            else // Vừa bị tắt đi
+            {
+                if (targetFriend != null) targetFriend.HidePointer();
+                if (targetEnemy != null) targetEnemy.HidePointer();
             }
 
             // Báo cáo lại cho Quản lý (để tắt Text intro và bật Bàn tay kéo)
             if (introManager != null)
             {
                 introManager.OnDuckTapped(this, !isActive);
-            }
-
-            // Tắt bong bóng của mấy con Vịt khác (nếu đang mở) để màn hình không bị rối
-            if (!isActive)
-            {
-                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-                foreach (var duck in allDucks)
-                {
-                    if (duck != this)
-                    {
-                        if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
-                        if (duck.targetFriend != null) duck.targetFriend.HidePointer();
-                    }
-                }
             }
         }
     }

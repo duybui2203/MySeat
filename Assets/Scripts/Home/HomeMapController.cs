@@ -16,6 +16,9 @@ public class HomeMapController : MonoBehaviour
     public RectTransform topBarCoinIcon; // Kéo Icon Đồng Tiền trên TopBar vào đây
     public TextMeshProUGUI topBarCoinText; // Kéo Text chứa số tiền vào đây
 
+    [Header("--- HARD LEVEL SETTINGS ---")]
+    public GameObject hardUI; // Kéo object "Hard" vào đây
+
     private int totalLevelsInGame = 10; 
     private SeatNodeUI[] generatedSeats;
 
@@ -50,6 +53,12 @@ public class HomeMapController : MonoBehaviour
         
         // Nếu vừa thắng, map sẽ hiển thị như lúc chưa thắng (để tí nữa biểu diễn hiệu ứng mở khóa)
         int startingLevelToBuild = (justCompletedLevel != -1) ? justCompletedLevel : unlockedLevel;
+
+        // Bật/tắt cục UI Hard nếu đang ở Level 6
+        if (hardUI != null)
+        {
+            hardUI.SetActive(unlockedLevel == 6);
+        }
 
         BuildMap(startingLevelToBuild);
 

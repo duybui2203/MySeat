@@ -1,0 +1,123 @@
+--- /Users/buiduy/Documents/MySeat/Assets/Scripts/Player/base_level/BaseLevelManager.cs
++++ /Users/buiduy/Documents/MySeat/Assets/Scripts/Player/base_level/BaseLevelManager.cs
+@@ -6,2 +6,6 @@
+ {
++    [Header("--- HARD LEVEL SETTINGS ---")]
++    public bool isHardLevel = false;
++    public float hardLevelDisplayTime = 1.0f;
++
+     [Header("--- LEVEL SETTINGS (MOVES) ---")]
+@@ -26,2 +30,5 @@
+ 
++    protected DuckDragController[] allDucks;
++    protected System.Collections.Generic.Dictionary<DuckDragController, Vector3> originalDuckScales;
++
+     protected Vector2 topBarOriginalPos;
+@@ -95,4 +102,17 @@
+ 
++        // 0. TÌM VÀ GIẤU TẤT CẢ CÁC CON VỊT NGAY LẬP TỨC (Scale = 0)
++        allDucks = FindObjectsOfType<DuckDragController>();
++        System.Array.Sort(allDucks, (a, b) => a.transform.GetSiblingIndex().CompareTo(b.transform.GetSiblingIndex()));
++        originalDuckScales = new System.Collections.Generic.Dictionary<DuckDragController, Vector3>();
++        foreach (var duck in allDucks)
++        {
++            if (duck != null)
++            {
++                originalDuckScales[duck] = duck.transform.localScale;
++                duck.transform.localScale = Vector3.zero;
++            }
++        }
++
+         StartCoroutine(LevelIntroRoutine());
+     }
+ 
+-    protected abstract IEnumerator LevelIntroRoutine();
++    protected virtual IEnumerator LevelIntroRoutine()
++    {
++        yield return StartCoroutine(PlayHardPanelAndDuckPopUp());
++        yield return StartCoroutine(ShowSharedUIIntro());
++    }
++
++    protected IEnumerator PlayHardPanelAndDuckPopUp()
++    {
++        if (isHardLevel && PlaySceneUI.Instance != null && PlaySceneUI.Instance.hardPanel != null)
++        {
++            CanvasGroup hardIntro = PlaySceneUI.Instance.hardPanel;
++            hardIntro.gameObject.SetActive(true);
++            hardIntro.alpha = 0f;
++            hardIntro.transform.localScale = Vector3.one * 0.5f;
++
++            float introTime = 0.4f;
++            for (float t = 0; t < introTime; t += Time.deltaTime)
++            {
++                float normalized = t / introTime;
++                hardIntro.alpha = normalized; 
++                float c1 = 1.70158f;
++                float c3 = c1 + 1f;
++                float ease = 1f + c3 * Mathf.Pow(normalized - 1f, 3f) + c1 * Mathf.Pow(normalized - 1f, 2f);
++                hardIntro.transform.localScale = Vector3.one * Mathf.Lerp(0.5f, 1f, ease);
++                yield return null;
++            }
++            hardIntro.alpha = 1f;
++            hardIntro.transform.localScale = Vector3.one;
++
++            yield return new WaitForSeconds(hardLevelDisplayTime);
++
++            float fadeTime = 0.4f;
++            for (float t = 0; t < fadeTime; t += Time.deltaTime)
++            {
++                float normalized = t / fadeTime;
++                hardIntro.alpha = 1f - normalized;
++                hardIntro.transform.localScale = Vector3.one * Mathf.Lerp(1f, 1.3f, normalized); 
++                yield return null;
++            }
++            
++            hardIntro.gameObject.SetActive(false);
++            hardIntro.alpha = 1f; 
++            hardIntro.transform.localScale = Vector3.one; 
++        }
++
++        yield return new WaitForSeconds(0.3f);
++
++        foreach (var duck in allDucks)
++        {
++            if (duck != null)
++            {
++                Vector3 targetScale = originalDuckScales.ContainsKey(duck) ? originalDuckScales[duck] : Vector3.one;
++                StartCoroutine(PopScaleRoutine(duck.transform, targetScale, 0.4f));
++
++                if (duck.skeletonAnimation != null && duck.skeletonAnimation.state != null)
++                {
++                    var track = duck.skeletonAnimation.state.GetCurrent(0);
++                    if (track != null)
++                    {
++                        track.TrackTime = Random.Range(0f, 1f); 
++                    }
++                }
++                yield return new WaitForSeconds(0.15f); 
++            }
++        }
++        yield return new WaitForSeconds(0.2f);
++    }
++
++    protected IEnumerator PopScaleRoutine(Transform target, Vector3 targetScale, float duration)
++    {
++        float time = 0;
++        while (time < duration)
++        {
++            time += Time.deltaTime;
++            float t = Mathf.Clamp01(time / duration);
++            
++            float c1 = 1.70158f;
++            float c3 = c1 + 1f;
++            float ease = 1f + c3 * Mathf.Pow(t - 1f, 3f) + c1 * Mathf.Pow(t - 1f, 2f);
++            if (t >= 1f) ease = 1f;
++
++            if (target != null)
++            {
++                target.localScale = Vector3.LerpUnclamped(Vector3.zero, targetScale, ease);
++            }
++            yield return null;
++        }
++        if (target != null) target.localScale = targetScale;
++    }

@@ -381,7 +381,7 @@ Transform:
   m_GameObject: {fileID: 2046660246992914132}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.00406, y: 0.00002, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -786,16 +786,24 @@ MonoBehaviour:
   skeletonAnimation: {fileID: 4156426895760180896}
   placeholderSquare: {fileID: 2044969456716963825}
   infoBubble: {fileID: 5105191180219421999}
+  infoBubbleWrong: {fileID: 0}
   icHandDrag: {fileID: 9037439607626961523}
+  targetFriend: {fileID: 0}
+  targetEnemy: {fileID: 0}
+  pointDuck: {fileID: 0}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
+  originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementType: 0
+  requirementTypes: 
+  arrowWhite: {fileID: 0}
+  arrowRed: {fileID: 0}
 --- !u!1 &2749987158822772450
 GameObject:
   m_ObjectHideFlags: 0
@@ -1284,13 +1292,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8af3ea4cf7aef4c85904a91b9e217c96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelIntroManager
-  taxiContainer: {fileID: 1104302381075280314}
-  doorClose: {fileID: 2149406668000714589}
-  doorOpen: {fileID: 554180716819125600}
-  taxiSlideDistance: 15
-  taxiSlideDuration: 1
-  carBody: {fileID: 272856379236314080}
   maxMoves: 10
+  useTextIntro: 1
   topBar: {fileID: 0}
   textIntro: {fileID: 0}
   handPick: {fileID: 0}
@@ -1302,6 +1305,12 @@ MonoBehaviour:
   winFireworks: {fileID: 0}
   hasTappedDuckOnce: 0
   isIntroFinished: 0
+  taxiContainer: {fileID: 1104302381075280314}
+  doorClose: {fileID: 2149406668000714589}
+  doorOpen: {fileID: 554180716819125600}
+  taxiSlideDistance: 15
+  taxiSlideDuration: 1
+  carBody: {fileID: 272856379236314080}
   nonShakingParts: []
 --- !u!1 &3897988448756632370
 GameObject:

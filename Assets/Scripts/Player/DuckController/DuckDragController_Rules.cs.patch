@@ -1,0 +1,54 @@
+--- /Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Rules.cs
++++ /Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Rules.cs
+@@ -76,2 +76,5 @@
+                     break;
++                case DuckRequirementType.LikesPerfume:
++                    passed = CheckLikesPerfumeByRaycast();
++                    break;
+                 case DuckRequirementType.AnySeat:
+@@ -326,2 +329,46 @@
+     }
++
++    private bool CheckLikesPerfumeByRaycast()
++    {
++        if (currentSeat == null) return false;
++
++        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
++        
++        foreach (Vector2 dir in directions)
++        {
++            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
++            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
++            
++            SeatController closestSeat = null;
++            float minDistance = float.MaxValue;
++
++            foreach (var hit in hits)
++            {
++                SeatController seat = hit.collider.GetComponent<SeatController>();
++                if (seat != null && seat != currentSeat)
++                {
++                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
++                    if (dist < minDistance)
++                    {
++                        minDistance = dist;
++                        closestSeat = seat;
++                    }
++                }
++            }
++
++            if (closestSeat != null)
++            {
++                if (closestSeat.currentOccupant != null)
++                {
++                    if (closestSeat.currentOccupant.requirementTypes.Contains(DuckRequirementType.WearsPerfume))
++                    {
++                        return true; 
++                    }
++                }
++            }
++        }
++        
++        return false;
++    }
+ }
