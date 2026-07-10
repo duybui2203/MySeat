@@ -523,6 +523,18 @@ public partial class DuckDragController : MonoBehaviour
                         msg = "Hôi quá!";
                     else if (failedReq == DuckRequirementType.LikesPerfume)
                         msg = "Ở đây không có mùi nước hoa";
+                    else if (failedReq == DuckRequirementType.HatesDirtySeat)
+                        msg = "Ghế dơ quá, tôi không ngồi đâu!";
+                    else if (failedReq == DuckRequirementType.WantsBrightSeat)
+                        msg = "Tối quá, tôi muốn ngồi chỗ có đèn!";
+                    else if (failedReq == DuckRequirementType.WantsDarkSeat)
+                        msg = "Chói mắt quá, tôi muốn ngồi chỗ tối!";
+                    else if (failedReq == DuckRequirementType.NextToTwoFriends)
+                    {
+                        string f1 = targetFriend != null ? targetFriend.GetDuckName() : "bạn thứ nhất";
+                        string f2 = targetFriend2 != null ? targetFriend2.GetDuckName() : "bạn thứ hai";
+                        msg = "Cho tôi ngồi cạnh " + f1 + " hoặc " + f2 + " đi!";
+                    }
                 }
             }
 
@@ -536,10 +548,18 @@ public partial class DuckDragController : MonoBehaviour
             }
 
             // Trỏ mũi tên nếu lỗi liên quan đến bạn bè
-            if (requirementTypes != null && failedIndex >= 0 && failedIndex < requirementTypes.Count 
-                && requirementTypes[failedIndex] == DuckRequirementType.NextToFriend && targetFriend != null)
+            if (requirementTypes != null && failedIndex >= 0 && failedIndex < requirementTypes.Count)
             {
-                targetFriend.ShowPointer();
+                var failedReq = requirementTypes[failedIndex];
+                if (failedReq == DuckRequirementType.NextToFriend && targetFriend != null)
+                {
+                    targetFriend.ShowPointer();
+                }
+                else if (failedReq == DuckRequirementType.NextToTwoFriends)
+                {
+                    if (targetFriend != null) targetFriend.ShowPointer();
+                    if (targetFriend2 != null) targetFriend2.ShowPointer();
+                }
             }
 
             if (!string.IsNullOrEmpty(msg) && infoBubbleWrong != null)

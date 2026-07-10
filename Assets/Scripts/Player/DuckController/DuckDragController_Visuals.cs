@@ -168,6 +168,10 @@ public partial class DuckDragController : MonoBehaviour
                 {
                     targetFriend.ShowPointer(false);
                 }
+                if (targetFriend2 != null)
+                {
+                    targetFriend2.ShowPointer(false);
+                }
                 if (targetEnemy != null)
                 {
                     targetEnemy.ShowPointer(true);
@@ -176,13 +180,63 @@ public partial class DuckDragController : MonoBehaviour
             else // Vừa bị tắt đi
             {
                 if (targetFriend != null) targetFriend.HidePointer();
+                if (targetFriend2 != null) targetFriend2.HidePointer();
                 if (targetEnemy != null) targetEnemy.HidePointer();
+            }
+
+            // Luôn cập nhật icon check/cancel khi infoBubble đang bật
+            if (!isActive)
+            {
+                UpdateHintCheckmarks();
             }
 
             // Báo cáo lại cho Quản lý (để tắt Text intro và bật Bàn tay kéo)
             if (introManager != null)
             {
                 introManager.OnDuckTapped(this, !isActive);
+            }
+        }
+    }
+
+    public void UpdateHintCheckmarks()
+    {
+        if (infoBubble == null || requirementTypes == null) return;
+        
+        Transform container = infoBubble.transform.Find("Bubble_Container");
+        if (container == null) return;
+
+        int maxHints = hintProfiles != null && hintProfiles.Count > 0 ? hintProfiles.Count : requirementTypes.Count;
+        int profileIndex = 0;
+
+        foreach (Transform child in container)
+        {
+            if (child.name.StartsWith("hint"))
+            {
+                if (profileIndex < maxHints)
+                {
+                    Transform checkbox = child.Find("checkbox");
+                    if (checkbox != null)
+                    {
+                        Transform icCheck = checkbox.Find("ic_check");
+                        Transform icCancel = checkbox.Find("ic_cancel");
+
+                        // Nếu vịt chưa có ghế -> Ẩn cả 2
+                        if (currentSeat == null)
+                        {
+                            if (icCheck != null) icCheck.gameObject.SetActive(false);
+                            if (icCancel != null) icCancel.gameObject.SetActive(false);
+                        }
+                        else
+                        {
+                            bool passed = CheckRequirement(profileIndex);
+                            
+                            // Thỏa mãn -> hiện check, tắt cancel. Không thỏa -> hiện cancel, tắt check
+                            if (icCheck != null) icCheck.gameObject.SetActive(passed);
+                            if (icCancel != null) icCancel.gameObject.SetActive(!passed);
+                        }
+                    }
+                }
+                profileIndex++;
             }
         }
     }
@@ -222,6 +276,12 @@ public partial class DuckDragController : MonoBehaviour
         else
         {
             SetSpineSkin(baseSkinName);
+        }
+
+        // Cập nhật checkmark live trên UI (Nếu bong bóng đang mở)
+        if (infoBubble != null && infoBubble.activeSelf)
+        {
+            UpdateHintCheckmarks();
         }
     }
 

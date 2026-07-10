@@ -16,7 +16,11 @@ public enum DuckRequirementType
     SmellsBad,      // Tính chất: Chưa tắm (Gây mùi hôi)
     HatesBadSmell,  // Điều kiện: Không chịu được mùi hôi, ghét ngồi cạnh con mang tính chất SmellsBad
     WearsPerfume,   // Tính chất: Thích dùng nhiều nước hoa
-    LikesPerfume    // Điều kiện: Bắt buộc phải ngồi cạnh ít nhất 1 con mang tính chất WearsPerfume
+    LikesPerfume,   // Điều kiện: Bắt buộc phải ngồi cạnh ít nhất 1 con mang tính chất WearsPerfume
+    HatesDirtySeat, // Điều kiện: Không muốn ngồi ghế bẩn
+    WantsBrightSeat,// Điều kiện: Muốn ngồi chỗ có đèn sáng (Công viên)
+    WantsDarkSeat,  // Điều kiện: Muốn ngồi chỗ bóng tối (Công viên)
+    NextToTwoFriends// Điều kiện: Ngồi cạnh cả 2 người bạn cùng lúc
 }
 
 public partial class DuckDragController : MonoBehaviour
@@ -29,6 +33,7 @@ public partial class DuckDragController : MonoBehaviour
     public GameObject infoBubbleWrong;          // Kéo cái InfoBubbleWrong (mới tạo) vào đây
     public GameObject icHandDrag;               // Bàn tay lúc đang kéo 
     public DuckDragController targetFriend;     // Đối tượng bạn bè cần ngồi cạnh (Dành cho luật NextToFriend)
+    public DuckDragController targetFriend2;    // Đối tượng bạn bè THỨ 2 cần ngồi cạnh (Dành cho luật NextToTwoFriends)
     public DuckDragController targetEnemy;      // Đối tượng kẻ thù không muốn ngồi cạnh (Dành cho luật NotNextToEnemy)
     public GameObject pointDuck;                // Mũi tên chỉ vào đầu con vịt này (Dành cho hiệu ứng chỉ điểm)
 

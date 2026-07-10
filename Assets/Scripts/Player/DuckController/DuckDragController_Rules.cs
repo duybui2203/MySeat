@@ -38,59 +38,104 @@ public partial class DuckDragController : MonoBehaviour
 
         for (int i = 0; i < requirementTypes.Count; i++)
         {
-            var req = requirementTypes[i];
-            bool passed = true;
-
-            switch (req)
+            if (!CheckRequirement(i))
             {
-                case DuckRequirementType.WindowSeat:
-                    passed = currentSeat.isWindowSeat;
-                    break;
-                case DuckRequirementType.IsolatedSeat:
-                    passed = CheckIsolatedSeatByRaycast();
-                    break;
-                case DuckRequirementType.NextToFriend:
-                    passed = CheckNextToFriendByRaycast();
-                    break;
-                case DuckRequirementType.PlaysLoudMusic:
-                    passed = true; // Bản thân nó thì không bị lỗi gì
-                    break;
-                case DuckRequirementType.HatesLoudMusic:
-                    passed = CheckHatesLoudMusicByRaycast();
-                    break;
-                case DuckRequirementType.NotNextToEnemy:
-                    passed = CheckNotNextToEnemyByRaycast();
-                    break;
-                case DuckRequirementType.Row1Seat:
-                    passed = currentSeat.isRow1;
-                    break;
-                case DuckRequirementType.Row2Seat:
-                    passed = currentSeat.isRow2;
-                    break;
-                case DuckRequirementType.Row3Seat:
-                    passed = currentSeat.isRow3;
-                    break;
-                case DuckRequirementType.SmellsBad:
-                case DuckRequirementType.WearsPerfume:
-                    passed = true; 
-                    break;
-                case DuckRequirementType.HatesBadSmell:
-                    passed = CheckHatesBadSmellByRaycast();
-                    break;
-                case DuckRequirementType.LikesPerfume:
-                    passed = CheckLikesPerfumeByRaycast();
-                    break;
-                case DuckRequirementType.AnySeat:
-                default:
-                    passed = true;
-                    break;
+                return i; // Trả về số thứ tự (index) của điều kiện bị sai
             }
-
-            if (!passed) return i; // Trả về số thứ tự (index) của điều kiện bị sai
         }
 
         return -1; // -1 nghĩa là không có lỗi nào cả (Thỏa mãn hết)
     }
+
+    public bool CheckRequirement(int index)
+    {
+        if (currentSeat == null || requirementTypes == null || index < 0 || index >= requirementTypes.Count)
+            return false;
+
+        var req = requirementTypes[index];
+        bool passed = true;
+
+        switch (req)
+        {
+            case DuckRequirementType.WindowSeat:
+                passed = currentSeat.isWindowSeat;
+                break;
+            case DuckRequirementType.IsolatedSeat:
+                passed = CheckIsolatedSeatByRaycast();
+                break;
+            case DuckRequirementType.NextToFriend:
+                passed = CheckNextToFriendByRaycast();
+                break;
+            case DuckRequirementType.NextToTwoFriends:
+                passed = CheckNextToTwoFriendsByRaycast();
+                break;
+            case DuckRequirementType.PlaysLoudMusic:
+                passed = true; // Bản thân nó thì không bị lỗi gì
+                break;
+            case DuckRequirementType.HatesLoudMusic:
+                passed = CheckHatesLoudMusicByRaycast();
+                break;
+            case DuckRequirementType.NotNextToEnemy:
+                passed = CheckNotNextToEnemyByRaycast();
+                break;
+            case DuckRequirementType.Row1Seat:
+                passed = currentSeat.isRow1;
+                break;
+            case DuckRequirementType.Row2Seat:
+                passed = currentSeat.isRow2;
+                break;
+            case DuckRequirementType.Row3Seat:
+                passed = currentSeat.isRow3;
+                break;
+            case DuckRequirementType.SmellsBad:
+            case DuckRequirementType.WearsPerfume:
+                passed = true; 
+                break;
+            case DuckRequirementType.HatesBadSmell:
+                passed = CheckHatesBadSmellByRaycast();
+                break;
+            case DuckRequirementType.LikesPerfume:
+                passed = CheckLikesPerfumeByRaycast();
+                break;
+            case DuckRequirementType.HatesDirtySeat:
+                passed = !currentSeat.isDirty;
+                break;
+            case DuckRequirementType.WantsBrightSeat:
+                passed = currentSeat.isBright;
+                break;
+            case DuckRequirementType.WantsDarkSeat:
+                passed = !currentSeat.isBright;
+                break;
+            case DuckRequirementType.AnySeat:
+            default:
+                passed = true;
+                break;
+        }
+        return passed;
+    }
+
+    // --- CÁC HÀM HỖ TRỢ CHO CÔNG VIÊN (PARK LEVEL) ---
+    public void ReEvaluateFaceAndHint()
+    {
+        if (currentSeat != null)
+        {
+            UpdateFaceExpression(); // Vui/Buồn lại
+            CheckAndShowMyWrongHint(); // Hiện bong bóng nếu sai
+        }
+    }
+
+    public void CheckWinConditionAfterLampToggled()
+    {
+        if (CheckGlobalWinCondition())
+        {
+            if (introManager != null)
+            {
+                introManager.PlayWinSequence(); // Kích hoạt chuỗi chiến thắng
+                // Chú ý: Ở đây không trừ lượt move vì user chỉ bật/tắt đèn chứ không phải kéo vịt.
+            }
+        }
+    }
+    // -------------------------------------------------
 
     private float GetDynamicAdjacentDistance(SeatController seat, Vector2 direction)
     {
@@ -143,11 +188,17 @@ public partial class DuckDragController : MonoBehaviour
             // Nếu hướng này TỒN TẠI 1 cái ghế bên cạnh
             if (closestSeat != null)
             {
+                Debug.Log($"[IsolatedCheck] Duck {gameObject.name} on seat {currentSeat.name} checking {dir}. DynamicDist = {dynamicDistance}. Found closest seat {closestSeat.name} at distance {minDistance}. Occupant = {(closestSeat.currentOccupant != null ? closestSeat.currentOccupant.name : "None")}");
+
                 // Kiểm tra xem ghế liền kề đó có người ngồi không
                 if (closestSeat.currentOccupant != null)
                 {
                     return false;
                 }
+            }
+            else
+            {
+                Debug.Log($"[IsolatedCheck] Duck {gameObject.name} on seat {currentSeat.name} checking {dir}. DynamicDist = {dynamicDistance}. NO SEAT FOUND.");
             }
         }
         
@@ -199,6 +250,54 @@ public partial class DuckDragController : MonoBehaviour
         }
         
         return false; // Quét hết 4 hướng không thấy bạn -> Buồn
+    }
+
+    private bool CheckNextToTwoFriendsByRaycast()
+    {
+        if (currentSeat == null) return false;
+        if (targetFriend == null || targetFriend2 == null) return false; // Lỗi thiết lập: Chưa kéo đủ 2 bạn vào Inspector
+
+        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
+        
+        bool foundFriend1 = false;
+        bool foundFriend2 = false;
+
+        foreach (Vector2 dir in directions)
+        {
+            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
+            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
+            
+            SeatController closestSeat = null;
+            float minDistance = float.MaxValue;
+
+            foreach (var hit in hits)
+            {
+                SeatController seat = hit.collider.GetComponent<SeatController>();
+                if (seat != null && seat != currentSeat)
+                {
+                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
+                    if (dist < minDistance)
+                    {
+                        minDistance = dist;
+                        closestSeat = seat;
+                    }
+                }
+            }
+
+            if (closestSeat != null && closestSeat.currentOccupant != null)
+            {
+                if (closestSeat.currentOccupant == targetFriend)
+                {
+                    foundFriend1 = true;
+                }
+                else if (closestSeat.currentOccupant == targetFriend2)
+                {
+                    foundFriend2 = true;
+                }
+            }
+        }
+        
+        return foundFriend1 || foundFriend2; // Chỉ cần ngồi cạnh 1 trong 2 người bạn là đã vui rồi!
     }
 
     private bool CheckNotNextToEnemyByRaycast()

@@ -53,9 +53,7 @@ public class SeatNodeUI : MonoBehaviour
         {
             if (seatImage != null) 
             {
-                // Nếu muốn màn chưa mở khóa cũng hiện màu đỏ cho ngầu thì dùng dòng này:
-                if (levelNumber == 6 && seatHard != null) seatImage.sprite = seatHard;
-                else seatImage.sprite = seatLocked;
+                seatImage.sprite = seatLocked;
             }
             
             if (lineUpObj != null) 
