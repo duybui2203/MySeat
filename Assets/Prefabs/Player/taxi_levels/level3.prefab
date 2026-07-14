@@ -623,7 +623,8 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
-  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  dragOffset: {x: 0, y: 0.5, z: 0}
+  icHandDragOffset: {x: 0.2, y: 0.8, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
@@ -968,7 +969,8 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
-  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  dragOffset: {x: 0, y: 0.5, z: 0}
+  icHandDragOffset: {x: 0.2, y: 0.8, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
@@ -2249,7 +2251,8 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
-  icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
+  dragOffset: {x: 0, y: 0.5, z: 0}
+  icHandDragOffset: {x: 0.2, y: 0.8, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0

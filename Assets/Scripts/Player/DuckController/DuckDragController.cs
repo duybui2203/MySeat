@@ -48,7 +48,9 @@ public partial class DuckDragController : MonoBehaviour
     public float raycastThickness = 0.05f;      // Độ béo của tia Laser (Giúp bù trừ độ rung của xe)
 
     [Header("--- VỊ TRÍ & OFFSET ---")]
-    public Vector3 icHandDragOffset = new Vector3(0.5f, 0.5f, 0f); // Chỉnh trên Inspector cho chuẩn
+    [Tooltip("Khoảng cách nâng con vịt lên khi kéo để không bị ngón tay che khuất.")]
+    public Vector3 dragOffset = new Vector3(0f, 0.5f, 0f);
+    public Vector3 icHandDragOffset = new Vector3(0.2f, 0.8f, 0f); // Chỉnh trên Inspector cho chuẩn
     [Tooltip("Điều chỉnh độ lún của vịt khi ngồi vào ghế. Số âm càng lớn, vịt càng lún sâu xuống đệm.")]
     public Vector3 sitOffset = new Vector3(0f, -0.1f, 0f); 
 

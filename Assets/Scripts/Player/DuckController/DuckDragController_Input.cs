@@ -5,6 +5,7 @@ using Spine.Unity;
 
 public partial class DuckDragController : MonoBehaviour
 {
+    // Removed grabOffset to allow duck to always snap to dragOffset above finger
     void Update()
     {
         if (hasWon) return; // Nếu đã thắng thì cấm bế vịt đi chỗ khác
@@ -43,6 +44,7 @@ public partial class DuckDragController : MonoBehaviour
             {
                 isPointerDown = true;
                 pointerDownPos = mousePos;
+                // removed grabOffset calculation
             }
         }
 
@@ -70,9 +72,10 @@ public partial class DuckDragController : MonoBehaviour
         {
             Vector2 mousePos = Pointer.current.position.ReadValue();
             Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
-            transform.position = worldPos; // Bắt con vịt bay theo tay
+            // Bắt con vịt bay theo tay, giữ nguyên khoảng cách dragOffset (luôn cao hơn ngón tay)
+            transform.position = (Vector3)worldPos + dragOffset; 
 
-            // Cập nhật bàn tay đi theo con vịt (ở đúng vị trí bạn đã setup trên Scene)
+            // Cập nhật bàn tay đi theo con vịt
             if (icHandDrag != null)
             {
                 icHandDrag.transform.position = transform.position + icHandDragOffset;
@@ -91,8 +94,8 @@ public partial class DuckDragController : MonoBehaviour
 
             lastMousePosition = mousePos;
 
-            // --- HỆ THỐNG DÒ TÌM GHẾ BẰNG RAYCAST (Laser Béo) ---
-            RaycastHit2D[] hits = Physics2D.CircleCastAll(worldPos, raycastThickness, Vector2.zero);
+            // --- HỆ THỐNG DÒ TÌM GHẾ BẰNG RAYCAST (Laser Béo) - Bắn từ tâm con vịt thay vì ngón tay ---
+            RaycastHit2D[] hits = Physics2D.CircleCastAll(transform.position, raycastThickness, Vector2.zero);
             SeatController bestSeat = null;
             float closestDist = float.MaxValue;
             
@@ -101,7 +104,7 @@ public partial class DuckDragController : MonoBehaviour
                 SeatController seat = hit.collider.GetComponent<SeatController>();
                 if (seat != null)
                 {
-                    float dist = Vector2.Distance(worldPos, seat.transform.position);
+                    float dist = Vector2.Distance(transform.position, seat.transform.position);
                     
                     // CHỐNG NHẤP NHÁY GIỮA 2 GHẾ (SNAP BIAS):
                     if (seat == currentHoveredSeat)
@@ -120,7 +123,7 @@ public partial class DuckDragController : MonoBehaviour
             // CHỐNG NHẤP NHÁY (HYSTERESIS): Nếu lỡ trượt ra ngoài, ta quét 1 vòng to hơn để xem có phải do xe rung không.
             if (bestSeat == null && currentHoveredSeat != null)
             {
-                RaycastHit2D[] safeHits = Physics2D.CircleCastAll(worldPos, raycastThickness + 0.3f, Vector2.zero);
+                RaycastHit2D[] safeHits = Physics2D.CircleCastAll(transform.position, raycastThickness + 0.3f, Vector2.zero);
                 foreach (var hit in safeHits)
                 {
                     if (hit.collider.GetComponent<SeatController>() == currentHoveredSeat)
@@ -262,7 +265,7 @@ public partial class DuckDragController : MonoBehaviour
         }
         else
         {
-            // KIỂM TRA ĐỔI CHỖ VỚI VỊT KHÁC TRÊN VỈA HÈ
+            // KIỂM TRA ĐỔI CHỖ VỚI VỊT KHÁC TRÊN VỈA HÈ (Dùng vị trí con vịt)
             Collider2D[] hits = Physics2D.OverlapPointAll(transform.position);
             DuckDragController targetDuck = null;
             foreach (var hit in hits)
