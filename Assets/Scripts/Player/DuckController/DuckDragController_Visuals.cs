@@ -250,6 +250,7 @@ public partial class DuckDragController : MonoBehaviour
         {
             skeletonAnimation.state.SetEmptyAnimation(1, 0f);
             SetSpineSkin(baseSkinName);
+            if (skeletonAnimation != null) skeletonAnimation.skeleton.SetAttachment("shadow", null); // Kéo lên thì giấu bóng
             return;
         }
 
@@ -258,6 +259,7 @@ public partial class DuckDragController : MonoBehaviour
         {
             skeletonAnimation.state.SetEmptyAnimation(1, 0f);
             SetSpineSkin(baseSkinName);
+            if (skeletonAnimation != null) skeletonAnimation.skeleton.SetAttachment("shadow", "shadow"); // Vỉa hè thì bật bóng
             return;
         }
 
@@ -276,6 +278,12 @@ public partial class DuckDragController : MonoBehaviour
         else
         {
             SetSpineSkin(baseSkinName);
+        }
+
+        // TẮT BÓNG BẮT BUỘC: Vì SetSpineSkin ở trên sẽ gọi SetSlotsToSetupPose() làm cái bóng tự hiện lại!
+        if (skeletonAnimation != null)
+        {
+            skeletonAnimation.skeleton.SetAttachment("shadow", null);
         }
 
         // Cập nhật checkmark live trên UI (Nếu bong bóng đang mở)

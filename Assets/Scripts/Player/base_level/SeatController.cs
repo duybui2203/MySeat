@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class SeatController : MonoBehaviour
 {
@@ -17,6 +18,7 @@ public class SeatController : MonoBehaviour
     [Header("--- COLORS ---")]
     public Color normalColor = Color.white;
     public Color highlightColor = new Color(0.5f, 0.8f, 1f, 1f); // Xanh dương nhạt
+    public Color affectedColor = new Color(1f, 0.5f, 0.8f, 1f);  // Màu hồng cho ghế bị ảnh hưởng
 
     [HideInInspector] public float adjacentDistanceX = 3.5f;
     [HideInInspector] public float adjacentDistanceY = 3.5f;
@@ -76,6 +78,41 @@ public class SeatController : MonoBehaviour
         if (spriteRenderer != null)
         {
             spriteRenderer.color = isHighlighted ? highlightColor : normalColor;
+        }
+    }
+
+    public void SetAffectedHighlight(bool isAffected)
+    {
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = isAffected ? affectedColor : normalColor;
+        }
+    }
+
+    public List<SeatController> GetAdjacentSeats()
+    {
+        List<SeatController> adjacentSeats = new List<SeatController>();
+
+        // Bắn tia ra 4 hướng để lấy ghế lân cận
+        CheckDirection(Vector2.up, adjacentDistanceY, adjacentSeats);
+        CheckDirection(Vector2.down, adjacentDistanceY, adjacentSeats);
+        CheckDirection(Vector2.left, adjacentDistanceX, adjacentSeats);
+        CheckDirection(Vector2.right, adjacentDistanceX, adjacentSeats);
+
+        return adjacentSeats;
+    }
+
+    private void CheckDirection(Vector2 dir, float dist, List<SeatController> list)
+    {
+        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, dir, dist);
+        foreach (var hit in hits)
+        {
+            SeatController seat = hit.collider.GetComponent<SeatController>();
+            if (seat != null && seat != this)
+            {
+                list.Add(seat);
+                break; // Chỉ lấy ghế đầu tiên trúng tia ở hướng đó
+            }
         }
     }
 }

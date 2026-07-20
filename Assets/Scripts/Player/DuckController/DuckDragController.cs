@@ -28,7 +28,8 @@ public partial class DuckDragController : MonoBehaviour
     [Header("--- CORE COMPONENTS ---")]
     public BaseLevelManager introManager;      // Kéo script Quản lý màn chơi (LevelIntroManager hoặc SubwayLevelManager) vào đây
     public SkeletonAnimation skeletonAnimation; // Kéo bộ Spine của con vịt vào đây
-    public GameObject placeholderSquare;        // 1 cái ô vuông (Sprite) nhạt màu để lại gốc
+    public GameObject swapHighlightSquare;      // Ô vuông (màu xanh) dùng để highlight đổi chỗ
+    [HideInInspector] public Vector3 squareInitialLocalPos; // Lưu offset local của ô vuông
     public GameObject infoBubble;               // Kéo cái InfoBubble (nằm trong con Vịt) vào đây
     public GameObject infoBubbleWrong;          // Kéo cái InfoBubbleWrong (mới tạo) vào đây
     public GameObject icHandDrag;               // Bàn tay lúc đang kéo 
@@ -103,10 +104,34 @@ public partial class DuckDragController : MonoBehaviour
             {
                 baseSkinName = skeletonAnimation.Skeleton.Skin.Name;
             }
+
+            // Phóng to bóng dưới chân vịt vì nó hơi nhỏ
+            skeletonAnimation.UpdateLocal += (anim) => 
+            {
+                var shadowBone = anim.Skeleton.FindBone("shadow");
+                if (shadowBone != null)
+                {
+                    shadowBone.ScaleX = 1.2f;
+                    shadowBone.ScaleY = 1.2f;
+                }
+            };
+        }
+
+        // Tự động tìm ô vuông nếu bạn quên kéo thả vào Inspector
+        if (swapHighlightSquare == null)
+        {
+            Transform found = transform.Find("SwapHighlight");
+            if (found != null) swapHighlightSquare = found.gameObject;
+        }
+
+        // Tắt ô vuông mặc định và lưu vị trí offset
+        if (swapHighlightSquare != null)
+        {
+            squareInitialLocalPos = swapHighlightSquare.transform.localPosition;
+            swapHighlightSquare.SetActive(false); 
         }
 
         // Giấu các UI hỗ trợ
-        if (placeholderSquare != null) placeholderSquare.SetActive(false);
         if (infoBubble != null) infoBubble.SetActive(false);
         if (infoBubbleWrong != null) infoBubbleWrong.SetActive(false);
         if (icHandDrag != null) 

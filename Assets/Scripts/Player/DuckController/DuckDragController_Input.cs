@@ -134,7 +134,7 @@ public partial class DuckDragController : MonoBehaviour
                 }
             }
 
-            // Cập nhật Highlight
+            // Cập nhật Highlight ghế
             if (bestSeat != currentHoveredSeat)
             {
                 if (currentHoveredSeat != null) 
@@ -142,13 +142,80 @@ public partial class DuckDragController : MonoBehaviour
                     currentHoveredSeat.SetHighlight(false); // Tắt ghế cũ
                 }
                 
+                foreach(var seat in currentAffectedSeats)
+                {
+                    seat.SetAffectedHighlight(false); // Tắt highlight hồng
+                }
+                currentAffectedSeats.Clear();
+
                 currentHoveredSeat = bestSeat;
                 
                 if (currentHoveredSeat != null) 
                 {
                     currentHoveredSeat.SetHighlight(true); // Bật ghế mới
+                    
+                    // Lấy các ghế lân cận (bị ảnh hưởng) và bật highlight hồng
+                    currentAffectedSeats = currentHoveredSeat.GetAdjacentSeats();
+                    foreach (var seat in currentAffectedSeats)
+                    {
+                        seat.SetAffectedHighlight(true);
+                    }
                 }
             }
+
+            // --- TÌM KIẾM VỊT TRÊN VỈA HÈ ĐỂ ĐỔI CHỖ VÀ VỀ CHỖ CŨ ---
+            DuckDragController bestHoveredDuck = null;
+            bool isHoveringOwnOrigin = false;
+
+            if (bestSeat == null) // Chỉ dò vịt/chỗ cũ nếu không ở gần ghế
+            {
+                // Dò dựa trên khoảng cách tới vị trí gốc (originalPosition) thay vì Collider,
+                // để bắt được cả những ô vuông của vịt đang ngồi trên ghế.
+                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+                float minDistance = 1.0f; // Khoảng cách bắt dính
+                
+                foreach (var duck in allDucks)
+                {
+                    float dist = Vector2.Distance(transform.position, duck.originalPosition);
+                    if (dist < minDistance)
+                    {
+                        if (duck == this)
+                        {
+                            isHoveringOwnOrigin = true;
+                            bestHoveredDuck = null;
+                        }
+                        else
+                        {
+                            // TỰ DO ĐỔI CHỖ Ở 9 VỊ TRÍ GỐC
+                            bestHoveredDuck = duck;
+                            isHoveringOwnOrigin = false;
+                        }
+                        minDistance = dist;
+                    }
+                }
+            }
+
+            // Xử lý highlight cho vịt khác
+            if (bestHoveredDuck != currentHoveredDuck)
+            {
+                if (currentHoveredDuck != null)
+                {
+                    currentHoveredDuck.SetSwapHighlight(false, true); // Trả về màu nhạt
+                }
+                currentHoveredDuck = bestHoveredDuck;
+                if (currentHoveredDuck != null)
+                {
+                    currentHoveredDuck.SetSwapHighlight(true, true); // Highlight màu đậm
+                }
+            }
+
+            // Xử lý highlight cho chính ô vuông của mình
+            if (isHoveringOwnOrigin != hoveringOwnOrigin)
+            {
+                hoveringOwnOrigin = isHoveringOwnOrigin;
+                SetSwapHighlight(hoveringOwnOrigin, true);
+            }
+
         }
 
         // QUÉT: KHI NHẢ TAY RA (Phải nằm ngoài khối isDragging để thả tay lúc nào cũng nhận)
@@ -167,8 +234,44 @@ public partial class DuckDragController : MonoBehaviour
         }
     }
 
+    void LateUpdate()
+    {
+        // Phải cập nhật vị trí ở LateUpdate để đảm bảo nó khóa chặt sau khi con vịt (parent) di chuyển
+        if (swapHighlightSquare != null && swapHighlightSquare.activeSelf)
+        {
+            Vector3 idealPos = originalPosition + new Vector3(squareInitialLocalPos.x * transform.localScale.x, squareInitialLocalPos.y * transform.localScale.y, 0);
+            swapHighlightSquare.transform.position = idealPos;
+            swapHighlightSquare.transform.rotation = Quaternion.identity;
+        }
+    }
+
     // Lưu lại cái ghế cũ trước khi bị nhấc bổng
     private SeatController previousSeat = null;
+    private DuckDragController currentHoveredDuck = null;
+    private bool hoveringOwnOrigin = false;
+    private System.Collections.Generic.List<SeatController> currentAffectedSeats = new System.Collections.Generic.List<SeatController>();
+
+    public void SetSwapHighlight(bool isHighlighted, bool isVisible)
+    {
+        if (swapHighlightSquare != null)
+        {
+            swapHighlightSquare.SetActive(isVisible);
+
+            // Bắt buộc ô vuông phải nằm ở vị trí gốc trên vỉa hè, cộng với tọa độ offset bạn đã kéo trong Inspector
+            Vector3 idealPos = originalPosition + new Vector3(squareInitialLocalPos.x * transform.localScale.x, squareInitialLocalPos.y * transform.localScale.y, 0);
+            swapHighlightSquare.transform.position = idealPos;
+            swapHighlightSquare.transform.rotation = Quaternion.identity;
+
+            SpriteRenderer sr = swapHighlightSquare.GetComponent<SpriteRenderer>();
+            if (sr != null)
+            {
+                // Màu xanh nhạt khi chưa kéo vào, màu xanh đậm khi highlight
+                sr.color = isHighlighted ? new Color(0.1f, 0.5f, 1f, 1f) : new Color(0.6f, 0.8f, 1f, 0.8f);
+                // Đảm bảo ô vuông luôn nằm ngay sát dưới con vịt để không bị chìm xuống dưới đường
+                sr.sortingOrder = originalSortingOrder - 1;
+            }
+        }
+    }
 
     void StartDrag(Vector2 screenMousePos)
     {
@@ -204,7 +307,17 @@ public partial class DuckDragController : MonoBehaviour
         {
             if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
             duck.HidePointer();
+
+            // Hiển thị ô vuông cho tất cả các con vịt khác (bất kể đang ngồi ghế hay đứng vỉa hè)
+            if (duck != this)
+            {
+                duck.SetSwapHighlight(false, true);
+            }
         }
+
+        // Hiện luôn ô vuông cho vị trí gốc của chính con vịt đang kéo (bất kể trước đó ngồi ở đâu)
+        SetSwapHighlight(false, true);
+        hoveringOwnOrigin = false;
 
         // Gọi Spine: Vào trạng thái bị nhấc bổng
         SetSpineAnimation("Body/Body_drag", true);
@@ -215,13 +328,6 @@ public partial class DuckDragController : MonoBehaviour
             skeletonAnimation.skeleton.SetAttachment("shadow", null);
         }
 
-        // Bật cái khung hình vuông mờ mờ để lại chỗ gốc
-        if (placeholderSquare != null)
-        {
-            placeholderSquare.transform.position = originalPosition;
-            placeholderSquare.SetActive(true);
-        }
-
         // Bật icon bàn tay
         if (icHandDrag != null) icHandDrag.SetActive(true);
     }
@@ -229,6 +335,21 @@ public partial class DuckDragController : MonoBehaviour
     void EndDrag()
     {
         isDragging = false;
+        
+        // Tắt tất cả ô vuông đổi chỗ của TẤT CẢ các vịt (bao gồm cả mình)
+        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        foreach (var duck in allDucks)
+        {
+            duck.SetSwapHighlight(false, false);
+        }
+        currentHoveredDuck = null;
+        
+        // Tắt highlight hồng
+        foreach (var seat in currentAffectedSeats)
+        {
+            seat.SetAffectedHighlight(false);
+        }
+        currentAffectedSeats.Clear();
         
         // Tắt bàn tay
         if (icHandDrag != null) icHandDrag.SetActive(false);
@@ -265,45 +386,81 @@ public partial class DuckDragController : MonoBehaviour
         }
         else
         {
-            // KIỂM TRA ĐỔI CHỖ VỚI VỊT KHÁC TRÊN VỈA HÈ (Dùng vị trí con vịt)
-            Collider2D[] hits = Physics2D.OverlapPointAll(transform.position);
+            // KIỂM TRA ĐỔI CHỖ VỚI VỊT KHÁC (Dựa trên originalPosition)
             DuckDragController targetDuck = null;
-            foreach (var hit in hits)
+            bool droppedOnOwnOrigin = false;
+            
+            float minDistance = 1.0f;
+            
+            foreach (var duck in allDucks)
             {
-                DuckDragController duck = hit.GetComponent<DuckDragController>();
-                if (duck != null && duck != this && duck.currentSeat == null)
+                float dist = Vector2.Distance(transform.position, duck.originalPosition);
+                if (dist < minDistance)
                 {
-                    targetDuck = duck;
-                    break;
+                    if (duck == this) 
+                    {
+                        droppedOnOwnOrigin = true;
+                        targetDuck = null; // Ưu tiên rớt vào ô của chính mình
+                    }
+                    else 
+                    {
+                        // TỰ DO HOÁN ĐỔI TẠI 9 VỊ TRÍ ĐỨNG (Bất kể vịt kia đang ở đâu)
+                        targetDuck = duck;
+                        droppedOnOwnOrigin = false;
+                    }
+                    minDistance = dist;
                 }
             }
 
             if (targetDuck != null)
             {
-                if (this.previousSeat != null)
+                if (targetDuck.currentSeat == null)
                 {
-                    // Mình đang từ GHẾ bị kéo ra và ném lên người 1 con vịt ở vỉa hè
-                    // -> Con vịt vỉa hè sẽ bay lên chiếm ghế cũ của mình, còn mình thay chỗ nó ở vỉa hè
-                    this.originalPosition = targetDuck.originalPosition;
-                    targetDuck.StartCoroutine(targetDuck.FlyToSeat(this.previousSeat));
-                    StartCoroutine(this.SnapBackToOrigin());
+                    // Vịt B đang ở vỉa hè
+                    if (this.previousSeat != null)
+                    {
+                        // Mình đang từ GHẾ bị kéo ra và ném lên người 1 con vịt ở vỉa hè
+                        // -> Con vịt vỉa hè sẽ bay lên chiếm ghế cũ của mình, còn mình thay chỗ nó ở vỉa hè
+                        this.originalPosition = targetDuck.originalPosition;
+                        targetDuck.StartCoroutine(targetDuck.FlyToSeat(this.previousSeat));
+                        StartCoroutine(this.SnapBackToOrigin());
+                    }
+                    else
+                    {
+                        // Cả 2 đều từ vỉa hè -> Tráo đổi vị trí gốc trên vỉa hè
+                        Vector3 tempPos = this.originalPosition;
+                        this.originalPosition = targetDuck.originalPosition;
+                        targetDuck.originalPosition = tempPos;
+
+                        // Bắt con kia nhường chỗ và bay sang chỗ mới
+                        targetDuck.StartCoroutine(targetDuck.SnapBackToOrigin());
+                        StartCoroutine(this.SnapBackToOrigin());
+                    }
                 }
                 else
                 {
-                    // Cả 2 đều từ vỉa hè -> Tráo đổi vị trí gốc trên vỉa hè
+                    // Vịt B ĐANG NGỒI TRÊN GHẾ (Vị trí gốc của nó đang trống)
+                    // Vịt A sẽ chiếm chỗ gốc của Vịt B.
+                    // Vịt B sẽ nhận chỗ gốc cũ của Vịt A làm chỗ gốc mới (để sau này về).
+                    // Và Vịt B VẪN NGỒI YÊN TRÊN GHẾ!
                     Vector3 tempPos = this.originalPosition;
                     this.originalPosition = targetDuck.originalPosition;
                     targetDuck.originalPosition = tempPos;
 
-                    // Bắt con kia nhường chỗ và bay sang chỗ mới
-                    targetDuck.StartCoroutine(targetDuck.SnapBackToOrigin());
+                    this.previousSeat = null; // Quên ghế cũ đi
                     StartCoroutine(this.SnapBackToOrigin());
                 }
             }
             else
             {
                 // Thả trượt ra ngoài, không trúng ghế cũng không trúng vịt nào trên vỉa hè
-                if (this.previousSeat != null)
+                if (droppedOnOwnOrigin)
+                {
+                    // Cố tình thả về chỗ gốc của mình ở vỉa hè
+                    this.previousSeat = null; // Quên ghế cũ đi
+                    StartCoroutine(SnapBackToOrigin());
+                }
+                else if (this.previousSeat != null)
                 {
                     // Nếu trước đó đang ngồi ghế -> Quay về ghế đó!
                     StartCoroutine(FlyToSeat(this.previousSeat));
@@ -340,9 +497,6 @@ public partial class DuckDragController : MonoBehaviour
             string idleAnim = !string.IsNullOrEmpty(initialAnimationName) ? initialAnimationName : "Body/Body_stand_idle";
             skeletonAnimation.state.SetAnimation(0, idleAnim, true);
         }
-
-        // Tắt ô vuông gốc
-        if (placeholderSquare != null) placeholderSquare.SetActive(false);
 
         float time = 0;
         Vector3 startPos = transform.position;
@@ -435,7 +589,12 @@ public partial class DuckDragController : MonoBehaviour
         // Dọn dẹp UI
         seat.SetHighlight(false);
         currentHoveredSeat = null;
-        if (placeholderSquare != null) placeholderSquare.SetActive(false);
+
+        foreach (var s in currentAffectedSeats)
+        {
+            s.SetAffectedHighlight(false);
+        }
+        currentAffectedSeats.Clear();
 
         // Đặt con vịt khít vào tọa độ của cái ghế cộng thêm offset
         transform.position = seat.transform.position + sitOffset;
