@@ -1,0 +1,2692 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A132FF9745F;
+struct Dictionary_2_t48934936522AEB6F71D7681E71616505B5032D05;
+struct Dictionary_2_t0EB522A36CBFB73E1DB8B66A87752EA513361ACD;
+struct Dictionary_2_t5BE8DFCD10ADA75C178B92A43A8FF7EE49D7E610;
+struct DoubleBuffered_1_tAA5948FEDBAA5BD58CAE43B2515316D275B074AE;
+struct ExposedList_1_tDCE2BEA5D559AEBD08F0B1FBC12941780EED707C;
+struct ExposedList_1_tA74F78C5C26C3019503E84FA8D33FF1A952A7800;
+struct ExposedList_1_t144DB68172A4CA1A83B51E9784514C2795B5B97A;
+struct ExposedList_1_t48E00B6DF5F937AA71488624868C7181CADBE3D8;
+struct ExposedList_1_tDD3820FCA0A1AA9D314E2E1FCE0A16BE3CE5E80A;
+struct ExposedList_1_t7B7178D66AE48435E3BB104CA17EBFB21B8C26B8;
+struct ExposedList_1_t80377B59F87A417D6BD8AEC705DF6B52399291EF;
+struct ExposedList_1_t3BF4AD6EAEB81764FB54F5B7FB472692105B43C4;
+struct HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178;
+struct List_1_tF927985772F2034B6D3251636D0EA26C950BE569;
+struct List_1_tD9D1A04ED640A1EE363F959C46F4C152DB3DE15A;
+struct List_1_t3C41B3846B9A98ECC0D25B2D118934A16CE9B5AF;
+struct List_1_tC0DB86C8C8EEBD50C33C1B9B8B375EBE994F49D8;
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D;
+struct Pool_1_t6A4D5C235C17499A31640750A06B651EA752FEC4;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658;
+struct AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41;
+struct AnimationStateData_t47D4F60C663435EF5F6514A679B9711A837244DB;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct EventQueue_t64394043A26C0B5D5687C80C8BEA6903705F6FE6;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5;
+struct MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C;
+struct MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B;
+struct MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE;
+struct MeshRendererBuffers_tB9308AD2A53E8B70963EF29DBF88716A6BBE567B;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3;
+struct SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A;
+struct SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F;
+struct SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1;
+struct SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B;
+struct SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A;
+struct SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163;
+struct SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64;
+struct SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140;
+struct SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85;
+struct String_t;
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3;
+struct WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D;
+struct TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924;
+struct TrackEntryEventDelegate_t5FDD973D4F21F2FC93007CE2E5F4B33467FDFC2B;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+struct InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060;
+struct MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395;
+struct MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9;
+struct SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C;
+struct InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6;
+struct SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7;
+struct SpriteMaskInteractionMaterials_tF9C97C34FC619F4BCF4E47C16262899351C10720;
+struct Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D;
+struct FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1;
+struct U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C;
+struct U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3;
+struct U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069;
+
+IL2CPP_EXTERN_C RuntimeClass* MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral47A3FAF17D89549FD0F0ECA7370B81F7C80DFCDE;
+IL2CPP_EXTERN_C String_t* _stringLiteralCF2CC3014D6D9E01B61D021A6B1D82316EA17AF0;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CStartU3Ed__11_System_Collections_IEnumerator_Reset_m79D58AE6D0CEEC558DAFA7A0F8D107C5A6CF09B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CStartU3Ed__7_System_Collections_IEnumerator_Reset_m2275EA63E789B52B71D78A3572703FEBDB555FCA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CStartU3Ed__8_System_Collections_IEnumerator_Reset_m0EC14872DA4560C37AD1A0C8D03468AB79A5C8B5_RuntimeMethod_var;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CPrivateImplementationDetailsU3E_tA09BBB7C33B3D7C69691A52E51CE044D9F41E53E  : public RuntimeObject
+{
+};
+struct Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8  : public RuntimeObject
+{
+	String_t* ___name;
+	ExposedList_1_t80377B59F87A417D6BD8AEC705DF6B52399291EF* ___timelines;
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___timelineIds;
+	float ___duration;
+};
+struct AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41  : public RuntimeObject
+{
+	AnimationStateData_t47D4F60C663435EF5F6514A679B9711A837244DB* ___data;
+	ExposedList_1_t3BF4AD6EAEB81764FB54F5B7FB472692105B43C4* ___tracks;
+	ExposedList_1_tDCE2BEA5D559AEBD08F0B1FBC12941780EED707C* ___events;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Start;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Interrupt;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___End;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Dispose;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Complete;
+	TrackEntryEventDelegate_t5FDD973D4F21F2FC93007CE2E5F4B33467FDFC2B* ___Event;
+	EventQueue_t64394043A26C0B5D5687C80C8BEA6903705F6FE6* ___queue;
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___propertyIds;
+	bool ___animationsChanged;
+	float ___timeScale;
+	int32_t ___unkeyedState;
+	Pool_1_t6A4D5C235C17499A31640750A06B651EA752FEC4* ___trackEntryPool;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct WaitForSpineAnimation_tF03A77C3E2EC00252F9DD8DEFA4CE09268D349B6  : public RuntimeObject
+{
+	bool ___m_WasFired;
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+struct FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1  : public RuntimeObject
+{
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___xMoveCurve;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___raiseCurve;
+	float ___maxRaise;
+	float ___minDistanceCompensate;
+	float ___maxDistanceCompensate;
+};
+struct U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* ___U3CU3E4__this;
+	AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* ___U3CstateU3E5__1;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___U3CpoleTrackU3E5__2;
+};
+struct U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* ___U3CU3E4__this;
+	AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* ___U3CstateU3E5__1;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___U3CpoleTrackU3E5__2;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			int32_t ___m_Data;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[4];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	float ___m_Seconds;
+};
+struct WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	float ___m_Seconds;
+};
+struct WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D  : public WaitForSpineAnimation_tF03A77C3E2EC00252F9DD8DEFA4CE09268D349B6
+{
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D24_t4889ECB62C8450E9E59A746EEB402054C083A674 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D24_t4889ECB62C8450E9E59A746EEB402054C083A674__padding[24];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D4883_t9A2D77D02B8ED645423B933D289A40B70E3BF738 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D4883_t9A2D77D02B8ED645423B933D289A40B70E3BF738__padding[4883];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D6442_tCEA2B1DBE77D79E963B3AF22260FBBD9BD679AB5 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D6442_tCEA2B1DBE77D79E963B3AF22260FBBD9BD679AB5__padding[6442];
+	};
+};
+#pragma pack(pop, tp)
+struct MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14 
+{
+	bool ___useTriggers;
+	bool ___useLayerMask;
+	bool ___useDepth;
+	bool ___useOutsideDepth;
+	bool ___useNormalAngle;
+	bool ___useOutsideNormalAngle;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___layerMask;
+	float ___minDepth;
+	float ___maxDepth;
+	float ___minNormalAngle;
+	float ___maxNormalAngle;
+};
+struct ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14_marshaled_pinvoke
+{
+	int32_t ___useTriggers;
+	int32_t ___useLayerMask;
+	int32_t ___useDepth;
+	int32_t ___useOutsideDepth;
+	int32_t ___useNormalAngle;
+	int32_t ___useOutsideNormalAngle;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___layerMask;
+	float ___minDepth;
+	float ___maxDepth;
+	float ___minNormalAngle;
+	float ___maxNormalAngle;
+};
+struct ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14_marshaled_com
+{
+	int32_t ___useTriggers;
+	int32_t ___useLayerMask;
+	int32_t ___useDepth;
+	int32_t ___useOutsideDepth;
+	int32_t ___useNormalAngle;
+	int32_t ___useOutsideNormalAngle;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___layerMask;
+	float ___minDepth;
+	float ___maxDepth;
+	float ___minNormalAngle;
+	float ___maxNormalAngle;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+};
+struct MixBlend_t61CA52F15BA7292936B0DEA5200E137723DA689D 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Centroid;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Point;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Normal;
+	float ___m_Distance;
+	float ___m_Fraction;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Collider;
+};
+struct SpriteMaskInteraction_tC888A8071B3F72BFCCC7717F292C303839070D42 
+{
+	int32_t ___value__;
+};
+struct UpdateMode_t3F2A909DE2682AEDBDF54EAFDD1A065FB1E5384A 
+{
+	int32_t ___value__;
+};
+struct UpdateTiming_t4D754112D6DC62299DD464C0F819EC887D1CB970 
+{
+	int32_t ___value__;
+};
+struct LayoutMode_t82DFD3F78A0FEDFDD14F2C4CACD930EA76F44198 
+{
+	int32_t ___value__;
+};
+struct Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D  : public RuntimeObject
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___worldPos;
+	float ___displacementFromCenter;
+	float ___distanceFromCenter;
+	float ___lerp;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___worldPosPrev;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___worldPosNext;
+};
+struct U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* ___U3CU3E4__this;
+	MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9 ___U3CmainU3E5__1;
+	AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* ___U3CstateU3E5__2;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676  : public RuntimeObject
+{
+	Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___animation;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___previous;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___next;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___mixingFrom;
+	TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___mixingTo;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Start;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Interrupt;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___End;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Dispose;
+	TrackEntryDelegate_t4DF8DBC2CF34E89C93F607591258EC237294E924* ___Complete;
+	TrackEntryEventDelegate_t5FDD973D4F21F2FC93007CE2E5F4B33467FDFC2B* ___Event;
+	int32_t ___trackIndex;
+	bool ___loop;
+	bool ___holdPrevious;
+	bool ___reverse;
+	bool ___shortestRotation;
+	float ___eventThreshold;
+	float ___mixAttachmentThreshold;
+	float ___alphaAttachmentThreshold;
+	float ___mixDrawOrderThreshold;
+	float ___animationStart;
+	float ___animationEnd;
+	float ___animationLast;
+	float ___nextAnimationLast;
+	float ___delay;
+	float ___trackTime;
+	float ___trackLast;
+	float ___nextTrackLast;
+	float ___trackEnd;
+	float ___timeScale;
+	float ___alpha;
+	float ___mixTime;
+	float ___mixDuration;
+	float ___interruptAlpha;
+	float ___totalAlpha;
+	int32_t ___mixBlend;
+	ExposedList_1_tA74F78C5C26C3019503E84FA8D33FF1A952A7800* ___timelineMode;
+	ExposedList_1_t3BF4AD6EAEB81764FB54F5B7FB472692105B43C4* ___timelineHoldMix;
+	ExposedList_1_tDD3820FCA0A1AA9D314E2E1FCE0A16BE3CE5E80A* ___timelinesRotation;
+};
+struct AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F* ___skeletonDataAsset;
+	String_t* ___animationName;
+	Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___animation;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE  : public Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___skeletonRenderer;
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* ___mainMeshRenderer;
+	bool ___copyPropertyBlock;
+	bool ___copyMeshRendererFlags;
+	List_1_tD9D1A04ED640A1EE363F959C46F4C152DB3DE15A* ___partsRenderers;
+	bool ___isVisible;
+	SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___OnMeshAndMaterialsUpdated;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___copiedBlock;
+};
+struct SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F* ___skeletonDataAsset;
+	String_t* ___initialSkinName;
+	bool ___initialFlipX;
+	bool ___initialFlipY;
+	int32_t ___updateMode;
+	int32_t ___updateWhenInvisible;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___separatorSlotNames;
+	List_1_tC0DB86C8C8EEBD50C33C1B9B8B375EBE994F49D8* ___separatorSlots;
+	float ___zSpacing;
+	bool ___useClipping;
+	bool ___immutableTriangles;
+	bool ___pmaVertexColors;
+	bool ___clearStateOnDisable;
+	bool ___tintBlack;
+	bool ___singleSubmesh;
+	bool ___fixDrawOrder;
+	bool ___addNormals;
+	bool ___calculateTangents;
+	int32_t ___maskInteraction;
+	SpriteMaskInteractionMaterials_tF9C97C34FC619F4BCF4E47C16262899351C10720* ___maskMaterials;
+	bool ___disableRenderingOnOverride;
+	InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* ___generateMeshOverride;
+	MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* ___OnPostProcessVertices;
+	Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A132FF9745F* ___customMaterialOverride;
+	Dictionary_2_t48934936522AEB6F71D7681E71616505B5032D05* ___customSlotMaterials;
+	SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___currentInstructions;
+	MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* ___meshGenerator;
+	MeshRendererBuffers_tB9308AD2A53E8B70963EF29DBF88716A6BBE567B* ___rendererBuffers;
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* ___meshRenderer;
+	MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5* ___meshFilter;
+	bool ___valid;
+	Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___skeleton;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___physicsPositionInheritanceFactor;
+	float ___physicsRotationInheritanceFactor;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___physicsMovementRelativeTo;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___lastPosition;
+	float ___lastRotation;
+	SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___OnRebuild;
+	SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___OnMeshAndMaterialsUpdated;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___reusedPropertyBlock;
+};
+struct SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* ___skeletonAnimation;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___freeze;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___idle;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___freezeColor;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___freezeBlackColor;
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___particles;
+	float ___freezePoint;
+	String_t* ___colorProperty;
+	String_t* ___blackTintProperty;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___block;
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* ___meshRenderer;
+};
+struct SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* ___skeletonAnimation;
+	SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* ___separator;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___run;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___pole;
+	float ___startX;
+	float ___endX;
+};
+struct SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* ___skeletonGraphic;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___run;
+	AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___pole;
+	float ___startX;
+	float ___endX;
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A  : public SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A
+{
+	AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* ___state;
+	bool ___wasUpdatedAfterInit;
+	ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ____OnAnimationRebuild;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ____BeforeApply;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ____UpdateLocal;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ____UpdateWorld;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ____UpdateComplete;
+	int32_t ___updateTiming;
+	bool ___unscaledTime;
+	String_t* ____animationName;
+	bool ___loop;
+	float ___timeScale;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	bool ___m_IncludeForMasking;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	bool ___m_ShouldRecalculate;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F* ___skeletonDataAsset;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___additiveMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___multiplyMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___screenMaterial;
+	bool ___forceAdditiveMaterial;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_SkeletonColor;
+	String_t* ___initialSkinName;
+	bool ___initialFlipX;
+	bool ___initialFlipY;
+	String_t* ___startingAnimation;
+	bool ___startingLoop;
+	float ___timeScale;
+	bool ___freeze;
+	float ___meshScale;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___meshOffset;
+	int32_t ___layoutScaleMode;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___referenceSize;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___pivotOffset;
+	float ___referenceScale;
+	float ___layoutScale;
+	int32_t ___updateMode;
+	int32_t ___updateWhenInvisible;
+	bool ___allowMultipleCanvasRenderers;
+	List_1_tF927985772F2034B6D3251636D0EA26C950BE569* ___canvasRenderers;
+	List_1_t3C41B3846B9A98ECC0D25B2D118934A16CE9B5AF* ___submeshGraphics;
+	int32_t ___usedRenderersCount;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___separatorSlotNames;
+	List_1_tC0DB86C8C8EEBD50C33C1B9B8B375EBE994F49D8* ___separatorSlots;
+	bool ___enableSeparatorSlots;
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ___separatorParts;
+	bool ___updateSeparatorPartLocation;
+	bool ___updateSeparatorPartScale;
+	bool ___wasUpdatedAfterInit;
+	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___baseTexture;
+	bool ___disableMeshAssignmentOnOverride;
+	MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9* ___assignMeshOverrideSingle;
+	MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395* ___assignMeshOverrideMultiple;
+	Dictionary_2_t5BE8DFCD10ADA75C178B92A43A8FF7EE49D7E610* ___customTextureOverride;
+	Dictionary_2_t0EB522A36CBFB73E1DB8B66A87752EA513361ACD* ___customMaterialOverride;
+	Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___overrideTexture;
+	Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___skeleton;
+	SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* ___OnRebuild;
+	InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060* ___OnInstructionsPrepared;
+	SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* ___OnMeshAndMaterialsUpdated;
+	AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* ___state;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___physicsPositionInheritanceFactor;
+	float ___physicsRotationInheritanceFactor;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___physicsMovementRelativeTo;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___lastPosition;
+	float ___lastRotation;
+	MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* ___meshGenerator;
+	DoubleBuffered_1_tAA5948FEDBAA5BD58CAE43B2515316D275B074AE* ___meshBuffers;
+	SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___currentInstructions;
+	ExposedList_1_t48E00B6DF5F937AA71488624868C7181CADBE3D8* ___meshes;
+	ExposedList_1_t144DB68172A4CA1A83B51E9784514C2795B5B97A* ___usedMaterials;
+	ExposedList_1_t7B7178D66AE48435E3BB104CA17EBFB21B8C26B8* ___usedTextures;
+	ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ___OnAnimationRebuild;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___BeforeApply;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___UpdateLocal;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___UpdateWorld;
+	UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___UpdateComplete;
+	int32_t ___updateTiming;
+	bool ___unscaledTime;
+	MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* ___OnPostProcessVertices;
+};
+struct U3CPrivateImplementationDetailsU3E_tA09BBB7C33B3D7C69691A52E51CE044D9F41E53E_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D24_t4889ECB62C8450E9E59A746EEB402054C083A674 ___18689A54C1FF754BE58500B2ED77A6C75B025BE96F6D01FEF89C42DA1C953F34;
+	__StaticArrayInitTypeSizeU3D4883_t9A2D77D02B8ED645423B933D289A40B70E3BF738 ___AC2486AF68FD23CAD474826A57224F72ED713122F51E154C0B60BF30C1FE1F4C;
+	__StaticArrayInitTypeSizeU3D6442_tCEA2B1DBE77D79E963B3AF22260FBBD9BD679AB5 ___D63D88C78246758498B621C453D63CF314BECE4BFC4D824491A5AE82AA27179E;
+};
+struct AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41_StaticFields
+{
+	Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___EmptyAnimation;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14_StaticFields
+{
+	ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14 ____noFilter;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA m_Items[1];
+
+	inline RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Physics2D_BoxCast_m98CE5227E43693832B864B0FEF488074F15EB3D2 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_origin, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_size, float ___2_angle, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___3_direction, ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14 ___4_contactFilter, RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* ___5_results, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RaycastHit2D_get_point_mB35E988E9E04328EFE926228A18334326721A36B_inline (RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Foot_get_IsStepInProgress_mA1AC28B72DECB51532B32601CE8846F6C8B4DE47 (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494 (float ___0_minInclusive, float ___1_maxInclusive, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__11__ctor_mE8F7A7333E487066677DCD005585E799A04778B9 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, const RuntimeMethod* method) ;
+inline MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Clear_mE026AF9610248EB560530CD292FEED0F7571F732 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9 ParticleSystem_get_main_mD86DFCD96150E2CE760CD2F37052BB3BCA33C189 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainModule_set_loop_mB3FC83A6DA8D248D15C53388D6B9B7711ADD89BE (MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* SkeletonAnimation_get_AnimationState_m0597DA568EEF7825E5AE3519A478E76F5DBB9D3D (SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* __this, float ___0_seconds, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110 (AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* ___0_asset, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC (AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* __this, int32_t ___0_trackIndex, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___1_animation, bool ___2_loop, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetColor_m5B4E910B5E42518BBD0088055EB68E4A3A609DDE (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, String_t* ___0_name, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__8__ctor_m7F1AAEFDAE66D14128B29719319F9D06E26D760A (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPole_SetXPosition_m3853E225BC593EAAF85E91659A8BAB9F196903E1 (SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* __this, float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationState_set_TimeScale_m6C5F1B1238E372A49DC8751F6C7DA0EE608ABAFD (AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_Translate_m018D015E89C8CB743C54A21B4A1C5202EBF6297A (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_translation, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSpineAnimationComplete__ctor_mA45334F7FB8EB2CCA48CB81E9B54806EBF1CBDE3 (WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D* __this, TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* ___0_trackEntry, bool ___1_includeEndEvent, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__7__ctor_mAC853CBB790EB7B00221B57E24B909856CBAAE9F (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* SkeletonGraphic_get_AnimationState_m660F3FCCF3FBE92264B7DE36D9FE8EBF237B9D33 (SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPoleGraphic_SetXPosition_mD07F7C2D5C4565CBE6AD40BE4D2F825B05395621 (SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* __this, float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69559
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FootMovement__ctor_m28FF710CC8842006D8E8E19760CE93603D4E9065 (FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69560
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Foot_get_IsStepInProgress_mA1AC28B72DECB51532B32601CE8846F6C8B4DE47 (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:83>
+		float L_0 = __this->___lerp;
+		V_0 = (bool)((((float)L_0) < ((float)(1.0f)))? 1 : 0);
+		goto IL_0011;
+	}
+
+IL_0011:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:83>
+		bool L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 69561
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Foot_get_IsPrettyMuchDoneStepping_m7C03EFB21F63D2D80A8BB470556D9003934D2442 (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:84>
+		float L_0 = __this->___lerp;
+		V_0 = (bool)((((float)L_0) > ((float)(0.699999988f)))? 1 : 0);
+		goto IL_0011;
+	}
+
+IL_0011:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:84>
+		bool L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 69562
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Foot_UpdateDistance_m3BAF945103B896A64C31BB379566E7FC286B820B (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, float ___0_centerOfGravityX, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:87>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_0 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPos);
+		float L_1 = L_0->___x;
+		float L_2 = ___0_centerOfGravityX;
+		__this->___displacementFromCenter = ((float)il2cpp_codegen_subtract(L_1, L_2));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:88>
+		float L_3 = __this->___displacementFromCenter;
+		float L_4;
+		L_4 = fabsf(L_3);
+		__this->___distanceFromCenter = L_4;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:89>
+		return;
+	}
+}
+// Method Definition Index: 69563
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Foot_StartNewStep_mBD1D603E15E67A2D68A8910DEBEA6D1C5D4F0F66 (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, float ___0_newDistance, float ___1_centerOfGravityX, float ___2_tentativeY, float ___3_footRayRaise, RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* ___4_hits, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___5_footSize, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* G_B2_0 = NULL;
+	Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* G_B1_0 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* G_B3_1 = NULL;
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:92>
+		__this->___lerp = (0.0f);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:93>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___worldPos;
+		__this->___worldPosPrev = L_0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:94>
+		float L_1 = ___1_centerOfGravityX;
+		float L_2 = ___0_newDistance;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_2));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:95>
+		float L_3 = V_0;
+		float L_4 = ___2_tentativeY;
+		float L_5 = ___3_footRayRaise;
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), L_3, ((float)il2cpp_codegen_add(L_4, L_5)), NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:97>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = ___5_footSize;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493_inline(NULL);
+		il2cpp_codegen_initobj((&V_3), sizeof(ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14));
+		(&V_3)->___useTriggers = (bool)0;
+		ContactFilter2D_t54A8515C326BF7DA16E5DE97EA7D3CD9B2F77F14 L_9 = V_3;
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_10 = ___4_hits;
+		il2cpp_codegen_runtime_class_init_inline(Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var);
+		int32_t L_11;
+		L_11 = Physics2D_BoxCast_m98CE5227E43693832B864B0FEF488074F15EB3D2(L_6, L_7, (0.0f), L_8, L_9, L_10, NULL);
+		V_2 = L_11;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:98>
+		int32_t L_12 = V_2;
+		if ((((int32_t)L_12) > ((int32_t)0)))
+		{
+			G_B2_0 = __this;
+			goto IL_005c;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		float L_13 = V_0;
+		float L_14 = ___2_tentativeY;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
+		memset((&L_15), 0, sizeof(L_15));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_15), L_13, L_14, NULL);
+		G_B3_0 = L_15;
+		G_B3_1 = G_B1_0;
+		goto IL_0069;
+	}
+
+IL_005c:
+	{
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_16 = ___4_hits;
+		NullCheck(L_16);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
+		L_17 = RaycastHit2D_get_point_mB35E988E9E04328EFE926228A18334326721A36B_inline(((L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(0))), NULL);
+		G_B3_0 = L_17;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0069:
+	{
+		NullCheck(G_B3_1);
+		G_B3_1->___worldPosNext = G_B3_0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:99>
+		return;
+	}
+}
+// Method Definition Index: 69564
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Foot_UpdateStepProgress_mEA027C09D42615548AEBD676D9C8EF954D396FEF (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, float ___0_deltaTime, float ___1_stepSpeed, float ___2_shuffleDistance, FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* ___3_forwardMovement, FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* ___4_backwardMovement, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* V_3 = NULL;
+	float V_4 = 0.0f;
+	bool V_5 = false;
+	bool V_6 = false;
+	float V_7 = 0.0f;
+	bool V_8 = false;
+	FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* G_B5_0 = NULL;
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:102>
+		bool L_0;
+		L_0 = Foot_get_IsStepInProgress_mA1AC28B72DECB51532B32601CE8846F6C8B4DE47(__this, NULL);
+		V_5 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_5;
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:103>
+		goto IL_0142;
+	}
+
+IL_0015:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:105>
+		float L_2 = __this->___lerp;
+		float L_3 = ___0_deltaTime;
+		float L_4 = ___1_stepSpeed;
+		__this->___lerp = ((float)il2cpp_codegen_add(L_2, ((float)il2cpp_codegen_multiply(L_3, L_4))));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:107>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_5 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosNext);
+		float L_6 = L_5->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_7 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosPrev);
+		float L_8 = L_7->___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_6, L_8));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:108>
+		float L_9 = V_0;
+		float L_10;
+		L_10 = Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline(L_9, NULL);
+		V_1 = L_10;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:109>
+		float L_11 = V_0;
+		float L_12;
+		L_12 = fabsf(L_11);
+		V_2 = L_12;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:111>
+		float L_13 = V_1;
+		if ((((float)L_13) > ((float)(0.0f))))
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_14 = ___4_backwardMovement;
+		G_B5_0 = L_14;
+		goto IL_0059;
+	}
+
+IL_0057:
+	{
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_15 = ___3_forwardMovement;
+		G_B5_0 = L_15;
+	}
+
+IL_0059:
+	{
+		V_3 = G_B5_0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:113>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_16 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPos);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_17 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosPrev);
+		float L_18 = L_17->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_19 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosNext);
+		float L_20 = L_19->___x;
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_21 = V_3;
+		NullCheck(L_21);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_22 = L_21->___xMoveCurve;
+		float L_23 = __this->___lerp;
+		NullCheck(L_22);
+		float L_24;
+		L_24 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_22, L_23, NULL);
+		float L_25;
+		L_25 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_18, L_20, L_24, NULL);
+		L_16->___x = L_25;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:114>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_26 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosPrev);
+		float L_27 = L_26->___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_28 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPosNext);
+		float L_29 = L_28->___y;
+		float L_30 = __this->___lerp;
+		float L_31;
+		L_31 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_27, L_29, L_30, NULL);
+		V_4 = L_31;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:116>
+		float L_32 = V_2;
+		float L_33 = ___2_shuffleDistance;
+		V_6 = (bool)((((float)L_32) > ((float)L_33))? 1 : 0);
+		bool L_34 = V_6;
+		if (!L_34)
+		{
+			goto IL_0103;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:117>
+		float L_35 = V_2;
+		float L_36;
+		L_36 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_multiply(L_35, (0.5f))), (1.0f), (2.0f), NULL);
+		V_7 = L_36;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:118>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_37 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPos);
+		float L_38 = V_4;
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_39 = V_3;
+		NullCheck(L_39);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_40 = L_39->___raiseCurve;
+		float L_41 = __this->___lerp;
+		NullCheck(L_40);
+		float L_42;
+		L_42 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_40, L_41, NULL);
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_43 = V_3;
+		NullCheck(L_43);
+		float L_44 = L_43->___maxRaise;
+		float L_45 = V_7;
+		L_37->___y = ((float)il2cpp_codegen_add(L_38, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_42, L_44)), L_45))));
+		goto IL_0124;
+	}
+
+IL_0103:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:120>
+		float L_46 = __this->___lerp;
+		float L_47;
+		L_47 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___lerp = ((float)il2cpp_codegen_add(L_46, L_47));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:121>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_48 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___worldPos);
+		float L_49 = V_4;
+		L_48->___y = L_49;
+	}
+
+IL_0124:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:124>
+		float L_50 = __this->___lerp;
+		V_8 = (bool)((((float)L_50) > ((float)(1.0f)))? 1 : 0);
+		bool L_51 = V_8;
+		if (!L_51)
+		{
+			goto IL_0142;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:125>
+		__this->___lerp = (1.0f);
+	}
+
+IL_0142:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:126>
+		return;
+	}
+}
+// Method Definition Index: 69565
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Foot_GetNewDisplacement_m253FA575885E1BFD9A08453F3EEA485CC76EB58B (float ___0_otherLegDisplacementFromCenter, float ___1_comfyDistance, float ___2_minimumFootDistanceX, float ___3_maxNewStepDisplacement, FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* ___4_forwardMovement, FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* ___5_backwardMovement, const RuntimeMethod* method) 
+{
+	FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* V_0 = NULL;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	bool V_3 = false;
+	float V_4 = 0.0f;
+	FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* G_B3_0 = NULL;
+	int32_t G_B6_0 = 0;
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:129>
+		float L_0 = ___0_otherLegDisplacementFromCenter;
+		float L_1;
+		L_1 = Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline(L_0, NULL);
+		if ((((float)L_1) < ((float)(0.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_2 = ___5_backwardMovement;
+		G_B3_0 = L_2;
+		goto IL_0014;
+	}
+
+IL_0012:
+	{
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_3 = ___4_forwardMovement;
+		G_B3_0 = L_3;
+	}
+
+IL_0014:
+	{
+		V_0 = G_B3_0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:130>
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_4 = V_0;
+		NullCheck(L_4);
+		float L_5 = L_4->___minDistanceCompensate;
+		FootMovement_t4338D4F5184453D3EA2F8842B14D78A07B732AE1* L_6 = V_0;
+		NullCheck(L_6);
+		float L_7 = L_6->___maxDistanceCompensate;
+		float L_8;
+		L_8 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_5, L_7, NULL);
+		V_1 = L_8;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:132>
+		float L_9 = ___0_otherLegDisplacementFromCenter;
+		float L_10 = V_1;
+		V_2 = ((float)il2cpp_codegen_multiply(L_9, L_10));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:133>
+		float L_11 = V_2;
+		float L_12;
+		L_12 = fabsf(L_11);
+		float L_13 = ___3_maxNewStepDisplacement;
+		if ((((float)L_12) > ((float)L_13)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		float L_14 = ___0_otherLegDisplacementFromCenter;
+		float L_15;
+		L_15 = fabsf(L_14);
+		float L_16 = ___2_minimumFootDistanceX;
+		G_B6_0 = ((((float)L_15) < ((float)L_16))? 1 : 0);
+		goto IL_0040;
+	}
+
+IL_003f:
+	{
+		G_B6_0 = 1;
+	}
+
+IL_0040:
+	{
+		V_3 = (bool)G_B6_0;
+		bool L_17 = V_3;
+		if (!L_17)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:134>
+		float L_18 = ___1_comfyDistance;
+		float L_19 = V_2;
+		float L_20;
+		L_20 = Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline(L_19, NULL);
+		float L_21 = V_1;
+		V_2 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_18, L_20)), L_21));
+	}
+
+IL_004f:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:136>
+		float L_22 = V_2;
+		V_4 = L_22;
+		goto IL_0054;
+	}
+
+IL_0054:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs:137>
+		float L_23 = V_4;
+		return L_23;
+	}
+}
+// Method Definition Index: 69566
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Foot__ctor_mBA0C7D39FA1E88E916220743B3ADC2A8C9CB89D2 (Foot_tAFACE48767C95CB3EC6365D039FF158BC912996D* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69567
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SpineboyFreeze_Start_m3E9171335C76C2691007896AF0AAD69533E0024B (SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* L_0 = (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C*)il2cpp_codegen_object_new(U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C_il2cpp_TypeInfo_var);
+		U3CStartU3Ed__11__ctor_mE8F7A7333E487066677DCD005585E799A04778B9(L_0, 0, NULL);
+		U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 69568
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyFreeze__ctor_mBD852848A599891920D5EDB07277E13AF422C813 (SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral47A3FAF17D89549FD0F0ECA7370B81F7C80DFCDE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCF2CC3014D6D9E01B61D021A6B1D82316EA17AF0);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:44>
+		__this->___freezePoint = (0.5f);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:46>
+		__this->___colorProperty = _stringLiteral47A3FAF17D89549FD0F0ECA7370B81F7C80DFCDE;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___colorProperty), (void*)_stringLiteral47A3FAF17D89549FD0F0ECA7370B81F7C80DFCDE);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:47>
+		__this->___blackTintProperty = _stringLiteralCF2CC3014D6D9E01B61D021A6B1D82316EA17AF0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___blackTintProperty), (void*)_stringLiteralCF2CC3014D6D9E01B61D021A6B1D82316EA17AF0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69569
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__11__ctor_mE8F7A7333E487066677DCD005585E799A04778B9 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 69570
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__11_System_IDisposable_Dispose_mA882649087902D9DCA608066444F1BCA9EE2ED75 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 69571
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__11_MoveNext_m372FE2FF819FF3B01F88528BCEAEF10C88A35867 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	bool V_1 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_0023;
+			}
+			case 1:
+			{
+				goto IL_0025;
+			}
+			case 2:
+			{
+				goto IL_002a;
+			}
+			case 3:
+			{
+				goto IL_002f;
+			}
+			case 4:
+			{
+				goto IL_0034;
+			}
+		}
+	}
+	{
+		goto IL_0039;
+	}
+
+IL_0023:
+	{
+		goto IL_003b;
+	}
+
+IL_0025:
+	{
+		goto IL_00e3;
+	}
+
+IL_002a:
+	{
+		goto IL_0127;
+	}
+
+IL_002f:
+	{
+		goto IL_01c2;
+	}
+
+IL_0034:
+	{
+		goto IL_0255;
+	}
+
+IL_0039:
+	{
+		return (bool)0;
+	}
+
+IL_003b:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:53>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_2 = __this->___U3CU3E4__this;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_3, NULL);
+		NullCheck(L_2);
+		L_2->___block = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___block), (void*)L_3);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:54>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_4 = __this->___U3CU3E4__this;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_6;
+		L_6 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_5, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
+		NullCheck(L_4);
+		L_4->___meshRenderer = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&L_4->___meshRenderer), (void*)L_6);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:56>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_7 = __this->___U3CU3E4__this;
+		NullCheck(L_7);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_8 = L_7->___particles;
+		NullCheck(L_8);
+		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_8, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:57>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_9 = __this->___U3CU3E4__this;
+		NullCheck(L_9);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_10 = L_9->___particles;
+		NullCheck(L_10);
+		ParticleSystem_Clear_mE026AF9610248EB560530CD292FEED0F7571F732(L_10, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:58>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_11 = __this->___U3CU3E4__this;
+		NullCheck(L_11);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_12 = L_11->___particles;
+		NullCheck(L_12);
+		MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9 L_13;
+		L_13 = ParticleSystem_get_main_mD86DFCD96150E2CE760CD2F37052BB3BCA33C189(L_12, NULL);
+		__this->___U3CmainU3E5__1 = L_13;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CmainU3E5__1))->___m_ParticleSystem), (void*)NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:59>
+		MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9* L_14 = (MainModule_tC7ECD8330C14B0808478A748048988A6085CE2A9*)(&__this->___U3CmainU3E5__1);
+		MainModule_set_loop_mB3FC83A6DA8D248D15C53388D6B9B7711ADD89BE(L_14, (bool)0, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:61>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_15 = __this->___U3CU3E4__this;
+		NullCheck(L_15);
+		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_16 = L_15->___skeletonAnimation;
+		NullCheck(L_16);
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_17;
+		L_17 = SkeletonAnimation_get_AnimationState_m0597DA568EEF7825E5AE3519A478E76F5DBB9D3D(L_16, NULL);
+		__this->___U3CstateU3E5__2 = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CstateU3E5__2), (void*)L_17);
+		goto IL_025d;
+	}
+
+IL_00c9:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:64>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_18 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_18, (1.0f), NULL);
+		__this->___U3CU3E2__current = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_18);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00e3:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:67>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_19 = __this->___U3CstateU3E5__2;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_20 = __this->___U3CU3E4__this;
+		NullCheck(L_20);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_21 = L_20->___freeze;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_22;
+		L_22 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_21, NULL);
+		NullCheck(L_19);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_23;
+		L_23 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_19, 0, L_22, (bool)0, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:68>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_24 = __this->___U3CU3E4__this;
+		NullCheck(L_24);
+		float L_25 = L_24->___freezePoint;
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_26 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_26, L_25, NULL);
+		__this->___U3CU3E2__current = L_26;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_26);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_0127:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:71>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_27 = __this->___U3CU3E4__this;
+		NullCheck(L_27);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_28 = L_27->___particles;
+		NullCheck(L_28);
+		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_28, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:72>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_29 = __this->___U3CU3E4__this;
+		NullCheck(L_29);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_30 = L_29->___block;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_31 = __this->___U3CU3E4__this;
+		NullCheck(L_31);
+		String_t* L_32 = L_31->___colorProperty;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_33 = __this->___U3CU3E4__this;
+		NullCheck(L_33);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_34 = L_33->___freezeColor;
+		NullCheck(L_30);
+		MaterialPropertyBlock_SetColor_m5B4E910B5E42518BBD0088055EB68E4A3A609DDE(L_30, L_32, L_34, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:73>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_35 = __this->___U3CU3E4__this;
+		NullCheck(L_35);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_36 = L_35->___block;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_37 = __this->___U3CU3E4__this;
+		NullCheck(L_37);
+		String_t* L_38 = L_37->___blackTintProperty;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_39 = __this->___U3CU3E4__this;
+		NullCheck(L_39);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_40 = L_39->___freezeBlackColor;
+		NullCheck(L_36);
+		MaterialPropertyBlock_SetColor_m5B4E910B5E42518BBD0088055EB68E4A3A609DDE(L_36, L_38, L_40, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:74>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_41 = __this->___U3CU3E4__this;
+		NullCheck(L_41);
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_42 = L_41->___meshRenderer;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_43 = __this->___U3CU3E4__this;
+		NullCheck(L_43);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_44 = L_43->___block;
+		NullCheck(L_42);
+		Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50(L_42, L_44, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:77>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_45 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_45, (2.0f), NULL);
+		__this->___U3CU3E2__current = L_45;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_45);
+		__this->___U3CU3E1__state = 3;
+		return (bool)1;
+	}
+
+IL_01c2:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:80>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_46 = __this->___U3CstateU3E5__2;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_47 = __this->___U3CU3E4__this;
+		NullCheck(L_47);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_48 = L_47->___idle;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_49;
+		L_49 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_48, NULL);
+		NullCheck(L_46);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_50;
+		L_50 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_46, 0, L_49, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:81>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_51 = __this->___U3CU3E4__this;
+		NullCheck(L_51);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_52 = L_51->___block;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_53 = __this->___U3CU3E4__this;
+		NullCheck(L_53);
+		String_t* L_54 = L_53->___colorProperty;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_55;
+		L_55 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		NullCheck(L_52);
+		MaterialPropertyBlock_SetColor_m5B4E910B5E42518BBD0088055EB68E4A3A609DDE(L_52, L_54, L_55, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:82>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_56 = __this->___U3CU3E4__this;
+		NullCheck(L_56);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_57 = L_56->___block;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_58 = __this->___U3CU3E4__this;
+		NullCheck(L_58);
+		String_t* L_59 = L_58->___blackTintProperty;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_60;
+		L_60 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
+		NullCheck(L_57);
+		MaterialPropertyBlock_SetColor_m5B4E910B5E42518BBD0088055EB68E4A3A609DDE(L_57, L_59, L_60, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:83>
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_61 = __this->___U3CU3E4__this;
+		NullCheck(L_61);
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_62 = L_61->___meshRenderer;
+		SpineboyFreeze_tE160E9A9B202D134BC36749EF57BFC20E11A3A64* L_63 = __this->___U3CU3E4__this;
+		NullCheck(L_63);
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_64 = L_63->___block;
+		NullCheck(L_62);
+		Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50(L_62, L_64, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:86>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 4;
+		return (bool)1;
+	}
+
+IL_0255:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_025d:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyFreeze.cs:62>
+		V_1 = (bool)1;
+		goto IL_00c9;
+	}
+}
+// Method Definition Index: 69572
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mEDC26B4E5331DF386966EEFBE2DEA366A6B300E1 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 69573
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__11_System_Collections_IEnumerator_Reset_m79D58AE6D0CEEC558DAFA7A0F8D107C5A6CF09B3 (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartU3Ed__11_System_Collections_IEnumerator_Reset_m79D58AE6D0CEEC558DAFA7A0F8D107C5A6CF09B3_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 69574
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__11_System_Collections_IEnumerator_get_Current_mF66A81193B706763C40E1E9A6A7D35B71364882D (U3CStartU3Ed__11_t352BCAD15665D39721D3F9A14352EA1A53D8377C* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69575
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SpineboyPole_Start_m785EBAA1BE876B3D5C1EB325419EBDDAB5B8A1F6 (SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* L_0 = (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3*)il2cpp_codegen_object_new(U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3_il2cpp_TypeInfo_var);
+		U3CStartU3Ed__8__ctor_m7F1AAEFDAE66D14128B29719319F9D06E26D760A(L_0, 0, NULL);
+		U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 69576
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPole_SetXPosition_m3853E225BC593EAAF85E91659A8BAB9F196903E1 (SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* __this, float ___0_x, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:74>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:75>
+		float L_2 = ___0_x;
+		(&V_0)->___x = L_2;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:76>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		NullCheck(L_3);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_3, L_4, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:77>
+		return;
+	}
+}
+// Method Definition Index: 69577
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPole__ctor_m5DF4DEFA2D429CF27ACB72500D86D0F3DD871B06 (SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69578
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__8__ctor_m7F1AAEFDAE66D14128B29719319F9D06E26D760A (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 69579
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__8_System_IDisposable_Dispose_m171BFE22E5A5D9FF0AA11E0E28830379ECE689BE (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 69580
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__8_MoveNext_m2091999698C0777611EDE3DC51F72455537A5634 (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_001f;
+			}
+			case 1:
+			{
+				goto IL_0021;
+			}
+			case 2:
+			{
+				goto IL_0026;
+			}
+			case 3:
+			{
+				goto IL_002b;
+			}
+		}
+	}
+	{
+		goto IL_0030;
+	}
+
+IL_001f:
+	{
+		goto IL_0032;
+	}
+
+IL_0021:
+	{
+		goto IL_00eb;
+	}
+
+IL_0026:
+	{
+		goto IL_0180;
+	}
+
+IL_002b:
+	{
+		goto IL_01a0;
+	}
+
+IL_0030:
+	{
+		return (bool)0;
+	}
+
+IL_0032:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:50>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_2 = __this->___U3CU3E4__this;
+		NullCheck(L_2);
+		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_3 = L_2->___skeletonAnimation;
+		NullCheck(L_3);
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_4 = L_3->___state;
+		__this->___U3CstateU3E5__1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CstateU3E5__1), (void*)L_4);
+		goto IL_01af;
+	}
+
+IL_0055:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:54>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_5 = __this->___U3CU3E4__this;
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_6 = __this->___U3CU3E4__this;
+		NullCheck(L_6);
+		float L_7 = L_6->___startX;
+		NullCheck(L_5);
+		SpineboyPole_SetXPosition_m3853E225BC593EAAF85E91659A8BAB9F196903E1(L_5, L_7, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:55>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_8 = __this->___U3CU3E4__this;
+		NullCheck(L_8);
+		SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* L_9 = L_8->___separator;
+		NullCheck(L_9);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_9, (bool)0, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:56>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_10 = __this->___U3CstateU3E5__1;
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_11 = __this->___U3CU3E4__this;
+		NullCheck(L_11);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_12 = L_11->___run;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_13;
+		L_13 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_12, NULL);
+		NullCheck(L_10);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_14;
+		L_14 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_10, 0, L_13, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:57>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_15 = __this->___U3CstateU3E5__1;
+		NullCheck(L_15);
+		AnimationState_set_TimeScale_m6C5F1B1238E372A49DC8751F6C7DA0EE608ABAFD(L_15, (1.5f), NULL);
+		goto IL_00f3;
+	}
+
+IL_00b0:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:60>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_16 = __this->___U3CU3E4__this;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_18, (18.0f), NULL);
+		float L_20;
+		L_20 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
+		NullCheck(L_17);
+		Transform_Translate_m018D015E89C8CB743C54A21B4A1C5202EBF6297A(L_17, L_21, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:61>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00eb:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00f3:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:59>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_22 = __this->___U3CU3E4__this;
+		NullCheck(L_22);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_22, NULL);
+		NullCheck(L_23);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_23, NULL);
+		float L_25 = L_24.___x;
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_26 = __this->___U3CU3E4__this;
+		NullCheck(L_26);
+		float L_27 = L_26->___endX;
+		V_1 = (bool)((((float)L_25) < ((float)L_27))? 1 : 0);
+		bool L_28 = V_1;
+		if (L_28)
+		{
+			goto IL_00b0;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:65>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_29 = __this->___U3CU3E4__this;
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_30 = __this->___U3CU3E4__this;
+		NullCheck(L_30);
+		float L_31 = L_30->___endX;
+		NullCheck(L_29);
+		SpineboyPole_SetXPosition_m3853E225BC593EAAF85E91659A8BAB9F196903E1(L_29, L_31, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:66>
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_32 = __this->___U3CU3E4__this;
+		NullCheck(L_32);
+		SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* L_33 = L_32->___separator;
+		NullCheck(L_33);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_33, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:67>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_34 = __this->___U3CstateU3E5__1;
+		SpineboyPole_tB6E6558F7D5EC05DB5C334AD5F7AC6268222D140* L_35 = __this->___U3CU3E4__this;
+		NullCheck(L_35);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_36 = L_35->___pole;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_37;
+		L_37 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_36, NULL);
+		NullCheck(L_34);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_38;
+		L_38 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_34, 0, L_37, (bool)0, NULL);
+		__this->___U3CpoleTrackU3E5__2 = L_38;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CpoleTrackU3E5__2), (void*)L_38);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:68>
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_39 = __this->___U3CpoleTrackU3E5__2;
+		WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D* L_40 = (WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D*)il2cpp_codegen_object_new(WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D_il2cpp_TypeInfo_var);
+		WaitForSpineAnimationComplete__ctor_mA45334F7FB8EB2CCA48CB81E9B54806EBF1CBDE3(L_40, L_39, (bool)0, NULL);
+		__this->___U3CU3E2__current = L_40;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_40);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_0180:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:69>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_41 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_41, (1.0f), NULL);
+		__this->___U3CU3E2__current = L_41;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_41);
+		__this->___U3CU3E1__state = 3;
+		return (bool)1;
+	}
+
+IL_01a0:
+	{
+		__this->___U3CU3E1__state = (-1);
+		__this->___U3CpoleTrackU3E5__2 = (TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CpoleTrackU3E5__2), (void*)(TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676*)NULL);
+	}
+
+IL_01af:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPole.cs:52>
+		V_2 = (bool)1;
+		goto IL_0055;
+	}
+}
+// Method Definition Index: 69581
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__8_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m826E45D8B604363AC0CF7EBD5D03144783B3DCF7 (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 69582
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__8_System_Collections_IEnumerator_Reset_m0EC14872DA4560C37AD1A0C8D03468AB79A5C8B5 (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartU3Ed__8_System_Collections_IEnumerator_Reset_m0EC14872DA4560C37AD1A0C8D03468AB79A5C8B5_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 69583
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__8_System_Collections_IEnumerator_get_Current_mD7A43344C9059D20A334CC9BA1883CF15AABF0E0 (U3CStartU3Ed__8_t4210CB55475B52BFFCFF94B06B62F7B831AA90E3* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69584
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SpineboyPoleGraphic_Start_m3A22964EC2668269F0534947A8613CFF89879D6C (SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* L_0 = (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069*)il2cpp_codegen_object_new(U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069_il2cpp_TypeInfo_var);
+		U3CStartU3Ed__7__ctor_mAC853CBB790EB7B00221B57E24B909856CBAAE9F(L_0, 0, NULL);
+		U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* L_1 = L_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		return L_1;
+	}
+}
+// Method Definition Index: 69585
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPoleGraphic_SetXPosition_mD07F7C2D5C4565CBE6AD40BE4D2F825B05395621 (SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* __this, float ___0_x, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:73>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:74>
+		float L_2 = ___0_x;
+		(&V_0)->___x = L_2;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:75>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		NullCheck(L_3);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_3, L_4, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 69586
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpineboyPoleGraphic__ctor_m4E4C3913FC506E10E359503209534F5974729907 (SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 69587
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__7__ctor_mAC853CBB790EB7B00221B57E24B909856CBAAE9F (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		return;
+	}
+}
+// Method Definition Index: 69588
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__7_System_IDisposable_Dispose_mE998A545310A224FD4B10AC1DF16EA294996F1BD (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// Method Definition Index: 69589
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__7_MoveNext_mAC9B2A323076DD68F6C36EDA267BD254AE331CA9 (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_001f;
+			}
+			case 1:
+			{
+				goto IL_0021;
+			}
+			case 2:
+			{
+				goto IL_0026;
+			}
+			case 3:
+			{
+				goto IL_002b;
+			}
+		}
+	}
+	{
+		goto IL_0030;
+	}
+
+IL_001f:
+	{
+		goto IL_0032;
+	}
+
+IL_0021:
+	{
+		goto IL_00ea;
+	}
+
+IL_0026:
+	{
+		goto IL_017e;
+	}
+
+IL_002b:
+	{
+		goto IL_019e;
+	}
+
+IL_0030:
+	{
+		return (bool)0;
+	}
+
+IL_0032:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:49>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_2 = __this->___U3CU3E4__this;
+		NullCheck(L_2);
+		SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* L_3 = L_2->___skeletonGraphic;
+		NullCheck(L_3);
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_4;
+		L_4 = SkeletonGraphic_get_AnimationState_m660F3FCCF3FBE92264B7DE36D9FE8EBF237B9D33(L_3, NULL);
+		__this->___U3CstateU3E5__1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CstateU3E5__1), (void*)L_4);
+		goto IL_01ad;
+	}
+
+IL_0055:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:53>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_5 = __this->___U3CU3E4__this;
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_6 = __this->___U3CU3E4__this;
+		NullCheck(L_6);
+		float L_7 = L_6->___startX;
+		NullCheck(L_5);
+		SpineboyPoleGraphic_SetXPosition_mD07F7C2D5C4565CBE6AD40BE4D2F825B05395621(L_5, L_7, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:54>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_8 = __this->___U3CU3E4__this;
+		NullCheck(L_8);
+		SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* L_9 = L_8->___skeletonGraphic;
+		NullCheck(L_9);
+		L_9->___enableSeparatorSlots = (bool)0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:55>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_10 = __this->___U3CstateU3E5__1;
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_11 = __this->___U3CU3E4__this;
+		NullCheck(L_11);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_12 = L_11->___run;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_13;
+		L_13 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_12, NULL);
+		NullCheck(L_10);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_14;
+		L_14 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_10, 0, L_13, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:56>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_15 = __this->___U3CstateU3E5__1;
+		NullCheck(L_15);
+		AnimationState_set_TimeScale_m6C5F1B1238E372A49DC8751F6C7DA0EE608ABAFD(L_15, (1.5f), NULL);
+		goto IL_00f2;
+	}
+
+IL_00af:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:59>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_16 = __this->___U3CU3E4__this;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_18, (18.0f), NULL);
+		float L_20;
+		L_20 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
+		NullCheck(L_17);
+		Transform_Translate_m018D015E89C8CB743C54A21B4A1C5202EBF6297A(L_17, L_21, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:60>
+		__this->___U3CU3E2__current = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		__this->___U3CU3E1__state = 1;
+		return (bool)1;
+	}
+
+IL_00ea:
+	{
+		__this->___U3CU3E1__state = (-1);
+	}
+
+IL_00f2:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:58>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_22 = __this->___U3CU3E4__this;
+		NullCheck(L_22);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_22, NULL);
+		NullCheck(L_23);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_23, NULL);
+		float L_25 = L_24.___x;
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_26 = __this->___U3CU3E4__this;
+		NullCheck(L_26);
+		float L_27 = L_26->___endX;
+		V_1 = (bool)((((float)L_25) < ((float)L_27))? 1 : 0);
+		bool L_28 = V_1;
+		if (L_28)
+		{
+			goto IL_00af;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:64>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_29 = __this->___U3CU3E4__this;
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_30 = __this->___U3CU3E4__this;
+		NullCheck(L_30);
+		float L_31 = L_30->___endX;
+		NullCheck(L_29);
+		SpineboyPoleGraphic_SetXPosition_mD07F7C2D5C4565CBE6AD40BE4D2F825B05395621(L_29, L_31, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:65>
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_32 = __this->___U3CU3E4__this;
+		NullCheck(L_32);
+		SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* L_33 = L_32->___skeletonGraphic;
+		NullCheck(L_33);
+		L_33->___enableSeparatorSlots = (bool)1;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:66>
+		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_34 = __this->___U3CstateU3E5__1;
+		SpineboyPoleGraphic_t8BFB0389655C65FD1725F9E223F6464CFD3B7A85* L_35 = __this->___U3CU3E4__this;
+		NullCheck(L_35);
+		AnimationReferenceAsset_t06E2B8B2B5653BBE5F0198AB4B22C2BF71907658* L_36 = L_35->___pole;
+		Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* L_37;
+		L_37 = AnimationReferenceAsset_op_Implicit_m605C9D903ACB9A5762892ADF4AF0AA018E8B7110(L_36, NULL);
+		NullCheck(L_34);
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_38;
+		L_38 = AnimationState_SetAnimation_m7EB51EB656BBFE99536F5B1999907CA9433823DC(L_34, 0, L_37, (bool)0, NULL);
+		__this->___U3CpoleTrackU3E5__2 = L_38;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CpoleTrackU3E5__2), (void*)L_38);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:67>
+		TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676* L_39 = __this->___U3CpoleTrackU3E5__2;
+		WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D* L_40 = (WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D*)il2cpp_codegen_object_new(WaitForSpineAnimationComplete_tB1730EA3988D81D4E8A0F079D742D2AAD2334C1D_il2cpp_TypeInfo_var);
+		WaitForSpineAnimationComplete__ctor_mA45334F7FB8EB2CCA48CB81E9B54806EBF1CBDE3(L_40, L_39, (bool)0, NULL);
+		__this->___U3CU3E2__current = L_40;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_40);
+		__this->___U3CU3E1__state = 2;
+		return (bool)1;
+	}
+
+IL_017e:
+	{
+		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:68>
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_41 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_41, (1.0f), NULL);
+		__this->___U3CU3E2__current = L_41;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_41);
+		__this->___U3CU3E1__state = 3;
+		return (bool)1;
+	}
+
+IL_019e:
+	{
+		__this->___U3CU3E1__state = (-1);
+		__this->___U3CpoleTrackU3E5__2 = (TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CpoleTrackU3E5__2), (void*)(TrackEntry_tB5520FCFE5AB9FFE33EA8A5514AA3F92F4E9B676*)NULL);
+	}
+
+IL_01ad:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs:51>
+		V_2 = (bool)1;
+		goto IL_0055;
+	}
+}
+// Method Definition Index: 69590
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__7_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m4313F3BE4038218338CBAB06B86E4745671E600C (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 69591
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__7_System_Collections_IEnumerator_Reset_m2275EA63E789B52B71D78A3572703FEBDB555FCA (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartU3Ed__7_System_Collections_IEnumerator_Reset_m2275EA63E789B52B71D78A3572703FEBDB555FCA_RuntimeMethod_var)));
+	}
+}
+// Method Definition Index: 69592
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__7_System_Collections_IEnumerator_get_Current_m2F7B7E09B99ADDAE0274F9B61422BC6185389774 (U3CStartU3Ed__7_t545EEFEA000BD2285298053B7019C7B454990069* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 48469
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 48505
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___downVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 71726
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RaycastHit2D_get_point_mB35E988E9E04328EFE926228A18334326721A36B_inline (RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___m_Point;
+		return L_0;
+	}
+}
+// Method Definition Index: 48443
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_f;
+		if ((((float)L_0) >= ((float)(0.0f))))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		return (-1.0f);
+	}
+
+IL_000e:
+	{
+		return (1.0f);
+	}
+}
+// Method Definition Index: 48447
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+	}
+}
+// Method Definition Index: 48444
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 48206
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 48197
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 48356
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___rightVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 48360
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 48446
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 48176
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}

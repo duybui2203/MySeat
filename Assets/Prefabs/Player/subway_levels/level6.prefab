@@ -25,8 +25,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9760052708639639}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.6558856, w: 0.75486034}
-  m_LocalPosition: {x: 0.1102783, y: 1.3766408, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7061806, w: 0.7080318}
+  m_LocalPosition: {x: -0.03283051, y: 1.4330122, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1084,6 +1084,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -1436,6 +1437,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -1779,6 +1781,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -2595,6 +2598,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -2935,6 +2939,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -3186,6 +3191,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -4002,6 +4008,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
@@ -4291,8 +4298,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6045796360387635541}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.6558856, w: 0.75486034}
-  m_LocalPosition: {x: 0.1102783, y: 1.3766408, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7061806, w: 0.7080318}
+  m_LocalPosition: {x: -0.03283051, y: 1.4330122, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5505,6 +5512,7 @@ MonoBehaviour:
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}

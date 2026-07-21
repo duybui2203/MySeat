@@ -869,6 +869,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 243.35
       objectReference: {fileID: 0}
+    - target: {fileID: 8472905617603533504, guid: eb8f2b8fa4368400f9179b76bd9bb997, type: 3}
+      propertyPath: m_PresetInfoIsWorld
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8929127247820076882, guid: eb8f2b8fa4368400f9179b76bd9bb997, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -1119,6 +1123,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: b676a64e9bace483290a958e0482633b, type: 2}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 3137844084602965690}
@@ -1244,6 +1252,10 @@ PrefabInstance:
       propertyPath: hintProfile
       value: 
       objectReference: {fileID: 11400000, guid: 61c2dacac1ca24f668d4a0f1ef44b87c, type: 2}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: targetFriend
       value: 
@@ -1996,6 +2008,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 9f7628c907be948a9be7a1cba20be3dd, type: 2}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 5969537139727603742}
@@ -2216,6 +2232,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 6290241544912631298}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -2441,6 +2461,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 8189161791442430037}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: targetFriend
       value: 

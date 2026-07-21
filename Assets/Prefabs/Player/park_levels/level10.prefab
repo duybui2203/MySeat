@@ -435,6 +435,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -597,6 +598,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -775,7 +777,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.65, y: 0.48}
+  m_AnchoredPosition: {x: -1.97, y: 0.48}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4970537040454814495
@@ -1261,6 +1263,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -1515,6 +1518,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -1614,6 +1618,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 395368549492563359}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -2431,6 +2439,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 3835043285382209635}
@@ -2564,6 +2576,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 5697846989800638561}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -2756,6 +2772,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 3580214439208582297}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -4038,6 +4058,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5902112443005350403}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
       objectReference: {fileID: 3941692062253180197}
@@ -4186,6 +4210,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 3253757732502300670}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
@@ -4591,6 +4619,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 347586752452410178}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
@@ -5440,6 +5472,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 6909172700676381547}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
       objectReference: {fileID: 3941692062253180197}
@@ -5604,6 +5640,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 7865028968705785206}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 

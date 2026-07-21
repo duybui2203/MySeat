@@ -2962,7 +2962,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.65, y: 0.48}
+  m_AnchoredPosition: {x: -2.05, y: 0.48}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4435321749065767467
@@ -5204,6 +5204,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1547118483240204484}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 5621587184834067302}
@@ -5456,6 +5460,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3724983044681051269}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
       objectReference: {fileID: 6187715879238450874}
@@ -5589,6 +5597,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 4543989474153157750}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: targetFriend
       value: 
@@ -6121,6 +6133,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8752398331325962649}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 6571643822346867334}
@@ -6495,6 +6511,10 @@ PrefabInstance:
       propertyPath: targetEnemy
       value: 
       objectReference: {fileID: 8414950279388840314}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -7340,6 +7360,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5856649925541749134}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 1865482593883299658}
@@ -7470,6 +7494,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8429474678415047237}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
       objectReference: {fileID: 8137665416715597454}
@@ -7595,6 +7623,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 4966286541432425906}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
@@ -7736,6 +7768,10 @@ PrefabInstance:
       propertyPath: infoBubble
       value: 
       objectReference: {fileID: 5757914529111488705}
+    - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: dragOffset.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubbleWrong
       value: 
