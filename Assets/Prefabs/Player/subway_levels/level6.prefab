@@ -290,6 +290,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -452,6 +453,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -689,6 +691,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -1069,7 +1072,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 1611686759225282957}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 2892148082158866939}
   infoBubbleWrong: {fileID: 455077554089306745}
   icHandDrag: {fileID: 3079493709460441543}
@@ -1077,9 +1081,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 7656192677730475904}
-  hintProfiles:
-  - {fileID: 11400000, guid: 380fb3ae43ea8430e9a13ac0fd088612, type: 2}
-  - {fileID: 11400000, guid: 61c2dacac1ca24f668d4a0f1ef44b87c, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -1090,7 +1092,10 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 0500000003000000
+  duckRules:
+  - {fileID: 11400000, guid: d8befc1e8c6b649d9b40687d97719fdd, type: 2}
+  - {fileID: 11400000, guid: 9cb17adda8f804cc193de3dde6b6f435, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &2344077952990109944
@@ -1423,7 +1428,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 3303013840680090948}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 4367513410849294122}
   infoBubbleWrong: {fileID: 1071337119766206655}
   icHandDrag: {fileID: 3079493709460441543}
@@ -1431,8 +1437,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 1752082774827492142}
   pointDuck: {fileID: 8583370772597921565}
-  hintProfiles:
-  - {fileID: 11400000, guid: a15af1b8124a64974b2ec37333e529e2, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -1443,7 +1448,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 06000000
+  duckRules:
+  - {fileID: 11400000, guid: 8cba6c94a00204e808c7bbb63d56b032, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &2617196011991984988
@@ -1767,7 +1774,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 1660356427422412662}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 6033713108498529014}
   infoBubbleWrong: {fileID: 8367785440379867045}
   icHandDrag: {fileID: 3079493709460441543}
@@ -1775,8 +1783,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 3599746573420951277}
-  hintProfiles:
-  - {fileID: 11400000, guid: 380fb3ae43ea8430e9a13ac0fd088612, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -1787,7 +1794,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 05000000
+  duckRules:
+  - {fileID: 11400000, guid: d8befc1e8c6b649d9b40687d97719fdd, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 9120010841977082232, guid: 98a915d82fa9c4b0c969eb626ea144f8, type: 3}
   arrowRed: {fileID: -4287149678523528376, guid: 43aa4d2a1ed684995a9bb43cfcba266d, type: 3}
 --- !u!1 &2889219292965532730
@@ -2354,6 +2363,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -2584,7 +2594,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 4426912697298643296}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 2471033304423544441}
   infoBubbleWrong: {fileID: 5723969093289873556}
   icHandDrag: {fileID: 3079493709460441543}
@@ -2592,8 +2603,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 5030029785257574373}
-  hintProfiles:
-  - {fileID: 11400000, guid: b676a64e9bace483290a958e0482633b, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -2604,7 +2614,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 02000000
+  duckRules:
+  - {fileID: 11400000, guid: a2ceab95caf8c425a805deed345163a5, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &4641828334032562200
@@ -2925,7 +2937,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 3332954508943209538}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 2679955698164846361}
   infoBubbleWrong: {fileID: 8458728103067858258}
   icHandDrag: {fileID: 3079493709460441543}
@@ -2933,8 +2946,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 2344077952990109944}
-  hintProfiles:
-  - {fileID: 11400000, guid: 9f7628c907be948a9be7a1cba20be3dd, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -2945,7 +2957,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 01000000
+  duckRules:
+  - {fileID: 11400000, guid: 4e6989378bb9e4b879657006551da2f3, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &4669700603368109002
@@ -3176,7 +3190,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 6064406466026061795}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 6628450578115496718}
   infoBubbleWrong: {fileID: 3943047745578320951}
   icHandDrag: {fileID: 3079493709460441543}
@@ -3184,9 +3199,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 6272627153816034372}
-  hintProfiles:
-  - {fileID: 11400000, guid: 46752c7e4413944e6b8ead587e05f616, type: 2}
-  - {fileID: 11400000, guid: c741adfa986e24e3fb67753e844e7a26, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -3197,7 +3210,10 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 0400000000000000
+  duckRules:
+  - {fileID: 11400000, guid: e5645e762ef31445789e51f580a65fd6, type: 2}
+  - {fileID: 11400000, guid: c399f4e72cbb841b0b92392664e0ae19, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &4943338044527908383
@@ -3359,6 +3375,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -3624,6 +3641,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -3993,7 +4011,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 1605126056054836815}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 1939988229941393486}
   infoBubbleWrong: {fileID: 9121619998759826145}
   icHandDrag: {fileID: 3079493709460441543}
@@ -4001,9 +4020,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 2889219292965532730}
-  hintProfiles:
-  - {fileID: 11400000, guid: 46752c7e4413944e6b8ead587e05f616, type: 2}
-  - {fileID: 11400000, guid: 9f7628c907be948a9be7a1cba20be3dd, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -4014,7 +4031,10 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 0400000001000000
+  duckRules:
+  - {fileID: 11400000, guid: e5645e762ef31445789e51f580a65fd6, type: 2}
+  - {fileID: 11400000, guid: 4e6989378bb9e4b879657006551da2f3, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &5354900508462891100
@@ -4176,6 +4196,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -4719,6 +4740,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -4881,6 +4903,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -5268,6 +5291,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -5498,7 +5522,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 477850756166938892}
-  placeholderSquare: {fileID: 6610987394882772856}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 6356489477423799586}
   infoBubbleWrong: {fileID: 6147640678804962584}
   icHandDrag: {fileID: 3079493709460441543}
@@ -5506,8 +5531,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 4972526198279200423}
-  hintProfiles:
-  - {fileID: 11400000, guid: 380fb3ae43ea8430e9a13ac0fd088612, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -5518,7 +5542,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 05000000
+  duckRules:
+  - {fileID: 11400000, guid: d8befc1e8c6b649d9b40687d97719fdd, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &7656192677730475904

@@ -14,11 +14,11 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
     private float[] pagePositions;
     private int currentPage;
     private bool isDragging;
-    private Coroutine snapCoroutine;
+
 
     [Header("Cài đặt")]
-    [Tooltip("Tốc độ hút về trang")]
-    public float snapSpeed = 10f;
+    [Tooltip("Thời gian hút về trang (giây)")]
+    public float snapDuration = 0.25f;
     [Tooltip("Tốc độ vuốt tối thiểu để lật trang ngay lập tức")]
     public float swipeVelocityThreshold = 500f;
     [Tooltip("Phần trăm trang cần vuốt để lật (0.2 = vuốt 20% là lật)")]
@@ -30,6 +30,19 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
     {
         scrollRect = GetComponent<ScrollRect>();
         pageCount = count;
+        
+        // TỰ ĐỘNG THÊM NESTED SCROLL RECT VÀO CÁC SCROLL RECT CON ĐỂ KHÔNG BỊ CHẶN VUỐT NGANG
+        ScrollRect[] childScrollRects = GetComponentsInChildren<ScrollRect>(true);
+        foreach (var child in childScrollRects)
+        {
+            if (child != scrollRect)
+            {
+                if (child.GetComponent<NestedScrollRect>() == null)
+                {
+                    child.gameObject.AddComponent<NestedScrollRect>();
+                }
+            }
+        }
         
         // TỰ ĐỘNG CĂN CHỈNH KÍCH THƯỚC CÁC PANEL BẰNG ĐÚNG CHIỀU RỘNG & CAO CỦA MÀN HÌNH
         RectTransform viewportRect = scrollRect.viewport != null ? scrollRect.viewport : scrollRect.GetComponent<RectTransform>();
@@ -71,10 +84,15 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
         SetPageInstant(currentPage);
     }
 
+    private bool isSnapping;
+    private float targetNormalizedPosition;
+    private float startNormalizedPosition;
+    private float snapStartTime;
+
     public void OnBeginDrag(PointerEventData eventData)
     {
         isDragging = true;
-        if (snapCoroutine != null) StopCoroutine(snapCoroutine);
+        isSnapping = false; // Ngừng hút ngay khi người dùng chạm vào
     }
 
     public void OnEndDrag(PointerEventData eventData)
@@ -108,8 +126,13 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
         
         pageIndex = Mathf.Clamp(pageIndex, 0, pageCount - 1);
         
-        if (snapCoroutine != null) StopCoroutine(snapCoroutine);
-        snapCoroutine = StartCoroutine(SnapToPosition(pagePositions[pageIndex]));
+        targetNormalizedPosition = pagePositions[pageIndex];
+        startNormalizedPosition = scrollRect.horizontalNormalizedPosition;
+        snapStartTime = Time.unscaledTime;
+        isSnapping = true;
+        
+        // Ngăn ScrollRect tự trôi theo quán tính cũ
+        scrollRect.velocity = Vector2.zero;
 
         // Báo cho SimpleTabController biết là trang đã đổi
         if (currentPage != pageIndex)
@@ -125,21 +148,34 @@ public class ViewPagerSnap : MonoBehaviour, IEndDragHandler, IBeginDragHandler
         pageIndex = Mathf.Clamp(pageIndex, 0, pageCount - 1);
         currentPage = pageIndex;
 
-        scrollRect.horizontalNormalizedPosition = pagePositions[pageIndex];
+        targetNormalizedPosition = pagePositions[pageIndex];
+        isSnapping = false;
+        scrollRect.horizontalNormalizedPosition = targetNormalizedPosition;
         scrollRect.velocity = Vector2.zero;
         
         OnPageChanged?.Invoke(currentPage);
     }
 
-    private IEnumerator SnapToPosition(float targetPos)
+    private void LateUpdate()
     {
-        scrollRect.velocity = Vector2.zero;
-        while (Mathf.Abs(scrollRect.horizontalNormalizedPosition - targetPos) > 0.001f)
+        // Chạy trong LateUpdate để đảm bảo ghi đè lên những tính toán của ScrollRect
+        if (isSnapping && !isDragging)
         {
-            scrollRect.horizontalNormalizedPosition = Mathf.Lerp(scrollRect.horizontalNormalizedPosition, targetPos, Time.deltaTime * snapSpeed);
-            yield return null;
+            float elapsedTime = Time.unscaledTime - snapStartTime;
+            float t = elapsedTime / snapDuration;
+
+            if (t >= 1f)
+            {
+                scrollRect.horizontalNormalizedPosition = targetNormalizedPosition;
+                isSnapping = false;
+            }
+            else
+            {
+                // Thuật toán Ease-Out: Nhanh dứt khoát lúc đầu, chậm một xíu lúc sau
+                t = 1f - (1f - t) * (1f - t); 
+                scrollRect.horizontalNormalizedPosition = Mathf.Lerp(startNormalizedPosition, targetNormalizedPosition, t);
+            }
         }
-        scrollRect.horizontalNormalizedPosition = targetPos;
     }
 
 #if UNITY_EDITOR

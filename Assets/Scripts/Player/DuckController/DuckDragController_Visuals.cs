@@ -124,7 +124,7 @@ public partial class DuckDragController : MonoBehaviour
         }
     }
 
-    private void ToggleInfoBubble()
+    public void ToggleInfoBubble()
     {
         if (infoBubble != null)
         {
@@ -243,6 +243,7 @@ public partial class DuckDragController : MonoBehaviour
 
     public void UpdateFaceExpression()
     {
+        Debug.Log($"[{gameObject.name}] 🎭 Đang tính toán lại Mặt và Điểm (UpdateFaceExpression)");
         if (skeletonAnimation == null) return;
 
         // Nếu ĐANG BỊ KÉO -> Xóa bỏ Track 1 (mặt) để Animation "Body_drag" được hiển thị nguyên vẹn (bao gồm cả mắt hốt hoảng)!
@@ -265,6 +266,7 @@ public partial class DuckDragController : MonoBehaviour
 
         // Nếu ĐÃ NGỒI VÀO GHẾ -> Kiểm tra điều kiện vui buồn
         bool isHappy = IsHappy();
+        isCurrentlyHappy = isHappy;
 
         // Track 1: Mặt vui/buồn chỉ hiện lên KHI ĐANG NGỒI TRÊN GHẾ
         string faceAnim = isHappy ? "Face/Face_happy" : "Face/Face_sad";
@@ -312,12 +314,45 @@ public partial class DuckDragController : MonoBehaviour
         }
     }
 
-    private void NotifyAllDucksToUpdateFace()
+    public void UpdateAffectedArea(SeatController oldSeat, SeatController newSeat, bool showHint = false)
     {
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-        foreach (var duck in allDucks)
+        Debug.Log($"[{gameObject.name}] 📡 Đang phát sóng cập nhật (Ripple Effect). Có tính Show Hint: {showHint}");
+
+        // 1. Cập nhật bản thân
+        UpdateFaceExpression();
+        if (showHint) CheckAndShowMyWrongHint();
+
+        // 2. Cập nhật các con vịt có liên kết (Target)
+        if (targetFriend != null) { targetFriend.UpdateFaceExpression(); if (showHint) targetFriend.CheckAndShowMyWrongHint(); }
+        if (targetFriend2 != null) { targetFriend2.UpdateFaceExpression(); if (showHint) targetFriend2.CheckAndShowMyWrongHint(); }
+        if (targetEnemy != null) { targetEnemy.UpdateFaceExpression(); if (showHint) targetEnemy.CheckAndShowMyWrongHint(); }
+
+        // 3. Cập nhật hàng xóm ở ghế CŨ
+        if (oldSeat != null)
         {
-            duck.UpdateFaceExpression();
+            var oldNeighbors = oldSeat.GetAdjacentSeats();
+            foreach(var seat in oldNeighbors)
+            {
+                if (seat.currentOccupant != null) 
+                {
+                    seat.currentOccupant.UpdateFaceExpression();
+                    if (showHint) seat.currentOccupant.CheckAndShowMyWrongHint();
+                }
+            }
+        }
+
+        // 4. Cập nhật hàng xóm ở ghế MỚI
+        if (newSeat != null)
+        {
+            var newNeighbors = newSeat.GetAdjacentSeats();
+            foreach(var seat in newNeighbors)
+            {
+                if (seat.currentOccupant != null) 
+                {
+                    seat.currentOccupant.UpdateFaceExpression();
+                    if (showHint) seat.currentOccupant.CheckAndShowMyWrongHint();
+                }
+            }
         }
     }
 

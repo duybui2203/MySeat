@@ -10,7 +10,7 @@ public partial class DuckDragController : MonoBehaviour
         // 1. Kiểm tra xem TẤT CẢ vịt đã ngồi và đã vui chưa?
         foreach (var duck in allDucks)
         {
-            if (duck.currentSeat == null || !duck.IsHappy())
+            if (duck.currentSeat == null || !duck.isCurrentlyHappy)
             {
                 return false; // Có 1 đứa buồn hoặc chưa có ghế -> Dừng lại, chưa thắng
             }
@@ -34,9 +34,9 @@ public partial class DuckDragController : MonoBehaviour
     {
         if (currentSeat == null) return 0; // Trả về lỗi mặc định đầu tiên nếu chưa ngồi
 
-        if (requirementTypes == null || requirementTypes.Count == 0) return -1;
+        if (duckRules == null || duckRules.Count == 0) return -1;
 
-        for (int i = 0; i < requirementTypes.Count; i++)
+        for (int i = 0; i < duckRules.Count; i++)
         {
             if (!CheckRequirement(i))
             {
@@ -49,69 +49,56 @@ public partial class DuckDragController : MonoBehaviour
 
     public bool CheckRequirement(int index)
     {
-        if (currentSeat == null || requirementTypes == null || index < 0 || index >= requirementTypes.Count)
+        if (currentSeat == null || duckRules == null || index < 0 || index >= duckRules.Count)
             return false;
 
-        var req = requirementTypes[index];
-        bool passed = true;
+        var reqData = duckRules[index];
+        if (reqData == null) return true; // Bỏ qua nếu có ô rỗng
+
+        var req = reqData.requirementType;
 
         switch (req)
         {
+            // Các điều kiện check bản thân ghế
             case DuckRequirementType.WindowSeat:
-                passed = currentSeat.isWindowSeat;
-                break;
-            case DuckRequirementType.IsolatedSeat:
-                passed = CheckIsolatedSeatByRaycast();
-                break;
-            case DuckRequirementType.NextToFriend:
-                passed = CheckNextToFriendByRaycast();
-                break;
-            case DuckRequirementType.NextToTwoFriends:
-                passed = CheckNextToTwoFriendsByRaycast();
-                break;
-            case DuckRequirementType.PlaysLoudMusic:
-                passed = true; // Bản thân nó thì không bị lỗi gì
-                break;
-            case DuckRequirementType.HatesLoudMusic:
-                passed = CheckHatesLoudMusicByRaycast();
-                break;
-            case DuckRequirementType.NotNextToEnemy:
-                passed = CheckNotNextToEnemyByRaycast();
-                break;
+                return currentSeat.isWindowSeat;
             case DuckRequirementType.Row1Seat:
-                passed = currentSeat.isRow1;
-                break;
+                return currentSeat.isRow1;
             case DuckRequirementType.Row2Seat:
-                passed = currentSeat.isRow2;
-                break;
+                return currentSeat.isRow2;
             case DuckRequirementType.Row3Seat:
-                passed = currentSeat.isRow3;
-                break;
+                return currentSeat.isRow3;
+            case DuckRequirementType.HatesDirtySeat:
+                return !currentSeat.isDirty;
+            case DuckRequirementType.WantsBrightSeat:
+                return currentSeat.isBright;
+            case DuckRequirementType.WantsDarkSeat:
+                return !currentSeat.isBright;
+
+            // Các điều kiện check hàng xóm xung quanh
+            case DuckRequirementType.IsolatedSeat:
+                return CheckIsolatedSeat();
+            case DuckRequirementType.NextToFriend:
+                return CheckNextToFriend();
+            case DuckRequirementType.NextToTwoFriends:
+                return CheckNextToTwoFriends();
+            case DuckRequirementType.HatesLoudMusic:
+                return CheckHatesLoudMusic();
+            case DuckRequirementType.NotNextToEnemy:
+                return CheckNotNextToEnemy();
+            case DuckRequirementType.HatesBadSmell:
+                return CheckHatesBadSmell();
+            case DuckRequirementType.LikesPerfume:
+                return CheckLikesPerfume();
+
+            // Các đặc tính không ảnh hưởng bản thân con vịt
+            case DuckRequirementType.PlaysLoudMusic:
             case DuckRequirementType.SmellsBad:
             case DuckRequirementType.WearsPerfume:
-                passed = true; 
-                break;
-            case DuckRequirementType.HatesBadSmell:
-                passed = CheckHatesBadSmellByRaycast();
-                break;
-            case DuckRequirementType.LikesPerfume:
-                passed = CheckLikesPerfumeByRaycast();
-                break;
-            case DuckRequirementType.HatesDirtySeat:
-                passed = !currentSeat.isDirty;
-                break;
-            case DuckRequirementType.WantsBrightSeat:
-                passed = currentSeat.isBright;
-                break;
-            case DuckRequirementType.WantsDarkSeat:
-                passed = !currentSeat.isBright;
-                break;
             case DuckRequirementType.AnySeat:
             default:
-                passed = true;
-                break;
+                return true;
         }
-        return passed;
     }
 
     // --- CÁC HÀM HỖ TRỢ CHO CÔNG VIÊN (PARK LEVEL) ---
@@ -152,199 +139,11 @@ public partial class DuckDragController : MonoBehaviour
         return 3.5f; 
     }
 
-    private bool CheckIsolatedSeatByRaycast()
+    // Hàm dùng chung để quét lấy tất cả ghế sát vách ở 4 hướng
+    private System.Collections.Generic.List<SeatController> GetAdjacentSeats()
     {
-        if (currentSeat == null) return true;
-
-        // 4 hướng chuẩn xác: Lên, Xuống, Trái, Phải
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        foreach (Vector2 dir in directions)
-        {
-            // Tính toán khoảng cách quét động dựa trên kích thước thực tế của cái ghế!
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-
-            // Chỉ bắn tia với chiều dài vừa tính toán
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            // Lọc ra cái ghế GẦN NHẤT trúng tia (Chính là ghế sát vách ở hướng đó)
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            // Nếu hướng này TỒN TẠI 1 cái ghế bên cạnh
-            if (closestSeat != null)
-            {
-                Debug.Log($"[IsolatedCheck] Duck {gameObject.name} on seat {currentSeat.name} checking {dir}. DynamicDist = {dynamicDistance}. Found closest seat {closestSeat.name} at distance {minDistance}. Occupant = {(closestSeat.currentOccupant != null ? closestSeat.currentOccupant.name : "None")}");
-
-                // Kiểm tra xem ghế liền kề đó có người ngồi không
-                if (closestSeat.currentOccupant != null)
-                {
-                    return false;
-                }
-            }
-            else
-            {
-                Debug.Log($"[IsolatedCheck] Duck {gameObject.name} on seat {currentSeat.name} checking {dir}. DynamicDist = {dynamicDistance}. NO SEAT FOUND.");
-            }
-        }
-        
-        return true; // Ngồi 1 mình -> Vui
-    }
-
-    private bool CheckNextToFriendByRaycast()
-    {
-        if (currentSeat == null || targetFriend == null) return false;
-
-        // 4 hướng chuẩn xác: Lên, Xuống, Trái, Phải
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        foreach (Vector2 dir in directions)
-        {
-            // Tính toán khoảng cách quét động dựa trên kích thước thực tế của cái ghế!
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-
-            // Chỉ bắn tia với chiều dài vừa tính toán
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            // Lọc ra cái ghế GẦN NHẤT trúng tia (Chính là ghế sát vách ở hướng đó)
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            // Nếu hướng này TỒN TẠI 1 cái ghế bên cạnh
-            if (closestSeat != null)
-            {
-                // Kiểm tra xem người ngồi ở ghế đó CÓ PHẢI LÀ BẠN MÌNH KHÔNG
-                if (closestSeat.currentOccupant != null && closestSeat.currentOccupant == targetFriend)
-                {
-                    return true; // Tìm thấy bạn ngồi sát vách -> Vui
-                }
-            }
-        }
-        
-        return false; // Quét hết 4 hướng không thấy bạn -> Buồn
-    }
-
-    private bool CheckNextToTwoFriendsByRaycast()
-    {
-        if (currentSeat == null) return false;
-        if (targetFriend == null || targetFriend2 == null) return false; // Lỗi thiết lập: Chưa kéo đủ 2 bạn vào Inspector
-
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        bool foundFriend1 = false;
-        bool foundFriend2 = false;
-
-        foreach (Vector2 dir in directions)
-        {
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            if (closestSeat != null && closestSeat.currentOccupant != null)
-            {
-                if (closestSeat.currentOccupant == targetFriend)
-                {
-                    foundFriend1 = true;
-                }
-                else if (closestSeat.currentOccupant == targetFriend2)
-                {
-                    foundFriend2 = true;
-                }
-            }
-        }
-        
-        return foundFriend1 || foundFriend2; // Chỉ cần ngồi cạnh 1 trong 2 người bạn là đã vui rồi!
-    }
-
-    private bool CheckNotNextToEnemyByRaycast()
-    {
-        if (currentSeat == null || targetEnemy == null) return true; // Không có kẻ thù thì lúc nào cũng an toàn
-
-        // 4 hướng chuẩn xác: Lên, Xuống, Trái, Phải
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        foreach (Vector2 dir in directions)
-        {
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            if (closestSeat != null && closestSeat.currentOccupant != null)
-            {
-                // Nếu kẻ ngồi ngay cạnh chính là kẻ thù -> Toang!
-                if (closestSeat.currentOccupant == targetEnemy)
-                {
-                    return false;
-                }
-            }
-        }
-        
-        return true; // Xung quanh không có kẻ thù -> An toàn
-    }
-
-    private bool CheckHatesLoudMusicByRaycast()
-    {
-        if (currentSeat == null) return true;
+        var adjSeats = new System.Collections.Generic.List<SeatController>();
+        if (currentSeat == null) return adjSeats;
 
         Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
         
@@ -372,103 +171,83 @@ public partial class DuckDragController : MonoBehaviour
 
             if (closestSeat != null)
             {
-                if (closestSeat.currentOccupant != null)
-                {
-                    // Kiểm tra xem vịt hàng xóm có mang tính chất Ồn ào không?
-                    if (closestSeat.currentOccupant.requirementTypes.Contains(DuckRequirementType.PlaysLoudMusic))
-                    {
-                        return false; // Có hàng xóm ồn ào sát vách -> Bực mình
-                    }
-                }
+                adjSeats.Add(closestSeat);
             }
         }
         
-        return true; // Không có ai ồn ào xung quanh -> Vui
+        return adjSeats;
     }
 
-    private bool CheckHatesBadSmellByRaycast()
+    private bool CheckNeighborHasTrait(DuckRequirementType trait)
     {
-        if (currentSeat == null) return true;
-
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        foreach (Vector2 dir in directions)
+        var adjSeats = GetAdjacentSeats();
+        foreach (var seat in adjSeats)
         {
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
-
-            foreach (var hit in hits)
+            if (seat.currentOccupant != null && seat.currentOccupant.HasTrait(trait))
             {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
-
-            if (closestSeat != null)
-            {
-                if (closestSeat.currentOccupant != null)
-                {
-                    if (closestSeat.currentOccupant.requirementTypes.Contains(DuckRequirementType.SmellsBad))
-                    {
-                        return false; 
-                    }
-                }
+                return true;
             }
         }
-        
+        return false;
+    }
+
+    private bool CheckIsolatedSeat()
+    {
+        foreach (var seat in GetAdjacentSeats())
+        {
+            if (seat.currentOccupant != null) return false;
+        }
         return true;
     }
 
-    private bool CheckLikesPerfumeByRaycast()
+    private bool CheckNextToFriend()
     {
-        if (currentSeat == null) return false;
-
-        Vector2[] directions = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
-        
-        foreach (Vector2 dir in directions)
+        if (targetFriend == null) return false;
+        foreach (var seat in GetAdjacentSeats())
         {
-            float dynamicDistance = GetDynamicAdjacentDistance(currentSeat, dir);
-            RaycastHit2D[] hits = Physics2D.RaycastAll(currentSeat.transform.position, dir, dynamicDistance);
-            
-            SeatController closestSeat = null;
-            float minDistance = float.MaxValue;
+            if (seat.currentOccupant == targetFriend) return true;
+        }
+        return false;
+    }
 
-            foreach (var hit in hits)
-            {
-                SeatController seat = hit.collider.GetComponent<SeatController>();
-                if (seat != null && seat != currentSeat)
-                {
-                    float dist = Vector2.Distance(currentSeat.transform.position, seat.transform.position);
-                    if (dist < minDistance)
-                    {
-                        minDistance = dist;
-                        closestSeat = seat;
-                    }
-                }
-            }
+    private bool CheckNextToTwoFriends()
+    {
+        if (targetFriend == null || targetFriend2 == null) return false;
+        bool foundFriend1 = false;
+        bool foundFriend2 = false;
 
-            if (closestSeat != null)
-            {
-                if (closestSeat.currentOccupant != null)
-                {
-                    if (closestSeat.currentOccupant.requirementTypes.Contains(DuckRequirementType.WearsPerfume))
-                    {
-                        return true; 
-                    }
-                }
-            }
+        foreach (var seat in GetAdjacentSeats())
+        {
+            if (seat.currentOccupant == targetFriend) foundFriend1 = true;
+            if (seat.currentOccupant == targetFriend2) foundFriend2 = true;
         }
         
-        return false;
+        // Theo yêu cầu mới: Chỉ cần ngồi cạnh 1 trong 2 người bạn là thoả mãn (tạo thành chuỗi A-B-C)
+        return foundFriend1 || foundFriend2;
+    }
+
+    private bool CheckNotNextToEnemy()
+    {
+        if (targetEnemy == null) return true;
+        foreach (var seat in GetAdjacentSeats())
+        {
+            if (seat.currentOccupant == targetEnemy) return false;
+        }
+        return true;
+    }
+
+    private bool CheckHatesLoudMusic()
+    {
+        return !CheckNeighborHasTrait(DuckRequirementType.PlaysLoudMusic);
+    }
+
+    private bool CheckHatesBadSmell()
+    {
+        return !CheckNeighborHasTrait(DuckRequirementType.SmellsBad);
+    }
+
+    private bool CheckLikesPerfume()
+    {
+        return CheckNeighborHasTrait(DuckRequirementType.WearsPerfume);
     }
 }

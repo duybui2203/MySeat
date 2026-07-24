@@ -226,7 +226,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 8736747391664319372}
   skeletonAnimation: {fileID: 4079465496444810588}
-  placeholderSquare: {fileID: 8600514798443250675}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 4325629529713527889}
   infoBubbleWrong: {fileID: 3169606630027223647}
   icHandDrag: {fileID: 4536903775505280100}
@@ -234,8 +235,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 0}
-  hintProfiles:
-  - {fileID: 11400000, guid: b676a64e9bace483290a958e0482633b, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -246,7 +246,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 02000000
+  duckRules:
+  - {fileID: 11400000, guid: a2ceab95caf8c425a805deed345163a5, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &531691224567406878
@@ -1048,6 +1050,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -1277,7 +1280,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 8736747391664319372}
   skeletonAnimation: {fileID: 1766602017671893896}
-  placeholderSquare: {fileID: 8600514798443250675}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 5365052957744626820}
   infoBubbleWrong: {fileID: 2089363110680556800}
   icHandDrag: {fileID: 4536903775505280100}
@@ -1285,8 +1289,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 0}
-  hintProfiles:
-  - {fileID: 11400000, guid: 9f7628c907be948a9be7a1cba20be3dd, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -1297,7 +1300,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 01000000
+  duckRules:
+  - {fileID: 11400000, guid: 4e6989378bb9e4b879657006551da2f3, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &4025184920680738226
@@ -2090,6 +2095,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5
@@ -2318,6 +2324,7 @@ MonoBehaviour:
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
   adjacentDistanceX: 3.5
   adjacentDistanceY: 3.5
   raycastMultiplier: 1.5

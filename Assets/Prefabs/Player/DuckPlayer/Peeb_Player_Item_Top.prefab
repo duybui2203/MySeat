@@ -814,26 +814,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
   introManager: {fileID: 0}
   skeletonAnimation: {fileID: 8373619463316147693}
-  placeholderSquare: {fileID: 0}
+  swapHighlightSquare: {fileID: 0}
+  squareInitialLocalPos: {x: 0, y: 0, z: 0}
   infoBubble: {fileID: 9083483571960121104}
   infoBubbleWrong: {fileID: 3350480024411309702}
   icHandDrag: {fileID: 0}
   targetFriend: {fileID: 0}
+  targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 1254282593667632093}
-  hintProfiles:
-  - {fileID: 11400000, guid: 46752c7e4413944e6b8ead587e05f616, type: 2}
-  - {fileID: 11400000, guid: 9f7628c907be948a9be7a1cba20be3dd, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
   raycastThickness: 0.05
+  dragOffset: {x: 0, y: 0.5, z: 0}
   icHandDragOffset: {x: 0.2, y: 0.9, z: 0}
   sitOffset: {x: 0, y: -0.1, z: 0}
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 0400000001000000
+  duckRules:
+  - {fileID: 11400000, guid: e5645e762ef31445789e51f580a65fd6, type: 2}
+  - {fileID: 11400000, guid: 4e6989378bb9e4b879657006551da2f3, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &2190917159751449916

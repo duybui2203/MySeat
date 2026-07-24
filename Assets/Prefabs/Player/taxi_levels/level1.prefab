@@ -545,8 +545,7 @@ MonoBehaviour:
   targetFriend2: {fileID: 0}
   targetEnemy: {fileID: 0}
   pointDuck: {fileID: 0}
-  hintProfiles:
-  - {fileID: 11400000, guid: 83b5708de57a64d4ea866219003b2c85, type: 2}
+  hintProfiles: []
   tiltMultiplier: 3
   maxTiltAngle: 45
   snapBackSpeed: 8
@@ -557,7 +556,9 @@ MonoBehaviour:
   originalPosition: {x: 0, y: 0, z: 0}
   hasWon: 0
   currentSeat: {fileID: 0}
-  requirementTypes: 00000000
+  duckRules:
+  - {fileID: 11400000, guid: c399f4e72cbb841b0b92392664e0ae19, type: 2}
+  requirementTypes: 
   arrowWhite: {fileID: 0}
   arrowRed: {fileID: 0}
 --- !u!1 &2749987158822772450

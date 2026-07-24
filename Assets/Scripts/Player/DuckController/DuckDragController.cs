@@ -38,10 +38,8 @@ public partial class DuckDragController : MonoBehaviour
     public DuckDragController targetEnemy;      // Đối tượng kẻ thù không muốn ngồi cạnh (Dành cho luật NotNextToEnemy)
     public GameObject pointDuck;                // Mũi tên chỉ vào đầu con vịt này (Dành cho hiệu ứng chỉ điểm)
 
-    [Header("--- THÔNG TIN LỜI THOẠI (HINT) ---")]
-    [Tooltip("Kéo thả nhiều Kịch bản thoại vào đây tương ứng với số lượng điều kiện")]
+    [HideInInspector] // Giữ lại tạm thời để migrate data
     public System.Collections.Generic.List<HintProfile> hintProfiles = new System.Collections.Generic.List<HintProfile>();
-
     [Header("--- DRAG PHYSICS ---")]
     public float tiltMultiplier = 3f;           // Độ nhạy nghiêng lắc của vịt
     public float maxTiltAngle = 45f;            // Nghiêng tối đa 45 độ
@@ -59,7 +57,8 @@ public partial class DuckDragController : MonoBehaviour
     private int originalSortingOrder = 0;
     private string initialAnimationName;
     private string baseSkinName;
-    private bool isDragging = false;
+    [HideInInspector] public bool isCurrentlyHappy = false;
+    [HideInInspector] public bool isDragging = false;
     [HideInInspector] public bool hasWon = false;
     
     // Phân biệt Tap và Drag
@@ -75,8 +74,11 @@ public partial class DuckDragController : MonoBehaviour
     private SeatController currentHoveredSeat;
     [HideInInspector] public SeatController currentSeat; // Ghế đang ngồi
     
-    [Header("--- SỞ THÍCH CHỖ NGỒI ---")]
-    [Tooltip("Bạn có thể thêm nhiều điều kiện cho 1 con vịt (ví dụ: Vừa thích Cửa sổ, Vừa thích Cạnh bạn)")]
+    [Header("--- SỞ THÍCH CHỖ NGỒI (RULES & HINTS) ---")]
+    [Tooltip("Kéo thả các file Asset Điều Kiện vào đây")]
+    public System.Collections.Generic.List<DuckRequirementData> duckRules = new System.Collections.Generic.List<DuckRequirementData>();
+
+    [HideInInspector] // Giữ lại tạm thời để migrate data
     public System.Collections.Generic.List<DuckRequirementType> requirementTypes = new System.Collections.Generic.List<DuckRequirementType>();
 
     void Start()
@@ -151,53 +153,28 @@ public partial class DuckDragController : MonoBehaviour
             if (container != null)
             {
                 int profileIndex = 0;
-                bool useFallback = (hintProfiles == null || hintProfiles.Count == 0);
-                
-                // Nếu không có HintProfile và cũng không có Requirement, thì thoát
-                if (useFallback && (requirementTypes == null || requirementTypes.Count == 0)) return;
-
-                int maxHints = useFallback ? requirementTypes.Count : hintProfiles.Count;
+                int maxHints = (duckRules != null) ? duckRules.Count : 0;
 
                 // Duyệt qua TẤT CẢ các UI con bên trong Bubble_Container
                 foreach (Transform child in container)
                 {
                     if (child.name.StartsWith("hint"))
                     {
-                        if (profileIndex < maxHints)
+                        if (profileIndex < maxHints && duckRules[profileIndex] != null)
                         {
-                            child.gameObject.SetActive(true); // Bật UI hint này lên
-                            
                             TMPro.TMP_Text txtNormal = child.Find("title")?.GetComponent<TMPro.TMP_Text>();
                             if (txtNormal != null)
                             {
-                                string text = "";
-                                if (!useFallback && hintProfiles[profileIndex] != null)
+                                string text = duckRules[profileIndex].GetNormalHintText(this);
+                                if (!string.IsNullOrEmpty(text))
                                 {
-                                    text = hintProfiles[profileIndex].normalHint;
+                                    txtNormal.text = text;
+                                    child.gameObject.SetActive(true);
                                 }
-                                else if (useFallback)
+                                else
                                 {
-                                    // Fallback text tự động nếu quên kéo Hint Profile
-                                    var req = requirementTypes[profileIndex];
-                                    if (req == DuckRequirementType.WindowSeat) text = "Tôi muốn ngồi cạnh cửa sổ";
-                                    else if (req == DuckRequirementType.IsolatedSeat) text = "Tôi muốn ngồi 1 mình";
-                                    else if (req == DuckRequirementType.NextToFriend) text = "Tôi muốn ngồi cạnh {friend}";
-                                    else if (req == DuckRequirementType.PlaysLoudMusic) text = "Tôi đang mở nhạc lớn";
-                                    else if (req == DuckRequirementType.HatesLoudMusic) text = "Tôi không chịu được nhạc lớn";
-                                    else if (req == DuckRequirementType.NotNextToEnemy) text = "Tôi không muốn ở cùng {enemy}";
-                                    else if (req == DuckRequirementType.AnySeat) text = "Tôi ngồi đâu cũng được";
+                                    child.gameObject.SetActive(false);
                                 }
-
-                                // Tự động thay chữ {friend} và {enemy}
-                                if (targetFriend != null && !string.IsNullOrEmpty(text))
-                                {
-                                    text = text.Replace("{friend}", targetFriend.GetDuckName());
-                                }
-                                if (targetEnemy != null && !string.IsNullOrEmpty(text))
-                                {
-                                    text = text.Replace("{enemy}", targetEnemy.GetDuckName());
-                                }
-                                txtNormal.text = text;
                             }
                             profileIndex++;
                         }
@@ -227,5 +204,18 @@ public partial class DuckDragController : MonoBehaviour
         }
         // Fallback nếu không tìm thấy UI thì lấy tên GameObject
         return gameObject.name.Replace("_Player", "").Replace("(Clone)", "").Trim();
+    }
+
+    public bool HasTrait(DuckRequirementType targetTrait)
+    {
+        if (duckRules == null) return false;
+        foreach (var rule in duckRules)
+        {
+            if (rule != null && rule.requirementType == targetTrait)
+            {
+                return true;
+            }
+        }
+        return false;
     }
 }

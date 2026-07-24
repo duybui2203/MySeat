@@ -1135,8 +1135,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1673276668742060098}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
-      propertyPath: hintProfiles.Array.size
+      propertyPath: duckRules.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: 'duckRules.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: a2ceab95caf8c425a805deed345163a5, type: 2}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: hintProfiles.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'hintProfiles.Array.data[0]'
@@ -1144,7 +1152,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: b676a64e9bace483290a958e0482633b, type: 2}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: requirementTypes.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'requirementTypes.Array.data[0]'
@@ -1269,8 +1277,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1673276668742060098}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
-      propertyPath: hintProfiles.Array.size
+      propertyPath: duckRules.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: 'duckRules.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 9cb17adda8f804cc193de3dde6b6f435, type: 2}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: hintProfiles.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'hintProfiles.Array.data[0]'
@@ -1278,7 +1294,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 61c2dacac1ca24f668d4a0f1ef44b87c, type: 2}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: requirementTypes.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'requirementTypes.Array.data[0]'
@@ -2020,12 +2036,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1673276668742060098}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
-      propertyPath: hintProfiles.Array.size
+      propertyPath: duckRules.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: hintProfiles.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: requirementTypes.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'requirementTypes.Array.data[0]'
@@ -2245,8 +2265,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1673276668742060098}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
-      propertyPath: hintProfiles.Array.size
+      propertyPath: duckRules.Array.size
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: 'duckRules.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: a2ceab95caf8c425a805deed345163a5, type: 2}
+    - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
+      propertyPath: hintProfiles.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'hintProfiles.Array.data[0]'
@@ -2254,7 +2282,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: b676a64e9bace483290a958e0482633b, type: 2}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: requirementTypes.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8576948310699415115, guid: f0c9815a7a2d2497a8fb50fc0cff4166, type: 3}
       propertyPath: 'requirementTypes.Array.data[0]'
