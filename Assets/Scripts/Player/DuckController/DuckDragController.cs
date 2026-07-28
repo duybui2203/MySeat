@@ -158,11 +158,13 @@ public partial class DuckDragController : MonoBehaviour
                 // Duyệt qua TẤT CẢ các UI con bên trong Bubble_Container
                 foreach (Transform child in container)
                 {
-                    if (child.name.StartsWith("hint"))
+                    if (child.name.StartsWith("hint", System.StringComparison.OrdinalIgnoreCase))
                     {
                         if (profileIndex < maxHints && duckRules[profileIndex] != null)
                         {
-                            TMPro.TMP_Text txtNormal = child.Find("title")?.GetComponent<TMPro.TMP_Text>();
+                            Transform titleObj = child.Find("title");
+                            if (titleObj == null) titleObj = child.Find("Text (TMP)"); // Fallback for old name
+                            TMPro.TMP_Text txtNormal = titleObj?.GetComponent<TMPro.TMP_Text>();
                             if (txtNormal != null)
                             {
                                 string text = duckRules[profileIndex].GetNormalHintText(this);
@@ -192,7 +194,7 @@ public partial class DuckDragController : MonoBehaviour
     {
         if (infoBubble != null)
         {
-            Transform titleNameTrans = infoBubble.transform.Find("Bubble_Container/title_name");
+            Transform titleNameTrans = infoBubble.transform.Find("Bubble_Container/Header/title_name");
             if (titleNameTrans != null)
             {
                 TMPro.TMP_Text nameTxt = titleNameTrans.GetComponent<TMPro.TMP_Text>();

@@ -210,11 +210,12 @@ public partial class DuckDragController : MonoBehaviour
 
         foreach (Transform child in container)
         {
-            if (child.name.StartsWith("hint"))
+            if (child.name.StartsWith("hint", System.StringComparison.OrdinalIgnoreCase))
             {
                 if (profileIndex < maxHints)
                 {
-                    Transform checkbox = child.Find("checkbox");
+                    Transform checkbox = null;
+                    foreach(Transform t in child) { if(t.name.ToLower().Contains("check")) { checkbox = t; break; } }
                     if (checkbox != null)
                     {
                         Transform icCheck = checkbox.Find("ic_check");

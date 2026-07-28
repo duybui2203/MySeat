@@ -10,7 +10,6 @@ Library: /Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/buiduy/Documents/MySeat/Temp/Burst
---debug=Full
 --key-folder=/Applications/Unity/Hub/Editor/6000.4.10f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/buiduy/Documents/MySeat/Library/Burst
 --output=/Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a/lib_burst_generated
@@ -129,7 +128,6 @@ Library: /Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a
 --float-mode=Fast
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/buiduy/Documents/MySeat/Temp/Burst
---debug=Full
 --key-folder=/Applications/Unity/Hub/Editor/6000.4.10f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/buiduy/Documents/MySeat/Library/Burst
 --output=/Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a/lib_burst_generated
@@ -148,7 +146,6 @@ Library: /Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/buiduy/Documents/MySeat/Temp/Burst
---debug=Full
 --key-folder=/Applications/Unity/Hub/Editor/6000.4.10f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/buiduy/Documents/MySeat/Library/Burst
 --output=/Users/buiduy/Documents/MySeat/Temp/BurstOutput/tempburstlibs/arm64-v8a/lib_burst_generated
