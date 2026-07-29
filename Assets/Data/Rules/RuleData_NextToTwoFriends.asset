@@ -15,3 +15,24 @@ MonoBehaviour:
   requirementType: 17
   normalHintText: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh 2 ng\u01B0\u1EDDi b\u1EA1n"
   wrongHintText: "Cho t\xF4i ng\u1ED3i c\u1EA1nh b\u1EA1n \u0111i!"
+  normalHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_normal_NextToTwoFriends
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  wrongHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_wrong_NextToTwoFriends
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

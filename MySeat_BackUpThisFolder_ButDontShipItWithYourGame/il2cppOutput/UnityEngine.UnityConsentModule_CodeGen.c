@@ -33,13 +33,13 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] =
 };
 static const int32_t s_InvokerIndices[7] = 
 {
-	16059,
-	12013,
-	16059,
-	15820,
-	27804,
-	27958,
-	26634,
+	18014,
+	13629,
+	18014,
+	17751,
+	30502,
+	30657,
+	29301,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_UnityConsentModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_UnityConsentModule_CodeGenModule = 

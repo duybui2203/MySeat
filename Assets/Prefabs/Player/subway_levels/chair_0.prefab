@@ -152,9 +152,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
   isWindowSeat: 0
+  isRow1: 0
+  isRow2: 0
+  isRow3: 0
+  isDirty: 0
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
+  adjacentDistanceX: 3.5
+  adjacentDistanceY: 3.5
+  raycastMultiplier: 1.5
 --- !u!1 &3876681290471366577
 GameObject:
   m_ObjectHideFlags: 0
@@ -401,9 +409,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
   isWindowSeat: 0
+  isRow1: 0
+  isRow2: 0
+  isRow3: 0
+  isDirty: 0
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
+  adjacentDistanceX: 3.5
+  adjacentDistanceY: 3.5
+  raycastMultiplier: 1.5
 --- !u!1 &7103339767708116713
 GameObject:
   m_ObjectHideFlags: 0
@@ -556,6 +572,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
   isWindowSeat: 0
+  isRow1: 0
+  isRow2: 0
+  isRow3: 0
+  isDirty: 0
   currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 0}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
+  adjacentDistanceX: 3.5
+  adjacentDistanceY: 3.5
+  raycastMultiplier: 1.5

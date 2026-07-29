@@ -15,3 +15,24 @@ MonoBehaviour:
   requirementType: 14
   normalHintText: "T\xF4i kh\xF4ng th\xEDch ng\u1ED3i gh\u1EBF b\u1EA9n"
   wrongHintText: "Gh\u1EBF d\u01A1 qu\xE1, t\xF4i kh\xF4ng ng\u1ED3i \u0111\xE2u!"
+  normalHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_normal_HatesDirtySeat
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  wrongHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_wrong_HatesDirtySeat
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

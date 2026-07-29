@@ -368,7 +368,7 @@ MonoBehaviour:
   loadingText: {fileID: 0}
   loadingTime: 1
   nextSceneName: HomeScene
-  clearDataOnLaunch: 0
+  clearDataOnLaunch: 1
 --- !u!4 &247010758
 Transform:
   m_ObjectHideFlags: 0

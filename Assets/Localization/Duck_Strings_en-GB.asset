@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Duck_Strings_en-GB
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en-GB
+  m_SharedData: {fileID: 11400000, guid: 827f0a39296e34c90a0bedf3973d03de, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1549513252864
+    m_Localized: I can sit anywhere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584512
+    m_Localized: I don't like bad smells
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584513
+    m_Localized: It stinks!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778816
+    m_Localized: I don't like dirty seats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778817
+    m_Localized: The seat is too dirty, I won't sit here!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778818
+    m_Localized: I can't stand loud music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778819
+    m_Localized: Too noisy!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778820
+    m_Localized: I want to sit alone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973120
+    m_Localized: Let me sit alone!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973121
+    m_Localized: I want to sit near someone with perfume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973122
+    m_Localized: There's no perfume smell here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973123
+    m_Localized: I want to sit next to {friend}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973124
+    m_Localized: I want to sit next to {friend}!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973125
+    m_Localized: I want to sit next to 2 friends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973126
+    m_Localized: Let me sit next to my friends!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973127
+    m_Localized: I don't want to be with {enemy}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973128
+    m_Localized: I told you I won't sit next to {enemy}!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973129
+    m_Localized: I'm playing loud music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973130
+    m_Localized: I want to sit in row 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973131
+    m_Localized: This is not row 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167424
+    m_Localized: I want to sit in row 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167425
+    m_Localized: This is not row 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167426
+    m_Localized: I want to sit in row 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167427
+    m_Localized: This is not row 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167428
+    m_Localized: I smell bad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167429
+    m_Localized: I want a bright seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167430
+    m_Localized: It's too dark, I want a seat with a light!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167431
+    m_Localized: I want a dark seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167432
+    m_Localized: Too bright, I want a dark seat!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167433
+    m_Localized: I like wearing a lot of perfume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361728
+    m_Localized: I want to sit by the window
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361729
+    m_Localized: This is not by the window
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Duck_Strings_vi-VN
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: vi-VN
+  m_SharedData: {fileID: 11400000, guid: 827f0a39296e34c90a0bedf3973d03de, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1549513252864
+    m_Localized: "T\xF4i ng\u1ED3i \u0111\xE2u c\u0169ng \u0111\u01B0\u1EE3c"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584512
+    m_Localized: "T\xF4i kh\xF4ng th\xEDch m\xF9i h\xF4i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584513
+    m_Localized: "H\xF4i qu\xE1!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778816
+    m_Localized: "T\xF4i kh\xF4ng th\xEDch ng\u1ED3i gh\u1EBF b\u1EA9n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778817
+    m_Localized: "Gh\u1EBF d\u01A1 qu\xE1, t\xF4i kh\xF4ng ng\u1ED3i \u0111\xE2u!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778818
+    m_Localized: "T\xF4i kh\xF4ng ch\u1ECBu \u0111\u01B0\u1EE3c nh\u1EA1c l\u1EDBn
+      I can't stand loud music"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778819
+    m_Localized: "\u1ED2n \xE0o qu\xE1! Too noisy!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778820
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i 1 m\xECnh I want to sit alone"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973120
+    m_Localized: "Cho t\xF4i ng\u1ED3i 1 m\xECnh \u0111i!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973121
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i g\u1EA7n ai c\xF3 m\xF9i n\u01B0\u1EDBc
+      hoa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973122
+    m_Localized: "\u1EDE \u0111\xE2y kh\xF4ng c\xF3 m\xF9i n\u01B0\u1EDBc hoa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973123
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh {friend}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973124
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh {friend}!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973125
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh 2 ng\u01B0\u1EDDi b\u1EA1n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973126
+    m_Localized: "Cho t\xF4i ng\u1ED3i c\u1EA1nh b\u1EA1n \u0111i!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973127
+    m_Localized: "T\xF4i kh\xF4ng mu\u1ED1n \u1EDF c\xF9ng {enemy}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973128
+    m_Localized: "T\xF4i \u0111\xE3 b\u1EA3o kh\xF4ng ng\u1ED3i c\u1EA1nh {enemy}
+      m\xE0!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973129
+    m_Localized: "T\xF4i \u0111ang m\u1EDF nh\u1EA1c l\u1EDBn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973130
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i h\xE0ng 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973131
+    m_Localized: "\u0110\xE2y kh\xF4ng ph\u1EA3i h\xE0ng s\u1ED1 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167424
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i h\xE0ng 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167425
+    m_Localized: "\u0110\xE2y kh\xF4ng ph\u1EA3i h\xE0ng s\u1ED1 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167426
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i h\xE0ng 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167427
+    m_Localized: "\u0110\xE2y kh\xF4ng ph\u1EA3i h\xE0ng s\u1ED1 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167428
+    m_Localized: "Ng\u01B0\u1EDDi t\xF4i c\xF3 m\xF9i h\xF4i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167429
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i ch\u1ED7 s\xE1ng"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167430
+    m_Localized: "T\u1ED1i qu\xE1, t\xF4i mu\u1ED1n ng\u1ED3i ch\u1ED7 c\xF3 \u0111\xE8n!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167431
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i ch\u1ED7 t\u1ED1i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167432
+    m_Localized: "Ch\xF3i m\u1EAFt qu\xE1, t\xF4i mu\u1ED1n ng\u1ED3i ch\u1ED7 t\u1ED1i!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167433
+    m_Localized: "T\xF4i th\xEDch d\xF9ng nhi\u1EC1u n\u01B0\u1EDBc hoa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361728
+    m_Localized: "T\xF4i mu\u1ED1n ng\u1ED3i c\u1EA1nh c\u1EEDa s\u1ED5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361729
+    m_Localized: "c\xF3 ph\u1EA3i c\u1EA1nh c\u1EEDa s\u1ED5 \u0111\xE2u"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

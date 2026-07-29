@@ -16,3 +16,24 @@ MonoBehaviour:
   normalHintText: "T\xF4i mu\u1ED1n ng\u1ED3i g\u1EA7n ai c\xF3 m\xF9i n\u01B0\u1EDBc
     hoa"
   wrongHintText: "\u1EDE \u0111\xE2y kh\xF4ng c\xF3 m\xF9i n\u01B0\u1EDBc hoa"
+  normalHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_normal_LikesPerfume
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  wrongHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_wrong_LikesPerfume
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

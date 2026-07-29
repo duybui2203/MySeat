@@ -152,6 +152,49 @@ public partial class DuckDragController : MonoBehaviour
                 localPos.z = -5f; // Kéo ra đằng trước
                 infoBubble.transform.localPosition = localPos;
 
+                // KIỂM TRA TRÀN MÀN HÌNH: Tính toán chính xác mép phải của bong bóng
+                if (Camera.main != null)
+                {
+                    Transform bgImage = infoBubble.transform.Find("Bubble_Container/Background_Image");
+                    RectTransform containerRect = infoBubble.transform.Find("Bubble_Container")?.GetComponent<RectTransform>();
+
+                    if (bgImage != null && containerRect != null)
+                    {
+                        float flipOffset = 100f; // Khoảng cách muốn dịch thêm sang trái khi lật
+                        float currentPosX = Mathf.Abs(containerRect.anchoredPosition.x); 
+                        
+                        // FIX LỖI CỘNG DỒN: Nếu trước đó bong bóng đã lật, currentPosX đang bị cộng thêm flipOffset
+                        // Ta phải trừ nó ra để trả về tọa độ gốc ban đầu
+                        if (bgImage.localScale.x < 0)
+                        {
+                            currentPosX -= flipOffset;
+                        }
+                        
+                        // 1. Tạm thời set về bên phải (trạng thái gốc) để đo đạc
+                        bgImage.localScale = new Vector3(1, 1, 1);
+                        containerRect.anchoredPosition = new Vector2(currentPosX, containerRect.anchoredPosition.y);
+                        
+                        // Bắt buộc Canvas tính toán lại kích thước khung ngay lập tức
+                        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(containerRect);
+
+                        // 2. Lấy tọa độ 4 góc của Bubble_Container trong không gian
+                        Vector3[] corners = new Vector3[4];
+                        containerRect.GetWorldCorners(corners);
+                        
+                        // corners[2] là góc trên bên phải. Quy đổi góc này ra tọa độ màn hình
+                        Vector3 topRightScreen = Camera.main.WorldToScreenPoint(corners[2]);
+
+                        // 3. Nếu mép phải của bong bóng bị tràn ra khỏi màn hình (chừa 10 pixel an toàn)
+                        if (topRightScreen.x > Screen.width - 10f)
+                        {
+                            // Lật ngược hình nền (cái đuôi bong bóng)
+                            bgImage.localScale = new Vector3(-1, 1, 1);
+                            // Đẩy cụm bong bóng sang trái và cộng thêm phần dịch chuyển (flipOffset)
+                            containerRect.anchoredPosition = new Vector2(-currentPosX - flipOffset, containerRect.anchoredPosition.y);
+                        }
+                    }
+                }
+
                 // Tắt tất cả bong bóng và mũi tên của các con Vịt khác trước
                 DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
                 foreach (var duck in allDucks)
@@ -200,12 +243,13 @@ public partial class DuckDragController : MonoBehaviour
 
     public void UpdateHintCheckmarks()
     {
-        if (infoBubble == null || requirementTypes == null) return;
+        if (infoBubble == null) return;
         
         Transform container = infoBubble.transform.Find("Bubble_Container");
         if (container == null) return;
 
-        int maxHints = hintProfiles != null && hintProfiles.Count > 0 ? hintProfiles.Count : requirementTypes.Count;
+        // BẮT BỆNH ĐÚNG CHỖ NÀY: Dùng duckRules thay vì requirementTypes cũ!
+        int maxHints = (duckRules != null) ? duckRules.Count : 0;
         int profileIndex = 0;
 
         foreach (Transform child in container)

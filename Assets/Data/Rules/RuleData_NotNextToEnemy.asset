@@ -16,3 +16,24 @@ MonoBehaviour:
   normalHintText: "T\xF4i kh\xF4ng mu\u1ED1n \u1EDF c\xF9ng {enemy}"
   wrongHintText: "T\xF4i \u0111\xE3 b\u1EA3o kh\xF4ng ng\u1ED3i c\u1EA1nh {enemy}
     m\xE0!"
+  normalHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_normal_NotNextToEnemy
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  wrongHint:
+    m_TableReference:
+      m_TableCollectionName: Duck_Strings
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: hint_wrong_NotNextToEnemy
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

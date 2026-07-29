@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Duck_Strings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Duck_Strings
+  m_TableCollectionNameGuidString: 827f0a39296e34c90a0bedf3973d03de
+  m_Entries:
+  - m_Id: 1549513252864
+    m_Key: hint_normal_AnySeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584512
+    m_Key: hint_normal_HatesBadSmell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549563584513
+    m_Key: hint_wrong_HatesBadSmell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778816
+    m_Key: hint_normal_HatesDirtySeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778817
+    m_Key: hint_wrong_HatesDirtySeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778818
+    m_Key: hint_normal_HatesLoudMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778819
+    m_Key: hint_wrong_HatesLoudMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549567778820
+    m_Key: hint_normal_IsolatedSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973120
+    m_Key: hint_wrong_IsolatedSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973121
+    m_Key: hint_normal_LikesPerfume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973122
+    m_Key: hint_wrong_LikesPerfume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973123
+    m_Key: hint_normal_NextToFriend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973124
+    m_Key: hint_wrong_NextToFriend
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973125
+    m_Key: hint_normal_NextToTwoFriends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973126
+    m_Key: hint_wrong_NextToTwoFriends
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973127
+    m_Key: hint_normal_NotNextToEnemy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973128
+    m_Key: hint_wrong_NotNextToEnemy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973129
+    m_Key: hint_normal_PlaysLoudMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973130
+    m_Key: hint_normal_Row1Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549571973131
+    m_Key: hint_wrong_Row1Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167424
+    m_Key: hint_normal_Row2Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167425
+    m_Key: hint_wrong_Row2Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167426
+    m_Key: hint_normal_Row3Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167427
+    m_Key: hint_wrong_Row3Seat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167428
+    m_Key: hint_normal_SmellsBad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167429
+    m_Key: hint_normal_WantsBrightSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167430
+    m_Key: hint_wrong_WantsBrightSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167431
+    m_Key: hint_normal_WantsDarkSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167432
+    m_Key: hint_wrong_WantsDarkSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549576167433
+    m_Key: hint_normal_WearsPerfume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361728
+    m_Key: hint_normal_WindowSeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1549580361729
+    m_Key: hint_wrong_WindowSeat
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5062256646585843982
+  references:
+    version: 2
+    RefIds:
+    - rid: 5062256646585843982
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1785299945967

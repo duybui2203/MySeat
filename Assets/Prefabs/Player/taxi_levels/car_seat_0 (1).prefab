@@ -151,5 +151,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f11111f8b055e4e519b7c5137f72c055, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeatController
+  isWindowSeat: 0
+  isRow1: 0
+  isRow2: 0
+  isRow3: 0
+  isDirty: 0
+  currentOccupant: {fileID: 0}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   highlightColor: {r: 0.5, g: 0.8, b: 1, a: 1}
+  affectedColor: {r: 1, g: 0.5, b: 0.8, a: 1}
+  adjacentDistanceX: 3.5
+  adjacentDistanceY: 3.5
+  raycastMultiplier: 1.5
