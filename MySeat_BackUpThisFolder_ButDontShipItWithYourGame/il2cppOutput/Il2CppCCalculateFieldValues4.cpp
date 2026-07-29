@@ -1088,8 +1088,6 @@ struct U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4  : public Runt
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* ___U3CU3E4__this;
-	int32_t ___U3CjustCompletedLevelU3E5__2;
-	int32_t ___U3CunlockedLevelU3E5__3;
 };
 struct TextHandleTuple_t0CFBF92DB45281CC684373BE4A40C825E1EAF436  : public RuntimeObject
 {
@@ -1195,8 +1193,9 @@ struct U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85  : public
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : public RuntimeObject
 {
@@ -1204,8 +1203,9 @@ struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : publi
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA  : public RuntimeObject
 {
@@ -12779,9 +12779,9 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12489[18] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12490[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___target)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___finalScale)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___time)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___U3CtU3E5__2)),static_cast<int32_t>(offsetof(U3CScaleBackRoutineU3Ed__18_t7889F6A9A28E6F41C5072299B4CCAFE8C97387D7, ___U3CstartU3E5__3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12491[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12491[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CjustCompletedLevelU3E5__2)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CunlockedLevelU3E5__3)),};
+	static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4, ___U3CU3E4__this)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12492[10] = 
 {
 	static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___seatPrefab)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___contentContainer)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___scrollRect)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___coinPrefab)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___topBarCoinIcon)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___topBarCoinText)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___hardUI)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___totalLevelsInGame)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___generatedSeats)),static_cast<int32_t>(offsetof(HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D, ___coinPool)),};
@@ -12923,12 +12923,12 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12539[2] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12540[13] = 
 {
 	static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04_StaticFields, ___Instance)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___topBar)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___levelText)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___movesText)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___textIntro)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___handPick)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___winPanel)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___losePanel)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___btnExit)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___winFireworks)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___hardPanel)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___introTurnOnLamp)),static_cast<int32_t>(offsetof(PlaySceneUI_t6F777E5802C49EA7036D4C5C1D84331B4EC8EE04, ___introArrow)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12541[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12541[7] = 
 {
-	static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CrtU3E5__2)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CscreenHeightU3E5__3)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CelapsedU3E5__4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12542[6] = 
+	static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CrtU3E5__2)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CstartYU3E5__3)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CendYU3E5__4)),static_cast<int32_t>(offsetof(U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85, ___U3CelapsedU3E5__5)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12542[7] = 
 {
-	static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CrtU3E5__2)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CscreenHeightU3E5__3)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CelapsedU3E5__4)),};
+	static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CrtU3E5__2)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CstartYU3E5__3)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CendYU3E5__4)),static_cast<int32_t>(offsetof(U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4, ___U3CelapsedU3E5__5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable12543[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA, ___U3CU3E1__state)),static_cast<int32_t>(offsetof(U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA, ___U3CU3E2__current)),static_cast<int32_t>(offsetof(U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA, ___U3CU3E4__this)),static_cast<int32_t>(offsetof(U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA, ___sceneName)),};

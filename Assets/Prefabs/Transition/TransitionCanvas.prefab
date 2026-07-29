@@ -192,6 +192,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransitionManager
   transitionImage: {fileID: 93511060578047184}
-  loadingDownSprite: {fileID: -2759875482162630027, guid: 7d881eb29646b4c15ad097b9f1d1d279, type: 3}
-  loadingUpSprite: {fileID: -8947768872184480460, guid: 24f4b106eae47478e9e1d11a39c66cdb, type: 3}
-  transitionDuration: 0.5
+  loadingDownSprite: {fileID: -2289775217425054275, guid: 10a37aed5f88945c381429b6907f0219, type: 3}
+  loadingUpSprite: {fileID: -2289775217425054275, guid: 10a37aed5f88945c381429b6907f0219, type: 3}
+  transitionDuration: 0.7

@@ -213,11 +213,11 @@ IL2CPP_EXTERN_C String_t* _stringLiteral30353B831C1BFBC26332261881BA4D57E31A8E93
 IL2CPP_EXTERN_C String_t* _stringLiteral5630AD02BAD64B601DAEC8EC6415EC92253B5F16;
 IL2CPP_EXTERN_C String_t* _stringLiteral6C066B34F4DB79023C0642AFBC43B25A5327F710;
 IL2CPP_EXTERN_C String_t* _stringLiteralA68AF01D35B427079781DE3A8B2923BD14263BE3;
-IL2CPP_EXTERN_C String_t* _stringLiteralB90E9A343D69014020DE4BB4DC71D8C4C9ABCC3D;
 IL2CPP_EXTERN_C String_t* _stringLiteralE3FC59BA0A28AF8F666F3285FA9895AA546890F5;
 IL2CPP_EXTERN_C String_t* _stringLiteralE407347C831453292CB8A47E15CB1B379C5EC48B;
 IL2CPP_EXTERN_C String_t* _stringLiteralE8FA8083BFF1EBDB1437A23B538155C8E2FCEC17;
 IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisLayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A_mBEDAB0EBAEF4ADA5377B97FC2318DE8020F2D639_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisNestedScrollRect_tEA983FC01E3B4F1404B564854C1D50D382549C61_m003A75F6095E076403E81FEA3153CE33D1BAB534_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var;
@@ -312,8 +312,9 @@ struct U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85  : public
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : public RuntimeObject
 {
@@ -321,8 +322,9 @@ struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : publi
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA  : public RuntimeObject
 {
@@ -2380,17 +2382,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRevealScreenU3Ed__7__ctor_m07926A0909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SceneTransitionManager_TransitionAndLoad_m89264A1A542BAD49496B48C97DFA0793B9D58961 (SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* __this, String_t* ___0_sceneName, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTransitionAndLoadU3Ed__9__ctor_m170BCEFEB99CD56ACD669F9B1717E905F9630588 (U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
+inline Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
 inline RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
 {
 	return ((  RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline (float ___0_from, float ___1_to, float ___2_t, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_m2841705C02C450E42A44B5EEE2A6A2C4261FA3AF (String_t* ___0_sceneName, int32_t ___1_mode, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SceneTransitionManager_RevealScreen_m5D8CADBC3B46E20B44A5B0BC56D2F18B0E7C919D (SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UICoinAnimator_BurstRoutine_m83AD94E31E3E64ADCD4FF2F051DADE4D468CCE5F (UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_startPos, const RuntimeMethod* method) ;
@@ -2419,12 +2431,9 @@ inline NestedScrollRect_tEA983FC01E3B4F1404B564854C1D50D382549C61* GameObject_Ad
 	return ((  NestedScrollRect_tEA983FC01E3B4F1404B564854C1D50D382549C61* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisRuntimeObject_m69B93700FACCF372F5753371C6E8FB780800B824_gshared)(__this, method);
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_anchorMin_mD85363930BE38EC188F933B9F4D58320CAB72F03 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_anchorMax_mEF870BE2A134CEB9C2326930A71D3961271297DB (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_offsetMin_mD02BE5256DADAF02CEEF99214C4E80478CD5287B (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_offsetMin_m07F38B4105C7CA9CC9FBDC9ED0DB008602880AB9 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_offsetMax_m6A51C62A2C69780EFD879D3CFE4EE2CBF4AD3D73 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
@@ -2445,6 +2454,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ScrollRect_get_horizontalNormalizedPosi
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ScrollRect_get_velocity_m8F7DDB02F52BFF2503F079C216FC5C89AA4875DC_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewPagerSnap_GoToPage_mC58999BC9CC1095069A528F3ECBFC8F3AC5CBB25 (ViewPagerSnap_tDB4620BAB4DD548E0A56AB37B0D3ADEAE0AA7C3A* __this, int32_t ___0_pageIndex, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledTime_mAF4040B858903E1325D1C65B8BF1AC61460B2503 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScrollRect_set_velocity_mBC8D4BC0A0184FCC3AEB359AE68E9130E811AFC2_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
 inline void Action_1_Invoke_mAC3C34BA1905AB5B79E483CD9BB082B7D667F703_inline (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, int32_t ___0_obj, const RuntimeMethod* method)
 {
@@ -4143,13 +4153,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SceneTransitionManager_RevealS
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneTransitionManager_LoadScene_m85D620C3EF259133C2D1B31BDF3D7ADE796B5A8B (SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* __this, String_t* ___0_sceneName, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:104>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:121>
 		String_t* L_0 = ___0_sceneName;
 		RuntimeObject* L_1;
 		L_1 = SceneTransitionManager_TransitionAndLoad_m89264A1A542BAD49496B48C97DFA0793B9D58961(__this, L_0, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2;
 		L_2 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:105>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:122>
 		return;
 	}
 }
@@ -4218,6 +4228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCoverScreenU3Ed__6_MoveNext_m9A615C41
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
@@ -4225,9 +4236,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCoverScreenU3Ed__6_MoveNext_m9A615C41
 	}
 	int32_t V_0 = 0;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* V_1 = NULL;
-	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_2 = NULL;
 	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	float V_7 = 0.0f;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
@@ -4243,7 +4258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCoverScreenU3Ed__6_MoveNext_m9A615C41
 		int32_t L_3 = V_0;
 		if ((((int32_t)L_3) == ((int32_t)1)))
 		{
-			goto IL_0114;
+			goto IL_01c6;
 		}
 	}
 	{
@@ -4253,7 +4268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCoverScreenU3Ed__6_MoveNext_m9A615C41
 IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:42>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:39>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_4 = V_1;
 		NullCheck(L_4);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = L_4->___transitionImage;
@@ -4266,13 +4281,13 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:42>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:39>
 		return (bool)0;
 	}
 
 IL_0031:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:44>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:41>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_7 = V_1;
 		NullCheck(L_7);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = L_7->___transitionImage;
@@ -4281,7 +4296,7 @@ IL_0031:
 		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_8, NULL);
 		NullCheck(L_9);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:45>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:43>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_10 = V_1;
 		NullCheck(L_10);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_11 = L_10->___transitionImage;
@@ -4290,102 +4305,181 @@ IL_0031:
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_13 = L_12->___loadingDownSprite;
 		NullCheck(L_11);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_11, L_13, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:47>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:45>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_14 = V_1;
 		NullCheck(L_14);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15 = L_14->___transitionImage;
 		NullCheck(L_15);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
-		L_16 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_15, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
-		__this->___U3CrtU3E5__2 = L_16;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CrtU3E5__2), (void*)L_16);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:48>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_17 = __this->___U3CrtU3E5__2;
-		NullCheck(L_17);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
-		L_18 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_17, NULL);
-		NullCheck(L_18);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_19;
-		L_19 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_18, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_16;
+		L_16 = Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79(L_15, Component_GetComponent_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_mE74EE63C85A63FC34DCFC631BC229207B420BC79_RuntimeMethod_var);
+		V_2 = L_16;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:46>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_17 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_18;
+		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_18)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:46>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_19 = V_2;
 		NullCheck(L_19);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_20;
-		L_20 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(L_19, NULL);
-		V_2 = L_20;
-		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
-		float L_21;
-		L_21 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_2), NULL);
-		__this->___U3CscreenHeightU3E5__3 = L_21;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:51>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22 = __this->___U3CrtU3E5__2;
-		float L_23 = __this->___U3CscreenHeightU3E5__3;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_24), (0.0f), L_23, NULL);
-		NullCheck(L_22);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_22, L_24, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:53>
-		__this->___U3CelapsedU3E5__4 = (0.0f);
-		goto IL_011b;
+		Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098(L_19, (bool)0, NULL);
 	}
 
-IL_00af:
+IL_006f:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:56>
-		float L_25 = __this->___U3CelapsedU3E5__4;
-		float L_26;
-		L_26 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		__this->___U3CelapsedU3E5__4 = ((float)il2cpp_codegen_add(L_25, L_26));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:57>
-		float L_27 = __this->___U3CelapsedU3E5__4;
-		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_28 = V_1;
-		NullCheck(L_28);
-		float L_29 = L_28->___transitionDuration;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:48>
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_20 = V_1;
+		NullCheck(L_20);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_21 = L_20->___transitionImage;
+		NullCheck(L_21);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
+		L_22 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_21, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		__this->___U3CrtU3E5__2 = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CrtU3E5__2), (void*)L_22);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:49>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = __this->___U3CrtU3E5__2;
+		NullCheck(L_23);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24;
+		L_24 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_23, NULL);
+		NullCheck(L_24);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25;
+		L_25 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_24, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:51>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26 = L_25;
+		NullCheck(L_26);
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_27;
+		L_27 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(L_26, NULL);
+		V_6 = L_27;
+		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
+		float L_28;
+		L_28 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_6), NULL);
+		V_3 = L_28;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:52>
+		NullCheck(L_26);
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_29;
+		L_29 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(L_26, NULL);
+		V_6 = L_29;
 		float L_30;
-		L_30 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline((0.0f), (1.0f), ((float)(L_27/L_29)), NULL);
-		V_3 = L_30;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:58>
+		L_30 = Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline((&V_6), NULL);
+		V_4 = L_30;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:54>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31 = __this->___U3CrtU3E5__2;
-		float L_32 = __this->___U3CscreenHeightU3E5__3;
-		float L_33 = V_3;
-		float L_34;
-		L_34 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_32, (0.0f), L_33, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35;
-		memset((&L_35), 0, sizeof(L_35));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_35), (0.0f), L_34, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32;
+		memset((&L_32), 0, sizeof(L_32));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_32), (0.5f), (0.5f), NULL);
 		NullCheck(L_31);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_31, L_35, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:59>
+		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_31, L_32, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:55>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33 = __this->___U3CrtU3E5__2;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_34;
+		memset((&L_34), 0, sizeof(L_34));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_34), (0.5f), (0.5f), NULL);
+		NullCheck(L_33);
+		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_33, L_34, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:56>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_35 = __this->___U3CrtU3E5__2;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_36;
+		memset((&L_36), 0, sizeof(L_36));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_36), (0.5f), (0.5f), NULL);
+		NullCheck(L_35);
+		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_35, L_36, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:60>
+		float L_37 = V_3;
+		V_5 = ((float)il2cpp_codegen_multiply(L_37, (2.5f)));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:61>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_38 = __this->___U3CrtU3E5__2;
+		float L_39 = V_4;
+		float L_40 = V_5;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_41;
+		memset((&L_41), 0, sizeof(L_41));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_41), L_39, L_40, NULL);
+		NullCheck(L_38);
+		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_38, L_41, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:64>
+		float L_42 = V_5;
+		float L_43 = V_3;
+		__this->___U3CstartYU3E5__3 = ((float)(((float)il2cpp_codegen_add(L_42, L_43))/(2.0f)));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:66>
+		__this->___U3CendYU3E5__4 = (0.0f);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:68>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_44 = __this->___U3CrtU3E5__2;
+		float L_45 = __this->___U3CstartYU3E5__3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_46;
+		memset((&L_46), 0, sizeof(L_46));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_46), (0.0f), L_45, NULL);
+		NullCheck(L_44);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_44, L_46, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:70>
+		__this->___U3CelapsedU3E5__5 = (0.0f);
+		goto IL_01cd;
+	}
+
+IL_015e:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:73>
+		float L_47 = __this->___U3CelapsedU3E5__5;
+		float L_48;
+		L_48 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___U3CelapsedU3E5__5 = ((float)il2cpp_codegen_add(L_47, L_48));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:74>
+		float L_49 = __this->___U3CelapsedU3E5__5;
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_50 = V_1;
+		NullCheck(L_50);
+		float L_51 = L_50->___transitionDuration;
+		float L_52;
+		L_52 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline((0.0f), (1.0f), ((float)(L_49/L_51)), NULL);
+		V_7 = L_52;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:75>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_53 = __this->___U3CrtU3E5__2;
+		float L_54 = __this->___U3CstartYU3E5__3;
+		float L_55 = __this->___U3CendYU3E5__4;
+		float L_56 = V_7;
+		float L_57;
+		L_57 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_54, L_55, L_56, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_58;
+		memset((&L_58), 0, sizeof(L_58));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_58), (0.0f), L_57, NULL);
+		NullCheck(L_53);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_53, L_58, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:76>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_0114:
+IL_01c6:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_011b:
+IL_01cd:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:54>
-		float L_36 = __this->___U3CelapsedU3E5__4;
-		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_37 = V_1;
-		NullCheck(L_37);
-		float L_38 = L_37->___transitionDuration;
-		if ((((float)L_36) < ((float)L_38)))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:71>
+		float L_59 = __this->___U3CelapsedU3E5__5;
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_60 = V_1;
+		NullCheck(L_60);
+		float L_61 = L_60->___transitionDuration;
+		if ((((float)L_59) < ((float)L_61)))
 		{
-			goto IL_00af;
+			goto IL_015e;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:63>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_39 = __this->___U3CrtU3E5__2;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_40;
-		L_40 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
-		NullCheck(L_39);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_39, L_40, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:64>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:79>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_62 = __this->___U3CrtU3E5__2;
+		float L_63 = __this->___U3CendYU3E5__4;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_64;
+		memset((&L_64), 0, sizeof(L_64));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_64), (0.0f), L_63, NULL);
+		NullCheck(L_62);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_62, L_64, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:80>
 		return (bool)0;
 	}
 }
@@ -4446,17 +4540,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRevealScreenU3Ed__7_MoveNext_m962B244
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB90E9A343D69014020DE4BB4DC71D8C4C9ABCC3D);
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* V_1 = NULL;
-	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	float V_2 = 0.0f;
 	float V_3 = 0.0f;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	float V_5 = 0.0f;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
@@ -4472,7 +4566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRevealScreenU3Ed__7_MoveNext_m962B244
 		int32_t L_3 = V_0;
 		if ((((int32_t)L_3) == ((int32_t)1)))
 		{
-			goto IL_00f1;
+			goto IL_011d;
 		}
 	}
 	{
@@ -4482,7 +4576,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRevealScreenU3Ed__7_MoveNext_m962B244
 IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:71>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:87>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_4 = V_1;
 		NullCheck(L_4);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_5 = L_4->___transitionImage;
@@ -4491,20 +4585,17 @@ IL_001a:
 		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_6)
 		{
-			goto IL_003b;
+			goto IL_0031;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:73>
-		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralB90E9A343D69014020DE4BB4DC71D8C4C9ABCC3D, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:74>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:87>
 		return (bool)0;
 	}
 
-IL_003b:
+IL_0031:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:79>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:90>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_7 = V_1;
 		NullCheck(L_7);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = L_7->___transitionImage;
@@ -4513,7 +4604,7 @@ IL_003b:
 		L_9 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_8, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		__this->___U3CrtU3E5__2 = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CrtU3E5__2), (void*)L_9);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:80>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:91>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = __this->___U3CrtU3E5__2;
 		NullCheck(L_10);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
@@ -4521,86 +4612,103 @@ IL_003b:
 		NullCheck(L_11);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12;
 		L_12 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_11, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:92>
 		NullCheck(L_12);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_13;
 		L_13 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(L_12, NULL);
-		V_2 = L_13;
+		V_4 = L_13;
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
 		float L_14;
-		L_14 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_2), NULL);
-		__this->___U3CscreenHeightU3E5__3 = L_14;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:83>
+		L_14 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_4), NULL);
+		V_2 = L_14;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:94>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = __this->___U3CrtU3E5__2;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
-		L_16 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_15);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_15, L_16, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:85>
-		__this->___U3CelapsedU3E5__4 = (0.0f);
-		goto IL_00f8;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
+		L_16 = RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB(L_15, NULL);
+		float L_17 = L_16.___y;
+		V_3 = L_17;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:97>
+		__this->___U3CstartYU3E5__3 = (0.0f);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:100>
+		float L_18 = V_3;
+		float L_19 = V_2;
+		__this->___U3CendYU3E5__4 = ((float)(((-((float)il2cpp_codegen_add(L_18, L_19))))/(2.0f)));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:102>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_20 = __this->___U3CrtU3E5__2;
+		float L_21 = __this->___U3CstartYU3E5__3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_22;
+		memset((&L_22), 0, sizeof(L_22));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_22), (0.0f), L_21, NULL);
+		NullCheck(L_20);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_20, L_22, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:104>
+		__this->___U3CelapsedU3E5__5 = (0.0f);
+		goto IL_0124;
 	}
 
-IL_008c:
+IL_00b5:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:88>
-		float L_17 = __this->___U3CelapsedU3E5__4;
-		float L_18;
-		L_18 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		__this->___U3CelapsedU3E5__4 = ((float)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:89>
-		float L_19 = __this->___U3CelapsedU3E5__4;
-		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_20 = V_1;
-		NullCheck(L_20);
-		float L_21 = L_20->___transitionDuration;
-		float L_22;
-		L_22 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline((0.0f), (1.0f), ((float)(L_19/L_21)), NULL);
-		V_3 = L_22;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:91>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = __this->___U3CrtU3E5__2;
-		float L_24 = __this->___U3CscreenHeightU3E5__3;
-		float L_25 = V_3;
-		float L_26;
-		L_26 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((0.0f), L_24, L_25, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_27;
-		memset((&L_27), 0, sizeof(L_27));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_27), (0.0f), L_26, NULL);
-		NullCheck(L_23);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_23, L_27, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:92>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:107>
+		float L_23 = __this->___U3CelapsedU3E5__5;
+		float L_24;
+		L_24 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___U3CelapsedU3E5__5 = ((float)il2cpp_codegen_add(L_23, L_24));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:108>
+		float L_25 = __this->___U3CelapsedU3E5__5;
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_26 = V_1;
+		NullCheck(L_26);
+		float L_27 = L_26->___transitionDuration;
+		float L_28;
+		L_28 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline((0.0f), (1.0f), ((float)(L_25/L_27)), NULL);
+		V_5 = L_28;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:109>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29 = __this->___U3CrtU3E5__2;
+		float L_30 = __this->___U3CstartYU3E5__3;
+		float L_31 = __this->___U3CendYU3E5__4;
+		float L_32 = V_5;
+		float L_33;
+		L_33 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_30, L_31, L_32, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_34;
+		memset((&L_34), 0, sizeof(L_34));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_34), (0.0f), L_33, NULL);
+		NullCheck(L_29);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_29, L_34, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:110>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_00f1:
+IL_011d:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00f8:
+IL_0124:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:86>
-		float L_28 = __this->___U3CelapsedU3E5__4;
-		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_29 = V_1;
-		NullCheck(L_29);
-		float L_30 = L_29->___transitionDuration;
-		if ((((float)L_28) < ((float)L_30)))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:105>
+		float L_35 = __this->___U3CelapsedU3E5__5;
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_36 = V_1;
+		NullCheck(L_36);
+		float L_37 = L_36->___transitionDuration;
+		if ((((float)L_35) < ((float)L_37)))
 		{
-			goto IL_008c;
+			goto IL_00b5;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:96>
-		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_31 = V_1;
-		NullCheck(L_31);
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_32 = L_31->___transitionImage;
-		NullCheck(L_32);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_33;
-		L_33 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_32, NULL);
-		NullCheck(L_33);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_33, (bool)0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:97>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:113>
+		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_38 = V_1;
+		NullCheck(L_38);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_39 = L_38->___transitionImage;
+		NullCheck(L_39);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40;
+		L_40 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_39, NULL);
+		NullCheck(L_40);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_40, (bool)0, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:114>
 		return (bool)0;
 	}
 }
@@ -4694,7 +4802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTransitionAndLoadU3Ed__9_MoveNext_m0C
 IL_0022:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:110>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:127>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_3 = V_1;
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_4 = V_1;
 		NullCheck(L_4);
@@ -4712,11 +4820,11 @@ IL_0022:
 IL_0044:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:113>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:130>
 		String_t* L_7 = __this->___sceneName;
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		SceneManager_LoadScene_m2841705C02C450E42A44B5EEE2A6A2C4261FA3AF(L_7, 0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:116>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:133>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_8 = V_1;
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_9 = V_1;
 		NullCheck(L_9);
@@ -4734,7 +4842,7 @@ IL_0044:
 IL_0072:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:117>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/UI/SceneTransitionManager.cs:134>
 		return (bool)0;
 	}
 }
@@ -6638,6 +6746,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C72
 		return L_0;
 	}
 }
+// Method Definition Index: 43290
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = __this->___m_Width;
+		return L_0;
+	}
+}
 // Method Definition Index: 44969
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
@@ -6681,20 +6797,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0
 		float L_4;
 		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
-	}
-}
-// Method Definition Index: 45002
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
-		return L_0;
 	}
 }
 // Method Definition Index: 44821
@@ -6779,14 +6881,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488
 		return L_0;
 	}
 }
-// Method Definition Index: 43290
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
-{
-	{
-		float L_0 = __this->___m_Width;
-		return L_0;
-	}
-}
 // Method Definition Index: 89373
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) 
 {
@@ -6838,6 +6932,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@1f2d1ab0d950/Runtime/UGUI/UI/Core/ScrollRect.cs:489>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___m_Velocity;
+		return L_0;
+	}
+}
+// Method Definition Index: 45002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }

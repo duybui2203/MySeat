@@ -62,11 +62,15 @@ public class HomeMapController : MonoBehaviour
 
         BuildMap(startingLevelToBuild);
 
-        // Đợi UI Unity tính toán xong kích thước Layout
-        yield return null;
-        yield return null;
+        // [TỐI ƯU HÓA] Ép Unity tính toán toàn bộ kích thước Layout UI NGAY LẬP TỨC trong frame này
+        // Thay vì chờ 2 frames (gây ra hiện tượng chớp/giật màn hình khi mới vào), ta bắt nó làm luôn!
+        Canvas.ForceUpdateCanvases();
+        if (contentContainer != null)
+        {
+            UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(contentContainer.GetComponent<RectTransform>());
+        }
 
-        // Vị trí mặc định luôn là dưới cùng (cái ghế thấp nhất)
+        // Vị trí mặc định luôn là dưới cùng (cái ghế thấp nhất) được thiết lập ngay trước khi render frame đầu tiên
         if (scrollRect != null)
         {
             scrollRect.verticalNormalizedPosition = 0f;

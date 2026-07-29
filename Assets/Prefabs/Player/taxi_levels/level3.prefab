@@ -2915,6 +2915,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8472905617603533504, guid: eb8f2b8fa4368400f9179b76bd9bb997, type: 3}
+      propertyPath: m_PresetInfoIsWorld
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8738659531290548974, guid: eb8f2b8fa4368400f9179b76bd9bb997, type: 3}
       propertyPath: m_SizeDelta.x
       value: 109.03

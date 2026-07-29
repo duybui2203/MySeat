@@ -1020,6 +1020,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: TransitionCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 7950866500343839961, guid: 158d1205c7f334a7cbcff124e98aba15, type: 3}
+      propertyPath: loadingUpSprite
+      value: 
+      objectReference: {fileID: -2289775217425054275, guid: 10a37aed5f88945c381429b6907f0219, type: 3}
+    - target: {fileID: 7950866500343839961, guid: 158d1205c7f334a7cbcff124e98aba15, type: 3}
+      propertyPath: loadingDownSprite
+      value: 
+      objectReference: {fileID: -2289775217425054275, guid: 10a37aed5f88945c381429b6907f0219, type: 3}
+    - target: {fileID: 7950866500343839961, guid: 158d1205c7f334a7cbcff124e98aba15, type: 3}
+      propertyPath: transitionDuration
+      value: 0.7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

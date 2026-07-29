@@ -31,11 +31,7 @@ public partial class DuckDragController : MonoBehaviour
         // Bắt con vịt bay theo tay, giữ nguyên khoảng cách dragOffset (luôn cao hơn ngón tay)
         transform.position = (Vector3)worldPos + dragOffset; 
 
-        // Cập nhật bàn tay đi theo con vịt
-        if (icHandDrag != null)
-        {
-            icHandDrag.transform.position = transform.position + icHandDragOffset;
-        }
+        // Không cập nhật vị trí bằng code nữa để icHandDrag tự đi theo Transform con của vịt
 
         // --- TÍNH TOÁN VẬT LÝ QUÁN TÍNH ---
         float deltaX = mousePos.x - lastMousePosition.x;

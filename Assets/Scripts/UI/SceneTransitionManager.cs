@@ -34,65 +34,82 @@ public class SceneTransitionManager : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Kéo bức màn đen từ trên xuống để che kín màn hình
-    /// </summary>
     public IEnumerator CoverScreen()
     {
         if (transitionImage == null) yield break;
 
         transitionImage.gameObject.SetActive(true);
-        transitionImage.sprite = loadingDownSprite;
+        // Bắt buộc dùng bg_paint_dripping
+        transitionImage.sprite = loadingDownSprite; // BẠN HÃY GÁN ẢNH bg_paint_dripping VÀO Ô NÀY!
+        
+        Image img = transitionImage.GetComponent<Image>();
+        if (img != null) img.preserveAspect = false;
         
         RectTransform rt = transitionImage.GetComponent<RectTransform>();
-        float screenHeight = rt.parent.GetComponent<RectTransform>().rect.height;
+        RectTransform parentRT = rt.parent.GetComponent<RectTransform>();
+        
+        float screenHeight = parentRT.rect.height;
+        float screenWidth = parentRT.rect.width;
 
-        // Bắt đầu từ trên đỉnh (ngoài màn hình)
-        rt.anchoredPosition = new Vector2(0, screenHeight);
+        rt.anchorMin = new Vector2(0.5f, 0.5f);
+        rt.anchorMax = new Vector2(0.5f, 0.5f);
+        rt.pivot = new Vector2(0.5f, 0.5f);
+        
+        // Vì ảnh bg_paint_dripping cực kỳ dài (2000x4332), 
+        // ta thiết lập chiều cao gấp 2.5 lần màn hình để đảm bảo phần Đen Đặc ở giữa che kín hoàn toàn
+        float imageHei = screenHeight * 2.5f;
+        rt.sizeDelta = new Vector2(screenWidth, imageHei);
+
+        // Bắt đầu: Đáy của ảnh (bọt nước rơi xuống) vừa chạm đỉnh màn hình
+        float startY = (imageHei + screenHeight) / 2f;
+        // Kết thúc: Tâm ảnh (vùng đen đặc) nằm ngay chính giữa màn hình (0)
+        float endY = 0f;
+
+        rt.anchoredPosition = new Vector2(0, startY);
 
         float elapsed = 0f;
         while (elapsed < transitionDuration)
         {
             elapsed += Time.deltaTime;
             float t = Mathf.SmoothStep(0f, 1f, elapsed / transitionDuration);
-            rt.anchoredPosition = new Vector2(0, Mathf.Lerp(screenHeight, 0, t));
+            rt.anchoredPosition = new Vector2(0, Mathf.Lerp(startY, endY, t));
             yield return null;
         }
         
-        // Chốt vị trí ở giữa để che hoàn toàn
-        rt.anchoredPosition = Vector2.zero;
+        rt.anchoredPosition = new Vector2(0, endY);
     }
 
     /// <summary>
-    /// Kéo bức màn đen tuột xuống dưới đáy để lộ ra màn hình Game
+    /// Kéo bức màn tuột xuống tiếp để lộ ra màn hình Game
     /// </summary>
     public IEnumerator RevealScreen()
     {
-        if (transitionImage == null) 
-        { 
-            Debug.LogError("Transition Image is NULL. Hãy gán CurtainImage vào SceneTransitionManager!"); 
-            yield break; 
-        } 
+        if (transitionImage == null) yield break;
 
-        // Không tráo sang loadingUpSprite nữa vì loading_up bị trong suốt một nửa, gây lỗi hở hình.
-        // Ta sẽ dùng luôn cái màn đen đang che (loading_down) và rút ngược nó lên trần nhà.
+        // Dùng luôn tấm ảnh bg_paint_dripping đang che dở, không cần tráo
         RectTransform rt = transitionImage.GetComponent<RectTransform>();
-        float screenHeight = rt.parent.GetComponent<RectTransform>().rect.height;
+        RectTransform parentRT = rt.parent.GetComponent<RectTransform>();
+        float screenHeight = parentRT.rect.height;
 
-        // Bắt đầu từ giữa màn hình (đang che kín)
-        rt.anchoredPosition = Vector2.zero;
+        float imageHei = rt.sizeDelta.y;
+
+        // Bắt đầu: Vùng đen đặc đang nằm chính giữa màn hình (khớp với CoverScreen)
+        float startY = 0f;
+        
+        // Kết thúc: Tiếp tục tuột xuống, phần bọt nước chĩa lên trên sẽ đi qua màn hình và rời khỏi đáy màn hình
+        float endY = -(imageHei + screenHeight) / 2f;
+
+        rt.anchoredPosition = new Vector2(0, startY);
 
         float elapsed = 0f;
         while (elapsed < transitionDuration)
         {
             elapsed += Time.deltaTime;
             float t = Mathf.SmoothStep(0f, 1f, elapsed / transitionDuration);
-            // Trượt từ giữa màn hình (0) bay ngươc lên trên đỉnh (screenHeight)
-            rt.anchoredPosition = new Vector2(0, Mathf.Lerp(0, screenHeight, t));
+            rt.anchoredPosition = new Vector2(0, Mathf.Lerp(startY, endY, t));
             yield return null;
         }
 
-        // Ẩn đi khi xong
         transitionImage.gameObject.SetActive(false);
     }
 

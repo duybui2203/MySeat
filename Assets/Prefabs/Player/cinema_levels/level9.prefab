@@ -5471,7 +5471,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 4701619492289136489}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -5537,6 +5537,11 @@ PrefabInstance:
       addedObject: {fileID: 3671446626457246663}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+--- !u!1 &4701619492289136489 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 1318308749580227016}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5066405455531967172 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -5740,7 +5745,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 8180863874104377151}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -5810,6 +5815,11 @@ PrefabInstance:
       addedObject: {fileID: 2989866581510618718}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+--- !u!1 &8180863874104377151 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 2520982866090240414}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8572807185039817362 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -5890,7 +5900,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 8570493667003736724}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -5939,6 +5949,11 @@ PrefabInstance:
 --- !u!4 &8178673792245688121 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 2703446491758375989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8570493667003736724 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
   m_PrefabInstance: {fileID: 2703446491758375989}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2789735305711574113
@@ -6603,6 +6618,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4736875362549045258, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5994760585879028790, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -6622,6 +6641,10 @@ PrefabInstance:
     - target: {fileID: 5994760585879028790, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -13.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6686,7 +6709,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 6928581849731348649}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -6706,6 +6729,10 @@ PrefabInstance:
     - target: {fileID: 7498806136828716694, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: m_SizeDelta.x
       value: 109.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 8237800340357851253, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -6731,6 +6758,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8fcefe92d63a44d4a257f2df5035b11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
+--- !u!1 &6928581849731348649 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 3698392823280840200}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7446625653926100228 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -7186,7 +7218,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 1371238354299111885}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -7232,6 +7264,11 @@ PrefabInstance:
       addedObject: {fileID: 2389442066556048741}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+--- !u!1 &1371238354299111885 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 4644212675685212012}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1474753965446138976 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -8302,7 +8339,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 2462772422789638925}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -8368,6 +8405,11 @@ PrefabInstance:
       addedObject: {fileID: 7283442145408647147}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+--- !u!1 &2462772422789638925 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 8167725075277528492}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2692440746415812256 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -8448,7 +8490,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 2447203685935651542}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -8490,6 +8532,11 @@ PrefabInstance:
       addedObject: {fileID: 873330091784279599}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+--- !u!1 &2447203685935651542 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 8251199383774563447}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2776126290063744891 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -8582,7 +8629,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 2345382125087911155}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -8659,6 +8706,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e8fcefe92d63a44d4a257f2df5035b11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DuckDragController
+--- !u!1 &2345382125087911155 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 8356543783770061394}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2881325687666223454 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
@@ -8739,7 +8791,7 @@ PrefabInstance:
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: icHandDrag
       value: 
-      objectReference: {fileID: 8170718800431786558}
+      objectReference: {fileID: 2748534161410360957}
     - target: {fileID: 7389415656083361970, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
       propertyPath: infoBubble
       value: 
@@ -8800,6 +8852,11 @@ PrefabInstance:
 --- !u!4 &2401614518993273808 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6054225729989726988, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
+  m_PrefabInstance: {fileID: 8453486950502011100}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2748534161410360957 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6013449914459526817, guid: 596d577ced6034c2caff9321c974cca0, type: 3}
   m_PrefabInstance: {fileID: 8453486950502011100}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8553894246069993383

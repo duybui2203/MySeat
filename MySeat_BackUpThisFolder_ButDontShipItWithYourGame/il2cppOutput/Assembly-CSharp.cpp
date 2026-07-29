@@ -842,8 +842,6 @@ struct U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4  : public Runt
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* ___U3CU3E4__this;
-	int32_t ___U3CjustCompletedLevelU3E5__2;
-	int32_t ___U3CunlockedLevelU3E5__3;
 };
 struct U3CCarEngineVibrationU3Ed__12_tAF6D193B1C1DB4078D7EA275A2C6CCB47B4257B9  : public RuntimeObject
 {
@@ -4481,6 +4479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameDataManager_get_JustCompletedLevel_mE7E1D6D7F4861A31446478E3D1C5C28B387C284A (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_BuildMap_m3203D4FE469BC199864DA69DF4C41142CCA8FE70 (HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* __this, int32_t ___0_baseLevel, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Canvas_ForceUpdateCanvases_m6ECDBC5E85ADA3301BB20611753C45769F15EB51 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HomeMapController_LevelUpSequence_mBEA0EE3E59136A67F1EDF84E335CBC057ABCA49A (HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* __this, int32_t ___0_completedLevel, int32_t ___1_newUnlockedLevel, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m967AECC237535C552A97A80C7875E31B98496CA9 (int32_t* __this, String_t* ___0_format, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
@@ -5415,7 +5414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_BuildMap_m3203D4FE469B
 	float G_B6_0 = 0.0f;
 	float G_B6_1 = 0.0f;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:89>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:93>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = __this->___scrollRect;
 		NullCheck(L_0);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
@@ -5448,7 +5447,7 @@ IL_0020:
 
 IL_002b:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:90>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:94>
 		NullCheck(G_B3_0);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_7;
 		L_7 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(G_B3_0, NULL);
@@ -5456,13 +5455,13 @@ IL_002b:
 		il2cpp_codegen_runtime_class_init_inline(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var);
 		float L_8;
 		L_8 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_7), NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:92>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:96>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___contentContainer;
 		NullCheck(L_9);
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_10;
 		L_10 = Component_GetComponent_TisVerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8_mAC986122994FA401969C9C3D1E463D0181FA836C(L_9, Component_GetComponent_TisVerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8_mAC986122994FA401969C9C3D1E463D0181FA836C_RuntimeMethod_var);
 		V_0 = L_10;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:93>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:97>
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_11 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_12;
@@ -5493,7 +5492,7 @@ IL_0055:
 IL_005b:
 	{
 		V_1 = G_B6_0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:96>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:100>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = __this->___seatPrefab;
 		NullCheck(L_15);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
@@ -5507,25 +5506,25 @@ IL_005b:
 		L_18 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_7), NULL);
 		float L_19 = V_1;
 		V_2 = ((float)il2cpp_codegen_add(L_18, L_19));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:98>
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:99>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:102>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:103>
 		float L_20 = V_2;
 		V_3 = ((float)(L_20/(2.0f)));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:100>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:104>
 		float L_21 = V_2;
 		float L_22 = V_3;
 		V_4 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)2), L_21)), L_22));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:103>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:107>
 		float L_23 = V_4;
 		float L_24 = V_2;
 		int32_t L_25;
 		L_25 = Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline(((float)(((float)il2cpp_codegen_add(G_B6_1, L_23))/L_24)), NULL);
 		V_5 = ((int32_t)il2cpp_codegen_add(L_25, 1));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:106>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:110>
 		int32_t L_26 = __this->___totalLevelsInGame;
 		int32_t L_27 = ___0_baseLevel;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_26, L_27)), 1));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:107>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:111>
 		int32_t L_28 = V_5;
 		int32_t L_29 = V_6;
 		if ((((int32_t)L_28) <= ((int32_t)L_29)))
@@ -5534,14 +5533,14 @@ IL_005b:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:107>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:111>
 		int32_t L_30 = V_6;
 		V_5 = L_30;
 	}
 
 IL_00ac:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:109>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:113>
 		int32_t L_31 = V_5;
 		if ((((int32_t)L_31) > ((int32_t)0)))
 		{
@@ -5549,54 +5548,54 @@ IL_00ac:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:109>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:113>
 		return;
 	}
 
 IL_00b2:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:111>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:115>
 		int32_t L_32 = V_5;
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_33 = (SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677*)(SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677*)SZArrayNew(SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677_il2cpp_TypeInfo_var, (uint32_t)L_32);
 		__this->___generatedSeats = L_33;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___generatedSeats), (void*)L_33);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:113>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:117>
 		V_8 = 0;
 		goto IL_0128;
 	}
 
 IL_00c4:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:115>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:119>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = __this->___seatPrefab;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35 = __this->___contentContainer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_36;
 		L_36 = Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m58C654F1134533E29502629CA67645682B404811(L_34, L_35, Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m58C654F1134533E29502629CA67645682B404811_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:116>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:120>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = L_36;
 		NullCheck(L_37);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38;
 		L_38 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_37, NULL);
 		NullCheck(L_38);
 		Transform_SetAsFirstSibling_mBE0D0E76099F829466DC2FBD71ACFCF3C8EC03BD(L_38, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:118>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:122>
 		int32_t L_39 = ___0_baseLevel;
 		int32_t L_40 = V_8;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_39, L_40));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:119>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:123>
 		NullCheck(L_37);
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_41;
 		L_41 = GameObject_GetComponent_TisSeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E_mEC347E87CA25B23D6265DE1751282000697D0C51(L_37, GameObject_GetComponent_TisSeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E_mEC347E87CA25B23D6265DE1751282000697D0C51_RuntimeMethod_var);
 		V_10 = L_41;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:120>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:124>
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_42 = __this->___generatedSeats;
 		int32_t L_43 = V_8;
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_44 = V_10;
 		NullCheck(L_42);
 		ArrayElementTypeCheck (L_42, L_44);
 		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(L_43), (SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E*)L_44);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:122>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:126>
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_45 = V_10;
 		bool L_46;
 		L_46 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_45, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
@@ -5606,14 +5605,14 @@ IL_00c4:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:125>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:129>
 		int32_t L_47 = V_8;
 		V_11 = (bool)((((int32_t)L_47) == ((int32_t)0))? 1 : 0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:126>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:130>
 		int32_t L_48 = V_9;
 		int32_t L_49 = __this->___totalLevelsInGame;
 		V_12 = (bool)((((int32_t)L_48) == ((int32_t)L_49))? 1 : 0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:127>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:131>
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_50 = V_10;
 		int32_t L_51 = V_9;
 		bool L_52 = V_11;
@@ -5624,14 +5623,14 @@ IL_00c4:
 
 IL_0122:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:113>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:117>
 		int32_t L_54 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_0128:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:113>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:117>
 		int32_t L_55 = V_8;
 		int32_t L_56 = V_5;
 		if ((((int32_t)L_55) < ((int32_t)L_56)))
@@ -5640,9 +5639,9 @@ IL_0128:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:131>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:135>
 		HomeMapController_RecalculatePadding_m244459B23DB5B6A1630CD2626AC3C4D9B056DDF3(__this, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:132>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:136>
 		return;
 	}
 }
@@ -5661,14 +5660,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_OnPlayButtonClicked_mA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:139>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:143>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralED4D0AC05413F93A73E91DB9B3BB01760E81F437, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:142>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:146>
 		int32_t L_0;
 		L_0 = GameDataManager_get_UnlockedLevel_mB37F4CCD09DD00FBDA93F661B913DA5A67C16CDF(NULL);
 		GameDataManager_set_CurrentPlayingLevel_mAA82128673C9DEF807BA604FDED0289419D955C4(L_0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:146>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:150>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_1 = ((SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011_StaticFields*)il2cpp_codegen_static_fields_for(SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011_il2cpp_TypeInfo_var))->___Instance;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
@@ -5679,7 +5678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_OnPlayButtonClicked_mA
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:148>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:152>
 		SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* L_3 = ((SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011_StaticFields*)il2cpp_codegen_static_fields_for(SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011_il2cpp_TypeInfo_var))->___Instance;
 		NullCheck(L_3);
 		SceneTransitionManager_LoadScene_m85D620C3EF259133C2D1B31BDF3D7ADE796B5A8B(L_3, _stringLiteral30353B831C1BFBC26332261881BA4D57E31A8E93, NULL);
@@ -5688,10 +5687,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_OnPlayButtonClicked_mA
 
 IL_0031:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:152>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:156>
 		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(_stringLiteral30353B831C1BFBC26332261881BA4D57E31A8E93, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:154>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:158>
 		return;
 	}
 }
@@ -5749,7 +5748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_RecalculatePadding_m24
 	int32_t V_9 = 0;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* G_B3_0 = NULL;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:337>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:341>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = __this->___scrollRect;
 		NullCheck(L_0);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
@@ -5782,7 +5781,7 @@ IL_0020:
 
 IL_002b:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:338>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:342>
 		NullCheck(G_B3_0);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_7;
 		L_7 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(G_B3_0, NULL);
@@ -5791,13 +5790,13 @@ IL_002b:
 		float L_8;
 		L_8 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_2), NULL);
 		V_0 = L_8;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:340>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:344>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___contentContainer;
 		NullCheck(L_9);
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_10;
 		L_10 = Component_GetComponent_TisVerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8_mAC986122994FA401969C9C3D1E463D0181FA836C(L_9, Component_GetComponent_TisVerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8_mAC986122994FA401969C9C3D1E463D0181FA836C_RuntimeMethod_var);
 		V_1 = L_10;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:341>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:345>
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_11 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_12;
@@ -5808,21 +5807,21 @@ IL_002b:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:344>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:348>
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_13 = V_1;
 		NullCheck(L_13);
 		RectOffset_t6358774A0DEEABA4586840CB9BC7DC88B39660B5* L_14;
 		L_14 = LayoutGroup_get_padding_m91ABA3C588704717EDC82E72BA6D1B82711FE83C_inline(L_13, NULL);
 		NullCheck(L_14);
 		RectOffset_set_top_mEF389A8923A33EC2927AD13ADE00D960D4593207(L_14, 0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:345>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:349>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___contentContainer;
 		NullCheck(L_15);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
 		L_16 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_15, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		il2cpp_codegen_runtime_class_init_inline(LayoutRebuilder_tD2269CCD93BD5A8C4A92188C66E212B976FA6564_il2cpp_TypeInfo_var);
 		LayoutRebuilder_ForceRebuildLayoutImmediate_mCCA094579654469919EFA4B5AA5D9AF93CD67B4A(L_16, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:347>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:351>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___contentContainer;
 		NullCheck(L_17);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_18;
@@ -5835,13 +5834,13 @@ IL_002b:
 		float L_20;
 		L_20 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_2), NULL);
 		V_3 = L_20;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:350>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:354>
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_21 = V_1;
 		NullCheck(L_21);
 		float L_22;
 		L_22 = HorizontalOrVerticalLayoutGroup_get_spacing_m916C9BF57D4AB0EF76E6BC4EC5E1EA54B7918782_inline(L_21, NULL);
 		V_4 = L_22;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:351>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:355>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = __this->___seatPrefab;
 		NullCheck(L_23);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24;
@@ -5854,19 +5853,19 @@ IL_002b:
 		L_26 = Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline((&V_2), NULL);
 		float L_27 = V_4;
 		V_5 = ((float)il2cpp_codegen_add(L_26, L_27));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:352>
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:353>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:356>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:357>
 		float L_28 = V_5;
 		V_6 = ((float)(L_28/(2.0f)));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:354>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:358>
 		float L_29 = V_5;
 		float L_30 = V_6;
 		V_7 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)2), L_29)), L_30));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:357>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:361>
 		float L_31 = V_0;
 		float L_32 = V_3;
 		V_8 = ((float)il2cpp_codegen_subtract(L_31, L_32));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:358>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:362>
 		float L_33 = V_7;
 		float L_34 = V_8;
 		float L_35;
@@ -5874,7 +5873,7 @@ IL_002b:
 		int32_t L_36;
 		L_36 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_35, NULL);
 		V_9 = L_36;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:360>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:364>
 		float L_37 = V_0;
 		float L_38 = L_37;
 		RuntimeObject* L_39 = Box(il2cpp_defaults.single_class, &L_38);
@@ -5888,7 +5887,7 @@ IL_002b:
 		L_46 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralFF4FAE32043FF687B55893349B22E409F5CB3461, L_39, L_42, L_45, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_46, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:361>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:365>
 		float L_47 = V_7;
 		float L_48 = ((-L_47));
 		RuntimeObject* L_49 = Box(il2cpp_defaults.single_class, &L_48);
@@ -5898,14 +5897,14 @@ IL_002b:
 		String_t* L_53;
 		L_53 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral203C51C3F40C26A36A16D008AED3E9E9358542CE, L_49, L_52, NULL);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_53, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:362>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:366>
 		int32_t L_54 = V_9;
 		int32_t L_55 = L_54;
 		RuntimeObject* L_56 = Box(il2cpp_defaults.int32_class, &L_55);
 		String_t* L_57;
 		L_57 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral06E2B068EC8A09310867C5A29F93610A8B025211, L_56, NULL);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_57, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:364>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:368>
 		VerticalLayoutGroup_t06B5E51FC8051BF2009E6494876FBB9F3E5320B8* L_58 = V_1;
 		NullCheck(L_58);
 		RectOffset_t6358774A0DEEABA4586840CB9BC7DC88B39660B5* L_59;
@@ -5913,7 +5912,7 @@ IL_002b:
 		int32_t L_60 = V_9;
 		NullCheck(L_59);
 		RectOffset_set_top_mEF389A8923A33EC2927AD13ADE00D960D4593207(L_59, L_60, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:367>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:371>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_61 = __this->___contentContainer;
 		NullCheck(L_61);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_62;
@@ -5923,7 +5922,7 @@ IL_002b:
 
 IL_0148:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:369>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:373>
 		return;
 	}
 }
@@ -5938,7 +5937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_UpdateCoinText_m27E2AA
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:373>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:377>
 		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_0 = __this->___topBarCoinText;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -5949,7 +5948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_UpdateCoinText_m27E2AA
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:375>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:379>
 		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_2 = __this->___topBarCoinText;
 		int32_t L_3;
 		L_3 = GameDataManager_get_TotalCoins_m27BB1A1497F39DBDD4D2C99D681C94974CE5AA54(NULL);
@@ -5962,7 +5961,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_UpdateCoinText_m27E2AA
 
 IL_0026:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:377>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:381>
 		return;
 	}
 }
@@ -5970,7 +5969,7 @@ IL_0026:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_LeanTweenScaleBack_mB660A862787B547C5EA2EB80568D7D8913B754E9 (HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_target, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_finalScale, float ___2_time, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:382>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:386>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_target;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_finalScale;
 		float L_2 = ___2_time;
@@ -5978,7 +5977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HomeMapController_LeanTweenScaleBack_mB6
 		L_3 = HomeMapController_ScaleBackRoutine_m817EE9A990AAF60DCD9434C5B5E559ED9A594949(__this, L_0, L_1, L_2, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
 		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_3, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:383>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:387>
 		return;
 	}
 }
@@ -6059,12 +6058,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass14_0_U3CLevelUpSequ
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:214>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:218>
 		int32_t L_0 = __this->___coinsArrived;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		__this->___coinsArrived = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:216>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:220>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_2 = __this->___U3CU3E4__this;
 		NullCheck(L_2);
 		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_3 = L_2->___topBarCoinText;
@@ -6077,7 +6076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass14_0_U3CLevelUpSequ
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:219>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:223>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_5 = __this->___U3CU3E4__this;
 		NullCheck(L_5);
 		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_6 = L_5->___topBarCoinText;
@@ -6090,7 +6089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass14_0_U3CLevelUpSequ
 		L_10 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
 		NullCheck(L_6);
 		VirtualActionInvoker1< String_t* >::Invoke(66, L_6, L_10);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:222>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:226>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_11 = __this->___U3CU3E4__this;
 		NullCheck(L_11);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = L_11->___topBarCoinIcon;
@@ -6100,7 +6099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass14_0_U3CLevelUpSequ
 		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_13, (1.20000005f), NULL);
 		NullCheck(L_12);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_12, L_14, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:223>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:227>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_15 = __this->___U3CU3E4__this;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_16 = __this->___U3CU3E4__this;
 		NullCheck(L_16);
@@ -6113,7 +6112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass14_0_U3CLevelUpSequ
 
 IL_008d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:225>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:229>
 		return;
 	}
 }
@@ -6257,7 +6256,7 @@ IL_003a:
 		NullCheck(L_4);
 		L_4->___U3CU3E4__this = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___U3CU3E4__this), (void*)L_5);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:162>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:166>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_6 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_6, (0.5f), NULL);
 		__this->___U3CU3E2__current = L_6;
@@ -6269,21 +6268,21 @@ IL_003a:
 IL_0076:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:166>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:170>
 		__this->___U3CrewardAmountU3E5__2 = ((int32_t)20);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:167>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:171>
 		__this->___U3CcoinsToSpawnU3E5__3 = ((int32_t)10);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:168>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:172>
 		U3CU3Ec__DisplayClass14_0_tC908B802FA824067BC5858528AFFE214D8062E63* L_7 = __this->___U3CU3E8__1;
 		int32_t L_8 = __this->___U3CrewardAmountU3E5__2;
 		int32_t L_9 = __this->___U3CcoinsToSpawnU3E5__3;
 		NullCheck(L_7);
 		L_7->___coinValue = ((int32_t)(L_8/L_9));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:169>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:173>
 		U3CU3Ec__DisplayClass14_0_tC908B802FA824067BC5858528AFFE214D8062E63* L_10 = __this->___U3CU3E8__1;
 		NullCheck(L_10);
 		L_10->___coinsArrived = 0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:172>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:176>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_11 = V_1;
 		NullCheck(L_11);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_12 = L_11->___generatedSeats;
@@ -6297,13 +6296,13 @@ IL_0076:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
 		L_16 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_15, NULL);
 		__this->___U3CstartPosU3E5__4 = L_16;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:175>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:179>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_17 = V_1;
 		NullCheck(L_17);
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_18;
 		L_18 = Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3(L_17, Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3_RuntimeMethod_var);
 		V_2 = L_18;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:176>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:180>
 		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_19 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_20;
@@ -6340,7 +6339,7 @@ IL_00e8:
 		NullCheck(G_B6_1);
 		G_B6_1->___U3CspawnRootU3E5__5 = G_B6_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B6_1->___U3CspawnRootU3E5__5), (void*)G_B6_0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:178>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:182>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = __this->___U3CstartPosU3E5__4;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = L_25;
 		RuntimeObject* L_27 = Box(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var, &L_26);
@@ -6355,26 +6354,26 @@ IL_00e8:
 		L_33 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral9F73B77122AEC8F680D5A16F3D97D2DAA4A6B1F3, L_27, L_32, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_33, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:181>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:185>
 		List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01* L_34 = (List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01*)il2cpp_codegen_object_new(List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01_il2cpp_TypeInfo_var);
 		List_1__ctor_m087F3B7F97F2CE3A8220D5F7FEB9E8AE42375721(L_34, List_1__ctor_m087F3B7F97F2CE3A8220D5F7FEB9E8AE42375721_RuntimeMethod_var);
 		__this->___U3CspawnedCoinsU3E5__6 = L_34;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CspawnedCoinsU3E5__6), (void*)L_34);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:184>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:188>
 		__this->___U3CiU3E5__14 = 0;
 		goto IL_01ef;
 	}
 
 IL_0133:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:187>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:191>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_35 = V_1;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_36 = __this->___U3CspawnRootU3E5__5;
 		NullCheck(L_35);
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_37;
 		L_37 = HomeMapController_GetCoinFromPool_m9ADBEC7D45762AE80AA2A937A1CA661F125B96F2(L_35, L_36, NULL);
 		V_6 = L_37;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:190>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:194>
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_38 = V_6;
 		NullCheck(L_38);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
@@ -6393,7 +6392,7 @@ IL_0133:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_47), L_41, L_43, L_46, NULL);
 		NullCheck(L_39);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_39, L_47, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:191>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:195>
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_48 = V_6;
 		NullCheck(L_48);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
@@ -6402,7 +6401,7 @@ IL_0133:
 		L_50 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		NullCheck(L_49);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_49, L_50, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:193>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:197>
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_51 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_52;
@@ -6413,19 +6412,19 @@ IL_0133:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:193>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:197>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralEEB2194DBAF1B354F41F0209413450B075792093, NULL);
 	}
 
 IL_019d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:195>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:199>
 		List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01* L_53 = __this->___U3CspawnedCoinsU3E5__6;
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_54 = V_6;
 		NullCheck(L_53);
 		List_1_Add_m771B664D3D2EDC62608CD03ECA7845B7B749F083_inline(L_53, L_54, List_1_Add_m771B664D3D2EDC62608CD03ECA7845B7B749F083_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:198>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:202>
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_55 = V_6;
 		UICoinAnimator_t88E129CA4C84E54389B520D6200D984F7FFAB949* L_56 = V_6;
 		NullCheck(L_56);
@@ -6436,7 +6435,7 @@ IL_019d:
 		L_58 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_57, NULL);
 		NullCheck(L_55);
 		UICoinAnimator_BurstCoin_mAF5250E0A8CB5C2EAD67F3531AF7B00D26A31E23(L_55, L_58, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:201>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:205>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_59 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_59, (0.0500000007f), NULL);
 		__this->___U3CU3E2__current = L_59;
@@ -6448,7 +6447,7 @@ IL_019d:
 IL_01d6:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:184>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:188>
 		int32_t L_60 = __this->___U3CiU3E5__14;
 		V_7 = L_60;
 		int32_t L_61 = V_7;
@@ -6457,7 +6456,7 @@ IL_01d6:
 
 IL_01ef:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:184>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:188>
 		int32_t L_62 = __this->___U3CiU3E5__14;
 		int32_t L_63 = __this->___U3CcoinsToSpawnU3E5__3;
 		if ((((int32_t)L_62) < ((int32_t)L_63)))
@@ -6466,7 +6465,7 @@ IL_01ef:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:205>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:209>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_64 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_64, (0.5f), NULL);
 		__this->___U3CU3E2__current = L_64;
@@ -6478,14 +6477,14 @@ IL_01ef:
 IL_0219:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:208>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:212>
 		__this->___U3CiU3E5__14 = 0;
 		goto IL_02c3;
 	}
 
 IL_022c:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:210>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:214>
 		List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01* L_65 = __this->___U3CspawnedCoinsU3E5__6;
 		int32_t L_66 = __this->___U3CiU3E5__14;
 		NullCheck(L_65);
@@ -6500,10 +6499,6 @@ IL_022c:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:212>
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:213>
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:214>
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:215>
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:216>
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:217>
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:218>
@@ -6514,6 +6509,10 @@ IL_022c:
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:223>
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:224>
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:225>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:226>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:227>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:228>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:229>
 		List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01* L_69 = __this->___U3CspawnedCoinsU3E5__6;
 		int32_t L_70 = __this->___U3CiU3E5__14;
 		NullCheck(L_69);
@@ -6561,7 +6560,7 @@ IL_028c:
 
 IL_0291:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:227>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:231>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_82 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_82, (0.0299999993f), NULL);
 		__this->___U3CU3E2__current = L_82;
@@ -6573,7 +6572,7 @@ IL_0291:
 IL_02aa:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:208>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:212>
 		int32_t L_83 = __this->___U3CiU3E5__14;
 		V_7 = L_83;
 		int32_t L_84 = V_7;
@@ -6582,7 +6581,7 @@ IL_02aa:
 
 IL_02c3:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:208>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:212>
 		int32_t L_85 = __this->___U3CiU3E5__14;
 		List_1_t0BB825E45E18A1E4D7FBB9FB114A0EED09A61B01* L_86 = __this->___U3CspawnedCoinsU3E5__6;
 		NullCheck(L_86);
@@ -6599,7 +6598,7 @@ IL_02c3:
 
 IL_02db:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:231>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:235>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 5;
@@ -6613,7 +6612,7 @@ IL_02eb:
 
 IL_02f2:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:231>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:235>
 		U3CU3Ec__DisplayClass14_0_tC908B802FA824067BC5858528AFFE214D8062E63* L_88 = __this->___U3CU3E8__1;
 		NullCheck(L_88);
 		int32_t L_89 = L_88->___coinsArrived;
@@ -6624,14 +6623,14 @@ IL_02f2:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:234>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:238>
 		int32_t L_91 = __this->___U3CrewardAmountU3E5__2;
 		GameDataManager_AddCoins_m6BCF2C1A430D850E5CCF814A7B515803B86F2D06(L_91, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:236>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:240>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_92 = V_1;
 		NullCheck(L_92);
 		HomeMapController_UpdateCoinText_m27E2AA30F5FF95C7C8C807F68B205057054DF726(L_92, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:237>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:241>
 		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_93 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
 		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_93, (0.300000012f), NULL);
 		__this->___U3CU3E2__current = L_93;
@@ -6643,13 +6642,13 @@ IL_02f2:
 IL_032f:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:244>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:248>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_94 = V_1;
 		NullCheck(L_94);
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_95 = L_94->___scrollRect;
 		NullCheck(L_95);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_95, (bool)0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:245>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:249>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_96 = V_1;
 		NullCheck(L_96);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_97 = L_96->___contentContainer;
@@ -6658,13 +6657,13 @@ IL_032f:
 		L_98 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_97, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
 		__this->___U3CcontentRTU3E5__7 = L_98;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcontentRTU3E5__7), (void*)L_98);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:246>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:250>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_99 = __this->___U3CcontentRTU3E5__7;
 		NullCheck(L_99);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_100;
 		L_100 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_99, NULL);
 		__this->___U3CstartAnchoredPosU3E5__8 = L_100;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:249>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:253>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_101 = V_1;
 		NullCheck(L_101);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_102 = L_101->___generatedSeats;
@@ -6692,7 +6691,7 @@ IL_032f:
 		L_113 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_112, NULL);
 		float L_114 = L_113.___y;
 		V_3 = ((float)il2cpp_codegen_subtract(L_107, L_114));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:252>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:256>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_115 = __this->___U3CstartAnchoredPosU3E5__8;
 		float L_116 = V_3;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_117;
@@ -6701,27 +6700,27 @@ IL_032f:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_118;
 		L_118 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_115, L_117, NULL);
 		__this->___U3CtargetAnchoredPosU3E5__9 = L_118;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:254>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:258>
 		__this->___U3CscrollDurationU3E5__10 = (1.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:255>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:259>
 		__this->___U3CelapsedU3E5__11 = (0.0f);
 		goto IL_042d;
 	}
 
 IL_03c8:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:259>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:263>
 		float L_119 = __this->___U3CelapsedU3E5__11;
 		float L_120;
 		L_120 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->___U3CelapsedU3E5__11 = ((float)il2cpp_codegen_add(L_119, L_120));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:261>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:265>
 		float L_121 = __this->___U3CelapsedU3E5__11;
 		float L_122 = __this->___U3CscrollDurationU3E5__10;
 		float L_123;
 		L_123 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline((0.0f), (1.0f), ((float)(L_121/L_122)), NULL);
 		V_9 = L_123;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:262>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:266>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_124 = __this->___U3CcontentRTU3E5__7;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_125 = __this->___U3CstartAnchoredPosU3E5__8;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_126 = __this->___U3CtargetAnchoredPosU3E5__9;
@@ -6730,7 +6729,7 @@ IL_03c8:
 		L_128 = Vector2_Lerp_m1A36103F7967F653A929556E26E6D052C298C00C_inline(L_125, L_126, L_127, NULL);
 		NullCheck(L_124);
 		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_124, L_128, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:263>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:267>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 7;
@@ -6744,7 +6743,7 @@ IL_0426:
 
 IL_042d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:257>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:261>
 		float L_129 = __this->___U3CelapsedU3E5__11;
 		float L_130 = __this->___U3CscrollDurationU3E5__10;
 		if ((((float)L_129) < ((float)L_130)))
@@ -6753,13 +6752,13 @@ IL_042d:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:268>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:272>
 		int32_t L_131 = __this->___newUnlockedLevel;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_132 = V_1;
 		NullCheck(L_132);
 		int32_t L_133 = L_132->___totalLevelsInGame;
 		V_4 = (bool)((((int32_t)L_131) == ((int32_t)L_133))? 1 : 0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:269>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:273>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_134 = V_1;
 		NullCheck(L_134);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_135 = L_134->___generatedSeats;
@@ -6770,7 +6769,7 @@ IL_042d:
 		bool L_139 = V_4;
 		NullCheck(L_137);
 		SeatNodeUI_SetupNode_mC80DCF1D70CABB989F69C4370C58F4E3C7A7C189(L_137, L_138, (bool)1, L_139, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:272>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:276>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_140 = V_1;
 		NullCheck(L_140);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_141 = L_140->___generatedSeats;
@@ -6784,7 +6783,7 @@ IL_042d:
 		L_145 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_144, NULL);
 		__this->___U3Cseat2IconU3E5__12 = L_145;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3Cseat2IconU3E5__12), (void*)L_145);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:273>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:277>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_146 = __this->___U3Cseat2IconU3E5__12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_147;
 		L_147 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
@@ -6792,19 +6791,19 @@ IL_042d:
 		L_148 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_147, (0.5f), NULL);
 		NullCheck(L_146);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_146, L_148, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:274>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:278>
 		__this->___U3CbounceTimeU3E5__13 = (0.0f);
 		goto IL_0503;
 	}
 
 IL_04a0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:277>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:281>
 		float L_149 = __this->___U3CbounceTimeU3E5__13;
 		float L_150;
 		L_150 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->___U3CbounceTimeU3E5__13 = ((float)il2cpp_codegen_add(L_149, L_150));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:278>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:282>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_151 = __this->___U3Cseat2IconU3E5__12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_152;
 		L_152 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
@@ -6819,7 +6818,7 @@ IL_04a0:
 		L_157 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_153, L_155, ((float)(L_156/(0.300000012f))), NULL);
 		NullCheck(L_151);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_151, L_157, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:279>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:283>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 8;
@@ -6833,7 +6832,7 @@ IL_04fc:
 
 IL_0503:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:275>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:279>
 		float L_158 = __this->___U3CbounceTimeU3E5__13;
 		if ((((float)L_158) < ((float)(0.300000012f))))
 		{
@@ -6841,13 +6840,13 @@ IL_0503:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:281>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:285>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_159 = __this->___U3Cseat2IconU3E5__12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_160;
 		L_160 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		NullCheck(L_159);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_159, L_160, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:285>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:289>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_161 = V_1;
 		NullCheck(L_161);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_162 = L_161->___generatedSeats;
@@ -6859,14 +6858,14 @@ IL_0503:
 		L_165 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_164, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705(L_165, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:288>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:292>
 		V_10 = 0;
 		goto IL_0551;
 	}
 
 IL_0537:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:290>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:294>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_166 = V_1;
 		NullCheck(L_166);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_167 = L_166->___generatedSeats;
@@ -6881,14 +6880,14 @@ IL_0537:
 		NullCheck(L_167);
 		ArrayElementTypeCheck (L_167, L_173);
 		(L_167)->SetAt(static_cast<il2cpp_array_size_t>(L_168), (SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E*)L_173);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:288>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:292>
 		int32_t L_174 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_174, 1));
 	}
 
 IL_0551:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:288>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:292>
 		int32_t L_175 = V_10;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_176 = V_1;
 		NullCheck(L_176);
@@ -6900,14 +6899,14 @@ IL_0551:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:294>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:298>
 		int32_t L_178 = __this->___newUnlockedLevel;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_179 = V_1;
 		NullCheck(L_179);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_180 = L_179->___generatedSeats;
 		NullCheck(L_180);
 		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_178, ((int32_t)(((RuntimeArray*)L_180)->max_length)))), 1));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:296>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:300>
 		int32_t L_181 = V_5;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_182 = V_1;
 		NullCheck(L_182);
@@ -6918,7 +6917,7 @@ IL_0551:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:298>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:302>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_184 = V_1;
 		NullCheck(L_184);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_185 = L_184->___seatPrefab;
@@ -6928,31 +6927,31 @@ IL_0551:
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_188;
 		L_188 = Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m58C654F1134533E29502629CA67645682B404811(L_185, L_187, Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m58C654F1134533E29502629CA67645682B404811_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:299>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:303>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_189 = L_188;
 		NullCheck(L_189);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_190;
 		L_190 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_189, NULL);
 		NullCheck(L_190);
 		Transform_SetAsFirstSibling_mBE0D0E76099F829466DC2FBD71ACFCF3C8EC03BD(L_190, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:301>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:305>
 		NullCheck(L_189);
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_191;
 		L_191 = GameObject_GetComponent_TisSeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E_mEC347E87CA25B23D6265DE1751282000697D0C51(L_189, GameObject_GetComponent_TisSeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E_mEC347E87CA25B23D6265DE1751282000697D0C51_RuntimeMethod_var);
 		V_11 = L_191;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:302>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:306>
 		int32_t L_192 = V_5;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_193 = V_1;
 		NullCheck(L_193);
 		int32_t L_194 = L_193->___totalLevelsInGame;
 		V_12 = (bool)((((int32_t)L_192) == ((int32_t)L_194))? 1 : 0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:303>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:307>
 		SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E* L_195 = V_11;
 		int32_t L_196 = V_5;
 		bool L_197 = V_12;
 		NullCheck(L_195);
 		SeatNodeUI_SetupNode_mC80DCF1D70CABB989F69C4370C58F4E3C7A7C189(L_195, L_196, (bool)0, L_197, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:304>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:308>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_198 = V_1;
 		NullCheck(L_198);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_199 = L_198->___generatedSeats;
@@ -6969,21 +6968,21 @@ IL_0551:
 
 IL_05cc:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:309>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:313>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_203 = V_1;
 		NullCheck(L_203);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_204 = L_203->___generatedSeats;
 		NullCheck(L_204);
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_205 = (SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677*)(SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677*)SZArrayNew(SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_204)->max_length)), 1)));
 		V_13 = L_205;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:310>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:314>
 		V_14 = 0;
 		goto IL_05f6;
 	}
 
 IL_05e2:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:312>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:316>
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_206 = V_13;
 		int32_t L_207 = V_14;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_208 = V_1;
@@ -6996,14 +6995,14 @@ IL_05e2:
 		NullCheck(L_206);
 		ArrayElementTypeCheck (L_206, L_212);
 		(L_206)->SetAt(static_cast<il2cpp_array_size_t>(L_207), (SeatNodeUI_tBDFAECC2D523671F74D2380585BA9DD91949742E*)L_212);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:310>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:314>
 		int32_t L_213 = V_14;
 		V_14 = ((int32_t)il2cpp_codegen_add(L_213, 1));
 	}
 
 IL_05f6:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:310>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:314>
 		int32_t L_214 = V_14;
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_215 = V_13;
 		NullCheck(L_215);
@@ -7013,7 +7012,7 @@ IL_05f6:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:314>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:318>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_216 = V_1;
 		SeatNodeUIU5BU5D_tC04273710D1C3A68194F2BCF37192C9213250677* L_217 = V_13;
 		NullCheck(L_216);
@@ -7023,29 +7022,29 @@ IL_05f6:
 
 IL_0606:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:318>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:322>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_218 = V_1;
 		NullCheck(L_218);
 		HomeMapController_RecalculatePadding_m244459B23DB5B6A1630CD2626AC3C4D9B056DDF3(L_218, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:321>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:325>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_219 = __this->___U3CcontentRTU3E5__7;
 		il2cpp_codegen_runtime_class_init_inline(LayoutRebuilder_tD2269CCD93BD5A8C4A92188C66E212B976FA6564_il2cpp_TypeInfo_var);
 		LayoutRebuilder_ForceRebuildLayoutImmediate_mCCA094579654469919EFA4B5AA5D9AF93CD67B4A(L_219, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:325>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:329>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_220 = V_1;
 		NullCheck(L_220);
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_221 = L_220->___scrollRect;
 		NullCheck(L_221);
 		ScrollRect_set_verticalNormalizedPosition_m4AF461113925E6710BF04F46A49CF1F856F7738C(L_221, (0.0f), NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:328>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:332>
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_222 = V_1;
 		NullCheck(L_222);
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_223 = L_222->___scrollRect;
 		NullCheck(L_223);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_223, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:332>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:336>
 		GameDataManager_set_JustCompletedLevel_m1EFDFC72AA68FC50A32D6A5311FA6165269D1812((-1), NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:333>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:337>
 		return (bool)0;
 	}
 }
@@ -7126,9 +7125,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CScaleBackRoutineU3Ed__18_MoveNext_mA9
 IL_0010:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:386>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:390>
 		__this->___U3CtU3E5__2 = (0.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:387>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:391>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___target;
 		NullCheck(L_3);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
@@ -7139,12 +7138,12 @@ IL_0010:
 
 IL_0035:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:390>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:394>
 		float L_5 = __this->___U3CtU3E5__2;
 		float L_6;
 		L_6 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->___U3CtU3E5__2 = ((float)il2cpp_codegen_add(L_5, L_6));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:391>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:395>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___target;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = __this->___U3CstartU3E5__3;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = __this->___finalScale;
@@ -7154,7 +7153,7 @@ IL_0035:
 		L_12 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_8, L_9, ((float)(L_10/L_11)), NULL);
 		NullCheck(L_7);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_7, L_12, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:392>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:396>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -7168,7 +7167,7 @@ IL_0080:
 
 IL_0087:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:388>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:392>
 		float L_13 = __this->___U3CtU3E5__2;
 		float L_14 = __this->___time;
 		if ((((float)L_13) < ((float)L_14)))
@@ -7177,12 +7176,12 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:394>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:398>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___target;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = __this->___finalScale;
 		NullCheck(L_15);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_15, L_16, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:395>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:399>
 		return (bool)0;
 	}
 }
@@ -7242,190 +7241,194 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__11_MoveNext_mFE06C60A58194
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LayoutRebuilder_tD2269CCD93BD5A8C4A92188C66E212B976FA6564_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
 	HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* V_1 = NULL;
 	int32_t V_2 = 0;
-	int32_t G_B5_0 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t G_B6_0 = 0;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
 		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_1 = __this->___U3CU3E4__this;
 		V_1 = L_1;
 		int32_t L_2 = V_0;
-		switch (L_2)
+		if (!L_2)
 		{
-			case 0:
-			{
-				goto IL_0026;
-			}
-			case 1:
-			{
-				goto IL_0094;
-			}
-			case 2:
-			{
-				goto IL_00ab;
-			}
-			case 3:
-			{
-				goto IL_0100;
-			}
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) == ((int32_t)1)))
+		{
+			goto IL_00be;
 		}
 	}
 	{
 		return (bool)0;
 	}
 
-IL_0026:
+IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:51>
-		int32_t L_3;
-		L_3 = GameDataManager_get_JustCompletedLevel_mE7E1D6D7F4861A31446478E3D1C5C28B387C284A(NULL);
-		__this->___U3CjustCompletedLevelU3E5__2 = L_3;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:52>
 		int32_t L_4;
-		L_4 = GameDataManager_get_UnlockedLevel_mB37F4CCD09DD00FBDA93F661B913DA5A67C16CDF(NULL);
-		__this->___U3CunlockedLevelU3E5__3 = L_4;
+		L_4 = GameDataManager_get_JustCompletedLevel_mE7E1D6D7F4861A31446478E3D1C5C28B387C284A(NULL);
+		V_2 = L_4;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:52>
+		int32_t L_5;
+		L_5 = GameDataManager_get_UnlockedLevel_mB37F4CCD09DD00FBDA93F661B913DA5A67C16CDF(NULL);
+		V_3 = L_5;
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:55>
-		int32_t L_5 = __this->___U3CjustCompletedLevelU3E5__2;
-		if ((!(((uint32_t)L_5) == ((uint32_t)(-1)))))
+		int32_t L_6 = V_2;
+		if ((!(((uint32_t)L_6) == ((uint32_t)(-1)))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_7 = V_3;
+		G_B6_0 = L_7;
+		goto IL_0035;
+	}
+
+IL_0034:
+	{
+		int32_t L_8 = V_2;
+		G_B6_0 = L_8;
+	}
+
+IL_0035:
+	{
+		V_4 = G_B6_0;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:58>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_9 = V_1;
+		NullCheck(L_9);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = L_9->___hardUI;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_11)
 		{
 			goto IL_0054;
 		}
 	}
 	{
-		int32_t L_6 = __this->___U3CunlockedLevelU3E5__3;
-		G_B5_0 = L_6;
-		goto IL_005a;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:60>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_12 = V_1;
+		NullCheck(L_12);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = L_12->___hardUI;
+		int32_t L_14 = V_3;
+		NullCheck(L_13);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_13, (bool)((((int32_t)L_14) == ((int32_t)6))? 1 : 0), NULL);
 	}
 
 IL_0054:
 	{
-		int32_t L_7 = __this->___U3CjustCompletedLevelU3E5__2;
-		G_B5_0 = L_7;
-	}
-
-IL_005a:
-	{
-		V_2 = G_B5_0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:58>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_8 = V_1;
-		NullCheck(L_8);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = L_8->___hardUI;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:63>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_15 = V_1;
+		int32_t L_16 = V_4;
+		NullCheck(L_15);
+		HomeMapController_BuildMap_m3203D4FE469BC199864DA69DF4C41142CCA8FE70(L_15, L_16, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:67>
+		Canvas_ForceUpdateCanvases_m6ECDBC5E85ADA3301BB20611753C45769F15EB51(NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:68>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_17 = V_1;
+		NullCheck(L_17);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = L_17->___contentContainer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_10;
-		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_10)
+		bool L_19;
+		L_19 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_18, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_19)
 		{
-			goto IL_007d;
+			goto IL_007f;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:60>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_11 = V_1;
-		NullCheck(L_11);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = L_11->___hardUI;
-		int32_t L_13 = __this->___U3CunlockedLevelU3E5__3;
-		NullCheck(L_12);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_12, (bool)((((int32_t)L_13) == ((int32_t)6))? 1 : 0), NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:70>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_20 = V_1;
+		NullCheck(L_20);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21 = L_20->___contentContainer;
+		NullCheck(L_21);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22;
+		L_22 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_21, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(LayoutRebuilder_tD2269CCD93BD5A8C4A92188C66E212B976FA6564_il2cpp_TypeInfo_var);
+		LayoutRebuilder_ForceRebuildLayoutImmediate_mCCA094579654469919EFA4B5AA5D9AF93CD67B4A(L_22, NULL);
 	}
 
-IL_007d:
+IL_007f:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:63>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_14 = V_1;
-		int32_t L_15 = V_2;
-		NullCheck(L_14);
-		HomeMapController_BuildMap_m3203D4FE469BC199864DA69DF4C41142CCA8FE70(L_14, L_15, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:66>
-		__this->___U3CU3E2__current = NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:74>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_23 = V_1;
+		NullCheck(L_23);
+		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_24 = L_23->___scrollRect;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_25;
+		L_25 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_24, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_25)
+		{
+			goto IL_009d;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:76>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_26 = V_1;
+		NullCheck(L_26);
+		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_27 = L_26->___scrollRect;
+		NullCheck(L_27);
+		ScrollRect_set_verticalNormalizedPosition_m4AF461113925E6710BF04F46A49CF1F856F7738C(L_27, (0.0f), NULL);
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:80>
+		int32_t L_28 = V_2;
+		if ((((int32_t)L_28) == ((int32_t)(-1))))
+		{
+			goto IL_00c7;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:82>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_29 = V_1;
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_30 = V_1;
+		int32_t L_31 = V_2;
+		int32_t L_32 = V_3;
+		NullCheck(L_30);
+		RuntimeObject* L_33;
+		L_33 = HomeMapController_LevelUpSequence_mBEA0EE3E59136A67F1EDF84E335CBC057ABCA49A(L_30, L_31, L_32, NULL);
+		NullCheck(L_29);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_34;
+		L_34 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_29, L_33, NULL);
+		__this->___U3CU3E2__current = L_34;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_34);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_0094:
+IL_00be:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:67>
-		__this->___U3CU3E2__current = NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
-		__this->___U3CU3E1__state = 2;
-		return (bool)1;
+		goto IL_00cd;
 	}
 
-IL_00ab:
+IL_00c7:
 	{
-		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:70>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_16 = V_1;
-		NullCheck(L_16);
-		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_17 = L_16->___scrollRect;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_18;
-		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_18)
-		{
-			goto IL_00d0;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:72>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_19 = V_1;
-		NullCheck(L_19);
-		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_20 = L_19->___scrollRect;
-		NullCheck(L_20);
-		ScrollRect_set_verticalNormalizedPosition_m4AF461113925E6710BF04F46A49CF1F856F7738C(L_20, (0.0f), NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:87>
+		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_35 = V_1;
+		NullCheck(L_35);
+		HomeMapController_UpdateCoinText_m27E2AA30F5FF95C7C8C807F68B205057054DF726(L_35, NULL);
 	}
 
-IL_00d0:
+IL_00cd:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:76>
-		int32_t L_21 = __this->___U3CjustCompletedLevelU3E5__2;
-		if ((((int32_t)L_21) == ((int32_t)(-1))))
-		{
-			goto IL_0109;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:78>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_22 = V_1;
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_23 = V_1;
-		int32_t L_24 = __this->___U3CjustCompletedLevelU3E5__2;
-		int32_t L_25 = __this->___U3CunlockedLevelU3E5__3;
-		NullCheck(L_23);
-		RuntimeObject* L_26;
-		L_26 = HomeMapController_LevelUpSequence_mBEA0EE3E59136A67F1EDF84E335CBC057ABCA49A(L_23, L_24, L_25, NULL);
-		NullCheck(L_22);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_27;
-		L_27 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_22, L_26, NULL);
-		__this->___U3CU3E2__current = L_27;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_27);
-		__this->___U3CU3E1__state = 3;
-		return (bool)1;
-	}
-
-IL_0100:
-	{
-		__this->___U3CU3E1__state = (-1);
-		goto IL_010f;
-	}
-
-IL_0109:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:83>
-		HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* L_28 = V_1;
-		NullCheck(L_28);
-		HomeMapController_UpdateCoinText_m27E2AA30F5FF95C7C8C807F68B205057054DF726(L_28, NULL);
-	}
-
-IL_010f:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:85>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Home/HomeMapController.cs:89>
 		return (bool)0;
 	}
 }
@@ -9952,423 +9955,393 @@ IL_0011:
 		L_11 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_9, L_10, NULL);
 		NullCheck(L_7);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_7, L_11, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:35>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = __this->___icHandDrag;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_13;
-		L_13 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_13)
-		{
-			goto IL_0077;
-		}
-	}
-	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:37>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___icHandDrag;
-		NullCheck(L_14);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
-		L_15 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_14, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
-		L_16 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_16);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
-		L_17 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_16, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = __this->___icHandDragOffset;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_17, L_18, NULL);
-		NullCheck(L_15);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_15, L_19, NULL);
-	}
-
-IL_0077:
-	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = ___0_mousePos;
+		float L_13 = L_12.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_14 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___lastMousePosition);
+		float L_15 = L_14->___x;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:40>
+		float L_16 = __this->___tiltMultiplier;
+		V_1 = ((float)il2cpp_codegen_multiply(((-((float)il2cpp_codegen_subtract(L_13, L_15)))), L_16));
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:41>
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = ___0_mousePos;
-		float L_21 = L_20.___x;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_22 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___lastMousePosition);
-		float L_23 = L_22->___x;
+		float L_17 = V_1;
+		float L_18 = __this->___maxTiltAngle;
+		float L_19 = __this->___maxTiltAngle;
+		float L_20;
+		L_20 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_17, ((-L_18)), L_19, NULL);
+		V_1 = L_20;
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:44>
-		float L_24 = __this->___tiltMultiplier;
-		V_1 = ((float)il2cpp_codegen_multiply(((-((float)il2cpp_codegen_subtract(L_21, L_23)))), L_24));
+		float L_21 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		memset((&L_22), 0, sizeof(L_22));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_22), (0.0f), (0.0f), L_21, NULL);
+		__this->___targetRotation = L_22;
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:45>
-		float L_25 = V_1;
-		float L_26 = __this->___maxTiltAngle;
-		float L_27 = __this->___maxTiltAngle;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24;
+		L_24 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_24);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_25;
+		L_25 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_24, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = __this->___targetRotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27;
+		L_27 = Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline(L_26, NULL);
 		float L_28;
-		L_28 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_25, ((-L_26)), L_27, NULL);
-		V_1 = L_28;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:48>
-		float L_29 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
-		memset((&L_30), 0, sizeof(L_30));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_30), (0.0f), (0.0f), L_29, NULL);
-		__this->___targetRotation = L_30;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:49>
+		L_28 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_29;
+		L_29 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_25, L_27, ((float)il2cpp_codegen_multiply(L_28, (10.0f))), NULL);
+		NullCheck(L_23);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_23, L_29, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:47>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30 = ___0_mousePos;
+		__this->___lastMousePosition = L_30;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:50>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
 		L_31 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
-		L_32 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_32);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_33;
-		L_33 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_32, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = __this->___targetRotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_35;
-		L_35 = Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline(L_34, NULL);
-		float L_36;
-		L_36 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_37;
-		L_37 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_33, L_35, ((float)il2cpp_codegen_multiply(L_36, (10.0f))), NULL);
 		NullCheck(L_31);
-		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_31, L_37, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
+		L_32 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_31, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_33;
+		L_33 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_32, NULL);
+		float L_34 = __this->___raycastThickness;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35;
+		L_35 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var);
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_36;
+		L_36 = Physics2D_CircleCastAll_mAA164EE251A43C9CD140894FA7D74A908AD0EFB7(L_33, L_34, L_35, NULL);
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:51>
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_38 = ___0_mousePos;
-		__this->___lastMousePosition = L_38;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:54>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
-		L_39 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_39);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
-		L_40 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_39, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_41;
-		L_41 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_40, NULL);
-		float L_42 = __this->___raycastThickness;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_43;
-		L_43 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
-		il2cpp_codegen_runtime_class_init_inline(Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var);
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_44;
-		L_44 = Physics2D_CircleCastAll_mAA164EE251A43C9CD140894FA7D74A908AD0EFB7(L_41, L_42, L_43, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:55>
 		V_2 = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:56>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:52>
 		V_3 = ((std::numeric_limits<float>::max)());
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:58>
-		V_6 = L_44;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:54>
+		V_6 = L_36;
 		V_7 = 0;
-		goto IL_0198;
+		goto IL_0164;
 	}
 
-IL_0123:
+IL_00ef:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:58>
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_45 = V_6;
-		int32_t L_46 = V_7;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:54>
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_37 = V_6;
+		int32_t L_38 = V_7;
+		NullCheck(L_37);
+		int32_t L_39 = L_38;
+		RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA L_40 = (L_37)->GetAt(static_cast<il2cpp_array_size_t>(L_39));
+		V_8 = L_40;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:56>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_41;
+		L_41 = RaycastHit2D_get_collider_mB56DFCD16B708852EEBDBB490BC8665DBF7487FD((&V_8), NULL);
+		NullCheck(L_41);
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_42;
+		L_42 = Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB(L_41, Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB_RuntimeMethod_var);
+		V_9 = L_42;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:57>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_43 = V_9;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_44;
+		L_44 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_43, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_44)
+		{
+			goto IL_015e;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:59>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_45;
+		L_45 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_45);
-		int32_t L_47 = L_46;
-		RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA L_48 = (L_45)->GetAt(static_cast<il2cpp_array_size_t>(L_47));
-		V_8 = L_48;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:60>
-		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_49;
-		L_49 = RaycastHit2D_get_collider_mB56DFCD16B708852EEBDBB490BC8665DBF7487FD((&V_8), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46;
+		L_46 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_45, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_47;
+		L_47 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_46, NULL);
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_48 = V_9;
+		NullCheck(L_48);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
+		L_49 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_48, NULL);
 		NullCheck(L_49);
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_50;
-		L_50 = Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB(L_49, Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB_RuntimeMethod_var);
-		V_9 = L_50;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:61>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_51 = V_9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
+		L_50 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_49, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_51;
+		L_51 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_50, NULL);
+		float L_52;
+		L_52 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_47, L_51, NULL);
+		V_10 = L_52;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:62>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_53 = V_9;
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_54 = __this->___currentHoveredSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_52;
-		L_52 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_51, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_52)
+		bool L_55;
+		L_55 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_53, L_54, NULL);
+		if (!L_55)
 		{
-			goto IL_0192;
+			goto IL_0153;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:63>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_53;
-		L_53 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_53);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54;
-		L_54 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_53, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_55;
-		L_55 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_54, NULL);
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_56 = V_9;
-		NullCheck(L_56);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_57;
-		L_57 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_56, NULL);
-		NullCheck(L_57);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58;
-		L_58 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_57, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_59;
-		L_59 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_58, NULL);
-		float L_60;
-		L_60 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_55, L_59, NULL);
-		V_10 = L_60;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:66>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_61 = V_9;
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_62 = __this->___currentHoveredSeat;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_63;
-		L_63 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_61, L_62, NULL);
-		if (!L_63)
-		{
-			goto IL_0187;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:68>
-		float L_64 = V_10;
-		V_10 = ((float)il2cpp_codegen_subtract(L_64, (0.150000006f)));
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:64>
+		float L_56 = V_10;
+		V_10 = ((float)il2cpp_codegen_subtract(L_56, (0.150000006f)));
 	}
 
-IL_0187:
+IL_0153:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:71>
-		float L_65 = V_10;
-		float L_66 = V_3;
-		if ((!(((float)L_65) < ((float)L_66))))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:67>
+		float L_57 = V_10;
+		float L_58 = V_3;
+		if ((!(((float)L_57) < ((float)L_58))))
 		{
-			goto IL_0192;
+			goto IL_015e;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:73>
-		float L_67 = V_10;
-		V_3 = L_67;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:74>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_68 = V_9;
-		V_2 = L_68;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:69>
+		float L_59 = V_10;
+		V_3 = L_59;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:70>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_60 = V_9;
+		V_2 = L_60;
 	}
 
-IL_0192:
+IL_015e:
 	{
-		int32_t L_69 = V_7;
-		V_7 = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_61 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_61, 1));
 	}
 
-IL_0198:
+IL_0164:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:58>
-		int32_t L_70 = V_7;
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_71 = V_6;
-		NullCheck(L_71);
-		if ((((int32_t)L_70) < ((int32_t)((int32_t)(((RuntimeArray*)L_71)->max_length)))))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:54>
+		int32_t L_62 = V_7;
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_63 = V_6;
+		NullCheck(L_63);
+		if ((((int32_t)L_62) < ((int32_t)((int32_t)(((RuntimeArray*)L_63)->max_length)))))
 		{
-			goto IL_0123;
+			goto IL_00ef;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:80>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_72 = V_2;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:76>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_64 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_73;
-		L_73 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_72, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_73)
+		bool L_65;
+		L_65 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_64, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_65)
 		{
-			goto IL_021f;
+			goto IL_01eb;
 		}
 	}
 	{
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_74 = __this->___currentHoveredSeat;
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_66 = __this->___currentHoveredSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_75;
-		L_75 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_74, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_75)
+		bool L_67;
+		L_67 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_66, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_67)
 		{
-			goto IL_021f;
+			goto IL_01eb;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:82>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_76;
-		L_76 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_76);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_77;
-		L_77 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_76, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_78;
-		L_78 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_77, NULL);
-		float L_79 = __this->___raycastThickness;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_80;
-		L_80 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:78>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68;
+		L_68 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_68);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69;
+		L_69 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_68, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_70;
+		L_70 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_69, NULL);
+		float L_71 = __this->___raycastThickness;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_72;
+		L_72 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		il2cpp_codegen_runtime_class_init_inline(Physics2D_t64C0DB5246067DAC2E83A52558A0AC68AF3BE94D_il2cpp_TypeInfo_var);
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_81;
-		L_81 = Physics2D_CircleCastAll_mAA164EE251A43C9CD140894FA7D74A908AD0EFB7(L_78, ((float)il2cpp_codegen_add(L_79, (0.300000012f))), L_80, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:83>
-		V_6 = L_81;
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_73;
+		L_73 = Physics2D_CircleCastAll_mAA164EE251A43C9CD140894FA7D74A908AD0EFB7(L_70, ((float)il2cpp_codegen_add(L_71, (0.300000012f))), L_72, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:79>
+		V_6 = L_73;
 		V_7 = 0;
-		goto IL_0217;
+		goto IL_01e3;
 	}
 
-IL_01e4:
+IL_01b0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:83>
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_82 = V_6;
-		int32_t L_83 = V_7;
-		NullCheck(L_82);
-		int32_t L_84 = L_83;
-		RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA L_85 = (L_82)->GetAt(static_cast<il2cpp_array_size_t>(L_84));
-		V_11 = L_85;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:85>
-		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_86;
-		L_86 = RaycastHit2D_get_collider_mB56DFCD16B708852EEBDBB490BC8665DBF7487FD((&V_11), NULL);
-		NullCheck(L_86);
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_87;
-		L_87 = Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB(L_86, Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB_RuntimeMethod_var);
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_88 = __this->___currentHoveredSeat;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:79>
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_74 = V_6;
+		int32_t L_75 = V_7;
+		NullCheck(L_74);
+		int32_t L_76 = L_75;
+		RaycastHit2D_t3EAAA06E6603C6BC61AC1291DD881C5C1E23BDFA L_77 = (L_74)->GetAt(static_cast<il2cpp_array_size_t>(L_76));
+		V_11 = L_77;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:81>
+		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_78;
+		L_78 = RaycastHit2D_get_collider_mB56DFCD16B708852EEBDBB490BC8665DBF7487FD((&V_11), NULL);
+		NullCheck(L_78);
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_79;
+		L_79 = Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB(L_78, Component_GetComponent_TisSeatController_t0E94FAC4063750836DC68004CE0142695C38B48C_m55AC86E504388B6167861E2A2A7AFAB7867E7AAB_RuntimeMethod_var);
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_80 = __this->___currentHoveredSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_89;
-		L_89 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_87, L_88, NULL);
-		if (!L_89)
+		bool L_81;
+		L_81 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_79, L_80, NULL);
+		if (!L_81)
 		{
-			goto IL_0211;
+			goto IL_01dd;
 		}
 	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:87>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_90 = __this->___currentHoveredSeat;
-		V_2 = L_90;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:88>
-		goto IL_021f;
-	}
-
-IL_0211:
-	{
-		int32_t L_91 = V_7;
-		V_7 = ((int32_t)il2cpp_codegen_add(L_91, 1));
-	}
-
-IL_0217:
 	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:83>
-		int32_t L_92 = V_7;
-		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_93 = V_6;
-		NullCheck(L_93);
-		if ((((int32_t)L_92) < ((int32_t)((int32_t)(((RuntimeArray*)L_93)->max_length)))))
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_82 = __this->___currentHoveredSeat;
+		V_2 = L_82;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:84>
+		goto IL_01eb;
+	}
+
+IL_01dd:
+	{
+		int32_t L_83 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_83, 1));
+	}
+
+IL_01e3:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:79>
+		int32_t L_84 = V_7;
+		RaycastHit2DU5BU5D_t28739C686586993113318B63C84927FD43063FC7* L_85 = V_6;
+		NullCheck(L_85);
+		if ((((int32_t)L_84) < ((int32_t)((int32_t)(((RuntimeArray*)L_85)->max_length)))))
 		{
-			goto IL_01e4;
+			goto IL_01b0;
 		}
 	}
 
-IL_021f:
+IL_01eb:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:90>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_86 = V_2;
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_87 = __this->___currentHoveredSeat;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_88;
+		L_88 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_86, L_87, NULL);
+		if (!L_88)
+		{
+			goto IL_02bd;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:92>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_89 = __this->___currentHoveredSeat;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_90;
+		L_90 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_89, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_90)
+		{
+			goto IL_0216;
+		}
+	}
 	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:94>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_94 = V_2;
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_95 = __this->___currentHoveredSeat;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_96;
-		L_96 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_94, L_95, NULL);
-		if (!L_96)
-		{
-			goto IL_02f1;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:96>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_97 = __this->___currentHoveredSeat;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_98;
-		L_98 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_97, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_98)
-		{
-			goto IL_024a;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:98>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_99 = __this->___currentHoveredSeat;
-		NullCheck(L_99);
-		SeatController_SetHighlight_m01569DBE0ED1559467ABE0C5B7555DF4EDA3C718(L_99, (bool)0, NULL);
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_91 = __this->___currentHoveredSeat;
+		NullCheck(L_91);
+		SeatController_SetHighlight_m01569DBE0ED1559467ABE0C5B7555DF4EDA3C718(L_91, (bool)0, NULL);
 	}
 
-IL_024a:
+IL_0216:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:97>
+		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_92 = __this->___currentAffectedSeats;
+		NullCheck(L_92);
+		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_93;
+		L_93 = List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E(L_92, List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E_RuntimeMethod_var);
+		V_12 = L_93;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_023d:
+			{
+				Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3((&V_12), Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0232_1;
+			}
+
+IL_0225_1:
+			{
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:97>
+				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_94;
+				L_94 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_12), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:99>
+				NullCheck(L_94);
+				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_94, (bool)0, NULL);
+			}
+
+IL_0232_1:
+			{
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:97>
+				bool L_95;
+				L_95 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_12), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
+				if (L_95)
+				{
+					goto IL_0225_1;
+				}
+			}
+			{
+				goto IL_024b;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_024b:
 	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:101>
-		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_100 = __this->___currentAffectedSeats;
-		NullCheck(L_100);
-		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_101;
-		L_101 = List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E(L_100, List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E_RuntimeMethod_var);
-		V_12 = L_101;
-	}
-	{
-		auto __finallyBlock = il2cpp::utils::Finally([&]
-		{
-
-FINALLY_0271:
-			{
-				Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3((&V_12), Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3_RuntimeMethod_var);
-				return;
-			}
-		});
-		try
-		{
-			{
-				goto IL_0266_1;
-			}
-
-IL_0259_1:
-			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:101>
-				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_102;
-				L_102 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_12), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:103>
-				NullCheck(L_102);
-				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_102, (bool)0, NULL);
-			}
-
-IL_0266_1:
-			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:101>
-				bool L_103;
-				L_103 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_12), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
-				if (L_103)
-				{
-					goto IL_0259_1;
-				}
-			}
-			{
-				goto IL_027f;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			__finallyBlock.StoreException(e.ex);
-		}
-	}
-
-IL_027f:
-	{
+		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_96 = __this->___currentAffectedSeats;
+		NullCheck(L_96);
+		List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_inline(L_96, List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_RuntimeMethod_var);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:103>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_97 = V_2;
+		__this->___currentHoveredSeat = L_97;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredSeat), (void*)L_97);
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:105>
-		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_104 = __this->___currentAffectedSeats;
-		NullCheck(L_104);
-		List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_inline(L_104, List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:107>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_105 = V_2;
-		__this->___currentHoveredSeat = L_105;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredSeat), (void*)L_105);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:109>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_106 = __this->___currentHoveredSeat;
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_98 = __this->___currentHoveredSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_107;
-		L_107 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_106, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_107)
+		bool L_99;
+		L_99 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_98, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_99)
 		{
-			goto IL_02f1;
+			goto IL_02bd;
 		}
 	}
 	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:107>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_100 = __this->___currentHoveredSeat;
+		NullCheck(L_100);
+		SeatController_SetHighlight_m01569DBE0ED1559467ABE0C5B7555DF4EDA3C718(L_100, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:110>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_101 = __this->___currentHoveredSeat;
+		NullCheck(L_101);
+		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_102;
+		L_102 = SeatController_GetAdjacentSeats_mBEA50B67E725E0890936963C8065371AC2EE6D4B(L_101, NULL);
+		__this->___currentAffectedSeats = L_102;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentAffectedSeats), (void*)L_102);
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:111>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_108 = __this->___currentHoveredSeat;
-		NullCheck(L_108);
-		SeatController_SetHighlight_m01569DBE0ED1559467ABE0C5B7555DF4EDA3C718(L_108, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:114>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_109 = __this->___currentHoveredSeat;
-		NullCheck(L_109);
-		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_110;
-		L_110 = SeatController_GetAdjacentSeats_mBEA50B67E725E0890936963C8065371AC2EE6D4B(L_109, NULL);
-		__this->___currentAffectedSeats = L_110;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentAffectedSeats), (void*)L_110);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:115>
-		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_111 = __this->___currentAffectedSeats;
-		NullCheck(L_111);
-		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_112;
-		L_112 = List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E(L_111, List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E_RuntimeMethod_var);
-		V_12 = L_112;
+		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_103 = __this->___currentAffectedSeats;
+		NullCheck(L_103);
+		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_104;
+		L_104 = List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E(L_103, List_1_GetEnumerator_m723F15FE78F1AF264B38021603279BE7D01A450E_RuntimeMethod_var);
+		V_12 = L_104;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_02e3:
+FINALLY_02af:
 			{
 				Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3((&V_12), Enumerator_Dispose_mF8D03871EE50FDBFF4AC23AF350222758B2EE0B3_RuntimeMethod_var);
 				return;
@@ -10377,31 +10350,31 @@ FINALLY_02e3:
 		try
 		{
 			{
-				goto IL_02d8_1;
+				goto IL_02a4_1;
 			}
 
-IL_02cb_1:
+IL_0297_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:115>
-				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_113;
-				L_113 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_12), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:117>
-				NullCheck(L_113);
-				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_113, (bool)1, NULL);
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:111>
+				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_105;
+				L_105 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_12), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:113>
+				NullCheck(L_105);
+				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_105, (bool)1, NULL);
 			}
 
-IL_02d8_1:
+IL_02a4_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:115>
-				bool L_114;
-				L_114 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_12), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
-				if (L_114)
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:111>
+				bool L_106;
+				L_106 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_12), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
+				if (L_106)
 				{
-					goto IL_02cb_1;
+					goto IL_0297_1;
 				}
 			}
 			{
-				goto IL_02f1;
+				goto IL_02bd;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -10410,197 +10383,197 @@ IL_02d8_1:
 		}
 	}
 
-IL_02f1:
+IL_02bd:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:123>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:119>
 		V_4 = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:124>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:120>
 		V_5 = (bool)0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:126>
-		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_115 = V_2;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:122>
+		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_107 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_116;
-		L_116 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_115, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_116)
+		bool L_108;
+		L_108 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_107, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_108)
 		{
-			goto IL_036e;
+			goto IL_033a;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:130>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:126>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_117;
-		L_117 = Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080(Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:131>
+		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_109;
+		L_109 = Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080(Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080_RuntimeMethod_var);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:127>
 		V_13 = (1.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:133>
-		V_14 = L_117;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:129>
+		V_14 = L_109;
 		V_7 = 0;
-		goto IL_0366;
+		goto IL_0332;
 	}
 
-IL_0313:
+IL_02df:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:133>
-		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_118 = V_14;
-		int32_t L_119 = V_7;
-		NullCheck(L_118);
-		int32_t L_120 = L_119;
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_121 = (L_118)->GetAt(static_cast<il2cpp_array_size_t>(L_120));
-		V_15 = L_121;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:135>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_122;
-		L_122 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_122);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_123;
-		L_123 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_122, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_124;
-		L_124 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_123, NULL);
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_125 = V_15;
-		NullCheck(L_125);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_126 = L_125->___originalPosition;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_127;
-		L_127 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_126, NULL);
-		float L_128;
-		L_128 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_124, L_127, NULL);
-		V_16 = L_128;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:136>
-		float L_129 = V_16;
-		float L_130 = V_13;
-		if ((!(((float)L_129) < ((float)L_130))))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:129>
+		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_110 = V_14;
+		int32_t L_111 = V_7;
+		NullCheck(L_110);
+		int32_t L_112 = L_111;
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_113 = (L_110)->GetAt(static_cast<il2cpp_array_size_t>(L_112));
+		V_15 = L_113;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:131>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_114;
+		L_114 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_114);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_115;
+		L_115 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_114, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_116;
+		L_116 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_115, NULL);
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_117 = V_15;
+		NullCheck(L_117);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_118 = L_117->___originalPosition;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_119;
+		L_119 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_118, NULL);
+		float L_120;
+		L_120 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_116, L_119, NULL);
+		V_16 = L_120;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:132>
+		float L_121 = V_16;
+		float L_122 = V_13;
+		if ((!(((float)L_121) < ((float)L_122))))
 		{
-			goto IL_0360;
+			goto IL_032c;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:138>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_131 = V_15;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:134>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_123 = V_15;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_124;
+		L_124 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_123, __this, NULL);
+		if (!L_124)
+		{
+			goto IL_0321;
+		}
+	}
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:136>
+		V_5 = (bool)1;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:137>
+		V_4 = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
+		goto IL_0328;
+	}
+
+IL_0321:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:142>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_125 = V_15;
+		V_4 = L_125;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:143>
+		V_5 = (bool)0;
+	}
+
+IL_0328:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:145>
+		float L_126 = V_16;
+		V_13 = L_126;
+	}
+
+IL_032c:
+	{
+		int32_t L_127 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_127, 1));
+	}
+
+IL_0332:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:129>
+		int32_t L_128 = V_7;
+		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_129 = V_14;
+		NullCheck(L_129);
+		if ((((int32_t)L_128) < ((int32_t)((int32_t)(((RuntimeArray*)L_129)->max_length)))))
+		{
+			goto IL_02df;
+		}
+	}
+
+IL_033a:
+	{
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:151>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_130 = V_4;
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_131 = __this->___currentHoveredDuck;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_132;
-		L_132 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_131, __this, NULL);
+		L_132 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_130, L_131, NULL);
 		if (!L_132)
 		{
-			goto IL_0355;
+			goto IL_0387;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:140>
-		V_5 = (bool)1;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:141>
-		V_4 = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
-		goto IL_035c;
-	}
-
-IL_0355:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:146>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_133 = V_15;
-		V_4 = L_133;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:147>
-		V_5 = (bool)0;
-	}
-
-IL_035c:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:149>
-		float L_134 = V_16;
-		V_13 = L_134;
-	}
-
-IL_0360:
-	{
-		int32_t L_135 = V_7;
-		V_7 = ((int32_t)il2cpp_codegen_add(L_135, 1));
-	}
-
-IL_0366:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:133>
-		int32_t L_136 = V_7;
-		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_137 = V_14;
-		NullCheck(L_137);
-		if ((((int32_t)L_136) < ((int32_t)((int32_t)(((RuntimeArray*)L_137)->max_length)))))
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:153>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_133 = __this->___currentHoveredDuck;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_134;
+		L_134 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_133, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_134)
 		{
-			goto IL_0313;
+			goto IL_0364;
 		}
 	}
-
-IL_036e:
 	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:155>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_138 = V_4;
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_139 = __this->___currentHoveredDuck;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_140;
-		L_140 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_138, L_139, NULL);
-		if (!L_140)
-		{
-			goto IL_03bb;
-		}
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_135 = __this->___currentHoveredDuck;
+		NullCheck(L_135);
+		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_135, (bool)0, (bool)1, NULL);
 	}
+
+IL_0364:
 	{
 		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:157>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_141 = __this->___currentHoveredDuck;
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_136 = V_4;
+		__this->___currentHoveredDuck = L_136;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredDuck), (void*)L_136);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:158>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_137 = __this->___currentHoveredDuck;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_142;
-		L_142 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_141, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_142)
+		bool L_138;
+		L_138 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_137, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_138)
 		{
-			goto IL_0398;
+			goto IL_0387;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:159>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_143 = __this->___currentHoveredDuck;
-		NullCheck(L_143);
-		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_143, (bool)0, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:160>
+		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_139 = __this->___currentHoveredDuck;
+		NullCheck(L_139);
+		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_139, (bool)1, (bool)1, NULL);
 	}
 
-IL_0398:
+IL_0387:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:161>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_144 = V_4;
-		__this->___currentHoveredDuck = L_144;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredDuck), (void*)L_144);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:162>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_145 = __this->___currentHoveredDuck;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_146;
-		L_146 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_145, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_146)
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:165>
+		bool L_140 = V_5;
+		bool L_141 = __this->___hoveringOwnOrigin;
+		if ((((int32_t)L_140) == ((int32_t)L_141)))
 		{
-			goto IL_03bb;
+			goto IL_03a6;
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:164>
-		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_147 = __this->___currentHoveredDuck;
-		NullCheck(L_147);
-		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_147, (bool)1, (bool)1, NULL);
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:167>
+		bool L_142 = V_5;
+		__this->___hoveringOwnOrigin = L_142;
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:168>
+		bool L_143 = __this->___hoveringOwnOrigin;
+		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(__this, L_143, (bool)1, NULL);
 	}
 
-IL_03bb:
+IL_03a6:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:169>
-		bool L_148 = V_5;
-		bool L_149 = __this->___hoveringOwnOrigin;
-		if ((((int32_t)L_148) == ((int32_t)L_149)))
-		{
-			goto IL_03da;
-		}
-	}
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:171>
-		bool L_150 = V_5;
-		__this->___hoveringOwnOrigin = L_150;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:172>
-		bool L_151 = __this->___hoveringOwnOrigin;
-		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(__this, L_151, (bool)1, NULL);
-	}
-
-IL_03da:
-	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:174>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:170>
 		return;
 	}
 }
@@ -10616,7 +10589,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_OnManualEndDrag_m680A
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:178>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:174>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -10626,7 +10599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_OnManualEndDrag_m680A
 		L_2 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralD9691C4FD8A1F6B09DB1147CA32B442772FB46A1, L_1, _stringLiteral0FFC18B2F1CA63EAA53AF6C8A9D087A3B9E4DFC8, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:179>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:175>
 		bool L_3 = __this->___isDragging;
 		if (!L_3)
 		{
@@ -10634,13 +10607,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_OnManualEndDrag_m680A
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:181>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:177>
 		DuckDragController_EndDrag_m7223EC1CD5B5056421D4F0CE9521B7EDA509864C(__this, NULL);
 	}
 
 IL_002d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:183>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:179>
 		return;
 	}
 }
@@ -10656,7 +10629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_LateUpdate_m2EFC9B9FC
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:188>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:184>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___swapHighlightSquare;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10677,7 +10650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_LateUpdate_m2EFC9B9FC
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:190>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:186>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = __this->___originalPosition;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_5 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___squareInitialLocalPos);
 		float L_6 = L_5->___x;
@@ -10701,7 +10674,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_LateUpdate_m2EFC9B9FC
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
 		L_16 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_4, L_15, NULL);
 		V_0 = L_16;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:191>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:187>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = __this->___swapHighlightSquare;
 		NullCheck(L_17);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
@@ -10709,7 +10682,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_LateUpdate_m2EFC9B9FC
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_0;
 		NullCheck(L_18);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_18, L_19, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:192>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:188>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20 = __this->___swapHighlightSquare;
 		NullCheck(L_20);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
@@ -10722,7 +10695,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_LateUpdate_m2EFC9B9FC
 
 IL_0092:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:194>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:190>
 		return;
 	}
 }
@@ -10745,7 +10718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 	memset((&G_B5_0), 0, sizeof(G_B5_0));
 	SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* G_B5_1 = NULL;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:204>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:200>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___swapHighlightSquare;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -10756,12 +10729,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:206>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:202>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___swapHighlightSquare;
 		bool L_3 = ___1_isVisible;
 		NullCheck(L_2);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, L_3, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:209>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:205>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = __this->___originalPosition;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_5 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___squareInitialLocalPos);
 		float L_6 = L_5->___x;
@@ -10785,7 +10758,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
 		L_16 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_4, L_15, NULL);
 		V_0 = L_16;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:210>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:206>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = __this->___swapHighlightSquare;
 		NullCheck(L_17);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
@@ -10793,7 +10766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_0;
 		NullCheck(L_18);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_18, L_19, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:211>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:207>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20 = __this->___swapHighlightSquare;
 		NullCheck(L_20);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
@@ -10802,13 +10775,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 		L_22 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		NullCheck(L_21);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_21, L_22, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:213>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:209>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = __this->___swapHighlightSquare;
 		NullCheck(L_23);
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_24;
 		L_24 = GameObject_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m8EE7EDCCEECA15A55F6D81B522B17AFB14AB25F9(L_23, GameObject_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m8EE7EDCCEECA15A55F6D81B522B17AFB14AB25F9_RuntimeMethod_var);
 		V_1 = L_24;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:214>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:210>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_25 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_26;
@@ -10819,7 +10792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SetSwapHighlight_mD12
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:217>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:213>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_27 = V_1;
 		bool L_28 = ___0_isHighlighted;
 		if (L_28)
@@ -10851,7 +10824,7 @@ IL_00de:
 	{
 		NullCheck(G_B5_1);
 		SpriteRenderer_set_color_mB0EEC2845A0347E296C01C831F967731D2804546(G_B5_1, G_B5_0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:219>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:215>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_31 = V_1;
 		int32_t L_32 = __this->___originalSortingOrder;
 		NullCheck(L_31);
@@ -10860,7 +10833,7 @@ IL_00de:
 
 IL_00f1:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:222>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:218>
 		return;
 	}
 }
@@ -10882,16 +10855,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_StartDrag_m14FECF33F3
 	int32_t V_2 = 0;
 	DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* V_3 = NULL;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:226>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:222>
 		__this->___isDragging = (bool)1;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:227>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:223>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_screenMousePos;
 		__this->___lastMousePosition = L_0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:230>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:226>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_1 = __this->___currentSeat;
 		__this->___previousSeat = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___previousSeat), (void*)L_1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:233>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:229>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_2 = __this->___skeletonAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -10902,13 +10875,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_StartDrag_m14FECF33F3
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:235>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:231>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_4 = __this->___skeletonAnimation;
 		NullCheck(L_4);
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_5;
 		L_5 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_4, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
 		V_0 = L_5;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:236>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:232>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_6 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -10919,7 +10892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_StartDrag_m14FECF33F3
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:236>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:232>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_8 = V_0;
 		NullCheck(L_8);
 		Renderer_set_sortingOrder_m4C67F002AD68CA0D55D20D6B78CDED3DB24467DA(L_8, ((int32_t)100), NULL);
@@ -10927,7 +10900,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_StartDrag_m14FECF33F3
 
 IL_0045:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:240>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:236>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_9 = __this->___currentSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_10;
@@ -10938,7 +10911,7 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:242>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:238>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_11 = __this->___currentSeat;
 		NullCheck(L_11);
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_12 = L_11->___currentOccupant;
@@ -10951,7 +10924,7 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:242>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:238>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_14 = __this->___currentSeat;
 		NullCheck(L_14);
 		L_14->___currentOccupant = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
@@ -10960,17 +10933,17 @@ IL_0045:
 
 IL_0072:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:243>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:239>
 		__this->___currentSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentSeat), (void*)(SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL);
 	}
 
 IL_0079:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:247>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:243>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_15 = __this->___previousSeat;
 		DuckDragController_UpdateAffectedArea_m7DF34460AC337FF55FAAEF2DD0BF378C19D1660F(__this, L_15, (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL, (bool)0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:250>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:246>
 		BaseLevelManager_t3587163DF3E3603B458ED7883791C056616E5033* L_16 = __this->___introManager;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_17;
@@ -10981,7 +10954,7 @@ IL_0079:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:250>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:246>
 		BaseLevelManager_t3587163DF3E3603B458ED7883791C056616E5033* L_18 = __this->___introManager;
 		NullCheck(L_18);
 		BaseLevelManager_ForceHideTutorial_mDC95B13C5199C6C510645DFB06B118A348619254(L_18, NULL);
@@ -10989,11 +10962,11 @@ IL_0079:
 
 IL_00a0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:253>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:249>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_19;
 		L_19 = Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080(Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:254>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:250>
 		V_1 = L_19;
 		V_2 = 0;
 		goto IL_00e3;
@@ -11001,14 +10974,14 @@ IL_00a0:
 
 IL_00aa:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:254>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:250>
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_20 = V_1;
 		int32_t L_21 = V_2;
 		NullCheck(L_20);
 		int32_t L_22 = L_21;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
 		V_3 = L_23;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:256>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:252>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_24 = V_3;
 		NullCheck(L_24);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25 = L_24->___infoBubble;
@@ -11021,7 +10994,7 @@ IL_00aa:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:256>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:252>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_27 = V_3;
 		NullCheck(L_27);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28 = L_27->___infoBubble;
@@ -11031,11 +11004,11 @@ IL_00aa:
 
 IL_00c8:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:257>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:253>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_29 = V_3;
 		NullCheck(L_29);
 		DuckDragController_HidePointer_m0AB22A220D6CCE27360F80B2C24856F4CDB8F8A6(L_29, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:260>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:256>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_30 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_31;
@@ -11046,7 +11019,7 @@ IL_00c8:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:262>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:258>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_32 = V_3;
 		NullCheck(L_32);
 		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_32, (bool)0, (bool)1, NULL);
@@ -11060,7 +11033,7 @@ IL_00df:
 
 IL_00e3:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:254>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:250>
 		int32_t L_34 = V_2;
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_35 = V_1;
 		NullCheck(L_35);
@@ -11070,13 +11043,13 @@ IL_00e3:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:267>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:263>
 		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(__this, (bool)0, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:268>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:264>
 		__this->___hoveringOwnOrigin = (bool)0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:271>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:267>
 		DuckDragController_SetSpineAnimation_m6B4B353E70B4841FC8488249A6A44E42DC145066(__this, _stringLiteral75E2A0D8675870D8DAC7F557F20C62EDF787C242, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:274>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:270>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_36 = __this->___skeletonAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_37;
@@ -11087,7 +11060,7 @@ IL_00e3:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:276>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:272>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_38 = __this->___skeletonAnimation;
 		NullCheck(L_38);
 		Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* L_39 = ((SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A*)L_38)->___skeleton;
@@ -11097,7 +11070,7 @@ IL_00e3:
 
 IL_0128:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:280>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:276>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = __this->___icHandDrag;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_41;
@@ -11108,7 +11081,7 @@ IL_0128:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:280>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:276>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_42 = __this->___icHandDrag;
 		NullCheck(L_42);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_42, (bool)1, NULL);
@@ -11116,7 +11089,7 @@ IL_0128:
 
 IL_0142:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:281>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:277>
 		return;
 	}
 }
@@ -11153,14 +11126,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_EndDrag_m7223EC1CD5B5
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_12;
 	memset((&V_12), 0, sizeof(V_12));
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:285>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:281>
 		__this->___isDragging = (bool)0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:288>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:284>
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_0;
 		L_0 = Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080(Object_FindObjectsOfType_TisDuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A_m9663ADCA9CEC7CFCB79BB769611256F7E0091080_RuntimeMethod_var);
 		V_0 = L_0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:289>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:285>
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_1 = V_0;
 		V_1 = L_1;
 		V_2 = 0;
@@ -11169,13 +11142,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_EndDrag_m7223EC1CD5B5
 
 IL_0013:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:289>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:285>
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_2 = V_1;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:291>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:287>
 		NullCheck(L_5);
 		DuckDragController_SetSwapHighlight_mD1248EAAF467568844352653903AC391830E4EB5(L_5, (bool)0, (bool)0, NULL);
 		int32_t L_6 = V_2;
@@ -11184,7 +11157,7 @@ IL_0013:
 
 IL_0021:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:289>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:285>
 		int32_t L_7 = V_2;
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_8 = V_1;
 		NullCheck(L_8);
@@ -11194,10 +11167,10 @@ IL_0021:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:293>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:289>
 		__this->___currentHoveredDuck = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredDuck), (void*)(DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:296>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:292>
 		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_9 = __this->___currentAffectedSeats;
 		NullCheck(L_9);
 		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_10;
@@ -11222,17 +11195,17 @@ FINALLY_0054:
 
 IL_003c_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:296>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:292>
 				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_11;
 				L_11 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_3), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:298>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:294>
 				NullCheck(L_11);
 				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_11, (bool)0, NULL);
 			}
 
 IL_0049_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:296>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:292>
 				bool L_12;
 				L_12 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_3), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
 				if (L_12)
@@ -11252,11 +11225,11 @@ IL_0049_1:
 
 IL_0062:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:300>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:296>
 		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_13 = __this->___currentAffectedSeats;
 		NullCheck(L_13);
 		List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_inline(L_13, List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:303>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:299>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___icHandDrag;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_15;
@@ -11267,7 +11240,7 @@ IL_0062:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:303>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:299>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = __this->___icHandDrag;
 		NullCheck(L_16);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_16, (bool)0, NULL);
@@ -11275,7 +11248,7 @@ IL_0062:
 
 IL_0087:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:306>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:302>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_17 = __this->___currentHoveredSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_18;
@@ -11286,7 +11259,7 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:308>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:304>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_19 = __this->___currentHoveredSeat;
 		NullCheck(L_19);
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_20 = L_19->___currentOccupant;
@@ -11311,12 +11284,12 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:310>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:306>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_25 = __this->___currentHoveredSeat;
 		NullCheck(L_25);
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_26 = L_25->___currentOccupant;
 		V_4 = L_26;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:313>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:309>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_27 = __this->___previousSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_28;
@@ -11327,7 +11300,7 @@ IL_0087:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:317>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:313>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_29 = V_4;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_30 = V_4;
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_31 = __this->___previousSeat;
@@ -11342,20 +11315,20 @@ IL_0087:
 
 IL_00f0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:323>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:319>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = __this->___originalPosition;
 		V_5 = L_34;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:324>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:320>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_35 = V_4;
 		NullCheck(L_35);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = L_35->___originalPosition;
 		__this->___originalPosition = L_36;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:325>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:321>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_37 = V_4;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = V_5;
 		NullCheck(L_37);
 		L_37->___originalPosition = L_38;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:328>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:324>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_39 = V_4;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_40 = V_4;
 		NullCheck(L_40);
@@ -11368,7 +11341,7 @@ IL_00f0:
 
 IL_011d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:333>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:329>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_43 = __this->___currentHoveredSeat;
 		DuckDragController_SitOnSeat_m96B03D7F7AF5AC2C0E4CAD6D77A844D0D55F353D(__this, L_43, NULL);
 		return;
@@ -11376,13 +11349,13 @@ IL_011d:
 
 IL_012a:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:338>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:334>
 		V_6 = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:339>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:335>
 		V_7 = (bool)0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:341>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:337>
 		V_8 = (1.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:343>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:339>
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_44 = V_0;
 		V_1 = L_44;
 		V_2 = 0;
@@ -11391,14 +11364,14 @@ IL_012a:
 
 IL_013d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:343>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:339>
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_45 = V_1;
 		int32_t L_46 = V_2;
 		NullCheck(L_45);
 		int32_t L_47 = L_46;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_48 = (L_45)->GetAt(static_cast<il2cpp_array_size_t>(L_47));
 		V_9 = L_48;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:345>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:341>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
 		L_49 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_49);
@@ -11414,7 +11387,7 @@ IL_013d:
 		float L_55;
 		L_55 = Vector2_Distance_mBACBB1609E1894D68F882D86A93519E311810C89_inline(L_51, L_54, NULL);
 		V_10 = L_55;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:346>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:342>
 		float L_56 = V_10;
 		float L_57 = V_8;
 		if ((!(((float)L_56) < ((float)L_57))))
@@ -11423,7 +11396,7 @@ IL_013d:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:348>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:344>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_58 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_59;
@@ -11434,25 +11407,25 @@ IL_013d:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:350>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:346>
 		V_7 = (bool)1;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:351>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:347>
 		V_6 = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
 		goto IL_0184;
 	}
 
 IL_017d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:356>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:352>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_60 = V_9;
 		V_6 = L_60;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:357>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:353>
 		V_7 = (bool)0;
 	}
 
 IL_0184:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:359>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:355>
 		float L_61 = V_10;
 		V_8 = L_61;
 	}
@@ -11465,7 +11438,7 @@ IL_0188:
 
 IL_018c:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:343>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:339>
 		int32_t L_63 = V_2;
 		DuckDragControllerU5BU5D_t0E0C06A5854F49BA50E296BC16B93A8A2C0F73F2* L_64 = V_1;
 		NullCheck(L_64);
@@ -11475,7 +11448,7 @@ IL_018c:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:363>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:359>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_65 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_66;
@@ -11486,7 +11459,7 @@ IL_018c:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:365>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:361>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_67 = V_6;
 		NullCheck(L_67);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_68 = L_67->___currentSeat;
@@ -11499,7 +11472,7 @@ IL_018c:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:368>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:364>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_70 = __this->___previousSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_71;
@@ -11510,12 +11483,12 @@ IL_018c:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:372>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:368>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_72 = V_6;
 		NullCheck(L_72);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = L_72->___originalPosition;
 		__this->___originalPosition = L_73;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:373>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:369>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_74 = V_6;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_75 = V_6;
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_76 = __this->___previousSeat;
@@ -11525,7 +11498,7 @@ IL_018c:
 		NullCheck(L_74);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_78;
 		L_78 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_74, L_77, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:374>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:370>
 		RuntimeObject* L_79;
 		L_79 = DuckDragController_SnapBackToOrigin_mDE2AF10B74365CDD3BDA7A03FE809DD5B8D09AA0(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_80;
@@ -11535,20 +11508,20 @@ IL_018c:
 
 IL_01ec:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:379>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:375>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_81 = __this->___originalPosition;
 		V_11 = L_81;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:380>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:376>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_82 = V_6;
 		NullCheck(L_82);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_83 = L_82->___originalPosition;
 		__this->___originalPosition = L_83;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:381>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:377>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_84 = V_6;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_85 = V_11;
 		NullCheck(L_84);
 		L_84->___originalPosition = L_85;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:384>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:380>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_86 = V_6;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_87 = V_6;
 		NullCheck(L_87);
@@ -11557,7 +11530,7 @@ IL_01ec:
 		NullCheck(L_86);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_89;
 		L_89 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_86, L_88, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:385>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:381>
 		RuntimeObject* L_90;
 		L_90 = DuckDragController_SnapBackToOrigin_mDE2AF10B74365CDD3BDA7A03FE809DD5B8D09AA0(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_91;
@@ -11567,23 +11540,23 @@ IL_01ec:
 
 IL_0227:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:394>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:390>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_92 = __this->___originalPosition;
 		V_12 = L_92;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:395>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:391>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_93 = V_6;
 		NullCheck(L_93);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_94 = L_93->___originalPosition;
 		__this->___originalPosition = L_94;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:396>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:392>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_95 = V_6;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_96 = V_12;
 		NullCheck(L_95);
 		L_95->___originalPosition = L_96;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:398>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:394>
 		__this->___previousSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___previousSeat), (void*)(SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:399>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:395>
 		RuntimeObject* L_97;
 		L_97 = DuckDragController_SnapBackToOrigin_mDE2AF10B74365CDD3BDA7A03FE809DD5B8D09AA0(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_98;
@@ -11593,7 +11566,7 @@ IL_0227:
 
 IL_025a:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:405>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:401>
 		bool L_99 = V_7;
 		if (!L_99)
 		{
@@ -11601,10 +11574,10 @@ IL_025a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:408>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:404>
 		__this->___previousSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___previousSeat), (void*)(SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:409>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:405>
 		RuntimeObject* L_100;
 		L_100 = DuckDragController_SnapBackToOrigin_mDE2AF10B74365CDD3BDA7A03FE809DD5B8D09AA0(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_101;
@@ -11614,7 +11587,7 @@ IL_025a:
 
 IL_0273:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:411>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:407>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_102 = __this->___previousSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_103;
@@ -11625,7 +11598,7 @@ IL_0273:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:414>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:410>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_104 = __this->___previousSeat;
 		RuntimeObject* L_105;
 		L_105 = DuckDragController_FlyToSeat_mB44EC96179520622B202B0919F3851F8289B69C0(__this, L_104, NULL);
@@ -11636,12 +11609,12 @@ IL_0273:
 
 IL_0295:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:419>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:415>
 		RuntimeObject* L_107;
 		L_107 = DuckDragController_SnapBackToOrigin_mDE2AF10B74365CDD3BDA7A03FE809DD5B8D09AA0(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_108;
 		L_108 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_107, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:423>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:419>
 		return;
 	}
 }
@@ -11713,16 +11686,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SitOnSeat_m96B03D7F7A
 	memset((&V_3), 0, sizeof(V_3));
 	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* V_4 = NULL;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:527>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:523>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_0 = ___0_seat;
 		__this->___currentSeat = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentSeat), (void*)L_0);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:528>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:524>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_1 = ___0_seat;
 		NullCheck(L_1);
 		L_1->___currentOccupant = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___currentOccupant), (void*)__this);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:531>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:527>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_2 = __this->___skeletonAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -11733,13 +11706,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SitOnSeat_m96B03D7F7A
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:533>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:529>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_4 = __this->___skeletonAnimation;
 		NullCheck(L_4);
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_5;
 		L_5 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_4, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
 		V_2 = L_5;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:534>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:530>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_6 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_7;
@@ -11750,7 +11723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SitOnSeat_m96B03D7F7A
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:534>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:530>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_8 = V_2;
 		int32_t L_9 = __this->___originalSortingOrder;
 		NullCheck(L_8);
@@ -11759,14 +11732,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_SitOnSeat_m96B03D7F7A
 
 IL_003d:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:538>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:534>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_10 = ___0_seat;
 		NullCheck(L_10);
 		SeatController_SetHighlight_m01569DBE0ED1559467ABE0C5B7555DF4EDA3C718(L_10, (bool)0, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:539>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:535>
 		__this->___currentHoveredSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentHoveredSeat), (void*)(SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:541>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:537>
 		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_11 = __this->___currentAffectedSeats;
 		NullCheck(L_11);
 		Enumerator_t34FC2AFF1C9F5ED7FC70E7AC6257BD7E5DA323D5 L_12;
@@ -11791,17 +11764,17 @@ FINALLY_0071:
 
 IL_0059_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:541>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:537>
 				SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_13;
 				L_13 = Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_inline((&V_3), Enumerator_get_Current_m5F95A5EE591EEA581C13F539F0C640A4DF1C1AA5_RuntimeMethod_var);
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:543>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:539>
 				NullCheck(L_13);
 				SeatController_SetAffectedHighlight_m6C467883C07DAE687C5BD03FF30C40A5C17DDA14(L_13, (bool)0, NULL);
 			}
 
 IL_0066_1:
 			{
-				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:541>
+				//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:537>
 				bool L_14;
 				L_14 = Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6((&V_3), Enumerator_MoveNext_m1BDA51C7DE67D8BF242E0C78567A1181D32A45C6_RuntimeMethod_var);
 				if (L_14)
@@ -11821,11 +11794,11 @@ IL_0066_1:
 
 IL_007f:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:545>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:541>
 		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_15 = __this->___currentAffectedSeats;
 		NullCheck(L_15);
 		List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_inline(L_15, List_1_Clear_m4E3EE3F3FD37276AECBCD5608B8D1BA4A464B6B3_RuntimeMethod_var);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:548>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:544>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_16 = ___0_seat;
 		NullCheck(L_16);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
@@ -11837,22 +11810,22 @@ IL_007f:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
 		L_20 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_18, L_19, NULL);
 		V_0 = L_20;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:549>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:545>
 		(&V_0)->___z = (-1.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:550>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:546>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
 		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
 		NullCheck(L_21);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_21, L_22, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:551>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:547>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
 		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24;
 		L_24 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		NullCheck(L_23);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_23, L_24, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:554>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:550>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_25 = __this->___skeletonAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_26;
@@ -11863,13 +11836,13 @@ IL_007f:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:556>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:552>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_27 = __this->___skeletonAnimation;
 		NullCheck(L_27);
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_28;
 		L_28 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_27, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
 		V_4 = L_28;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:557>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:553>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_29 = V_4;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_30;
@@ -11880,7 +11853,7 @@ IL_007f:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:557>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:553>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_31 = V_4;
 		int32_t L_32 = __this->___originalSortingOrder;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_33;
@@ -11897,7 +11870,7 @@ IL_007f:
 
 IL_011a:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:561>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:557>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_37 = __this->___skeletonAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_38;
@@ -11908,13 +11881,13 @@ IL_011a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:563>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:559>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_39 = __this->___skeletonAnimation;
 		NullCheck(L_39);
 		Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* L_40 = ((SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A*)L_39)->___skeleton;
 		NullCheck(L_40);
 		Skeleton_SetAttachment_mF6D84478038FC8341291CC48162FA37F2365D21E(L_40, _stringLiteralE91F8FA2810E86C72E3A59AAE55E9156BFB5D255, (String_t*)NULL, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:565>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:561>
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_41 = __this->___skeletonAnimation;
 		NullCheck(L_41);
 		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_42 = L_41->___state;
@@ -11925,15 +11898,15 @@ IL_011a:
 
 IL_0156:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:569>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:565>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_44 = __this->___previousSeat;
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_45 = __this->___currentSeat;
 		DuckDragController_UpdateAffectedArea_m7DF34460AC337FF55FAAEF2DD0BF378C19D1660F(__this, L_44, L_45, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:574>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:570>
 		bool L_46;
 		L_46 = DuckDragController_CheckGlobalWinCondition_m255985B854C7B972BB2AD92A05FCEC907E6FA334(__this, NULL);
 		V_1 = L_46;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:575>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:571>
 		BaseLevelManager_t3587163DF3E3603B458ED7883791C056616E5033* L_47 = __this->___introManager;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_48;
@@ -11944,7 +11917,7 @@ IL_0156:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:577>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:573>
 		bool L_49 = V_1;
 		if (!L_49)
 		{
@@ -11952,7 +11925,7 @@ IL_0156:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:579>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:575>
 		BaseLevelManager_t3587163DF3E3603B458ED7883791C056616E5033* L_50 = __this->___introManager;
 		NullCheck(L_50);
 		VirtualActionInvoker0::Invoke(8, L_50);
@@ -11960,7 +11933,7 @@ IL_0156:
 
 IL_018c:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:582>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:578>
 		BaseLevelManager_t3587163DF3E3603B458ED7883791C056616E5033* L_51 = __this->___introManager;
 		NullCheck(L_51);
 		BaseLevelManager_OnDuckPlaced_mDF35CA4D6E713EAC460252CC353E46232EF468F2(L_51, NULL);
@@ -11968,7 +11941,7 @@ IL_018c:
 
 IL_0197:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:584>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:580>
 		return;
 	}
 }
@@ -11988,7 +11961,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_CheckAndShowMyWrongHi
 	String_t* V_2 = NULL;
 	int32_t V_3 = 0;
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:588>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:584>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_0 = __this->___currentSeat;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -12009,17 +11982,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController_CheckAndShowMyWrongHi
 
 IL_0016:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:588>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:584>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:590>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:586>
 		int32_t L_3;
 		L_3 = DuckDragController_GetFailedRequirementIndex_m1B01AA8FBF88A57FB8734A6C6CED927AFAC6E809(__this, NULL);
 		V_0 = L_3;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:591>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:587>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) == ((int32_t)(-1))))
 		{
@@ -12045,14 +12018,14 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:593>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:589>
 		List_1_tEC86547DC0CF065F4BF81591D75B85B273E37E30* L_9 = __this->___duckRules;
 		int32_t L_10 = V_0;
 		NullCheck(L_9);
 		DuckRequirementData_t663BE5CA5E49C4E328D129391F39A74B16E6AB60* L_11;
 		L_11 = List_1_get_Item_mBF9E5383E78BF60FE7C590E5D8A749A0DE2A2AAF(L_9, L_10, List_1_get_Item_mBF9E5383E78BF60FE7C590E5D8A749A0DE2A2AAF_RuntimeMethod_var);
 		V_1 = L_11;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:594>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:590>
 		DuckRequirementData_t663BE5CA5E49C4E328D129391F39A74B16E6AB60* L_12 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_13;
@@ -12063,18 +12036,18 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:596>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:592>
 		DuckRequirementData_t663BE5CA5E49C4E328D129391F39A74B16E6AB60* L_14 = V_1;
 		NullCheck(L_14);
 		String_t* L_15;
 		L_15 = DuckRequirementData_GetWrongHintText_m65DF5577742FA965910BEF7D37A4D7CBFB9602EA(L_14, __this, NULL);
 		V_2 = L_15;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:599>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:595>
 		DuckRequirementData_t663BE5CA5E49C4E328D129391F39A74B16E6AB60* L_16 = V_1;
 		NullCheck(L_16);
 		int32_t L_17 = L_16->___requirementType;
 		V_3 = L_17;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:600>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:596>
 		int32_t L_18 = V_3;
 		if ((!(((uint32_t)L_18) == ((uint32_t)3))))
 		{
@@ -12092,7 +12065,7 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:602>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:598>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_21 = __this->___targetFriend;
 		NullCheck(L_21);
 		DuckDragController_ShowPointer_mCE85E0C281F3DF4639FD457363ED864E22C4D2EF(L_21, (bool)0, NULL);
@@ -12101,7 +12074,7 @@ IL_0017:
 
 IL_0089:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:604>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:600>
 		int32_t L_22 = V_3;
 		if ((!(((uint32_t)L_22) == ((uint32_t)((int32_t)17)))))
 		{
@@ -12109,7 +12082,7 @@ IL_0089:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:606>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:602>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_23 = __this->___targetFriend;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_24;
@@ -12120,7 +12093,7 @@ IL_0089:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:606>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:602>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_25 = __this->___targetFriend;
 		NullCheck(L_25);
 		DuckDragController_ShowPointer_mCE85E0C281F3DF4639FD457363ED864E22C4D2EF(L_25, (bool)0, NULL);
@@ -12128,7 +12101,7 @@ IL_0089:
 
 IL_00a8:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:607>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:603>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_26 = __this->___targetFriend2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_27;
@@ -12139,7 +12112,7 @@ IL_00a8:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:607>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:603>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_28 = __this->___targetFriend2;
 		NullCheck(L_28);
 		DuckDragController_ShowPointer_mCE85E0C281F3DF4639FD457363ED864E22C4D2EF(L_28, (bool)0, NULL);
@@ -12147,7 +12120,7 @@ IL_00a8:
 
 IL_00c2:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:610>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:606>
 		String_t* L_29 = V_2;
 		bool L_30;
 		L_30 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_29, NULL);
@@ -12167,7 +12140,7 @@ IL_00c2:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:612>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:608>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_33 = __this->___typingCoroutine;
 		if (!L_33)
 		{
@@ -12175,14 +12148,14 @@ IL_00c2:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:612>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:608>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_34 = __this->___typingCoroutine;
 		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_34, NULL);
 	}
 
 IL_00ec:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:613>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:609>
 		String_t* L_35 = V_2;
 		RuntimeObject* L_36;
 		L_36 = DuckDragController_TypewriterEffect_m0BCC73467AE0DF5354CBC7EF0F277618FC57261C(__this, L_35, NULL);
@@ -12190,7 +12163,7 @@ IL_00ec:
 		L_37 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_36, NULL);
 		__this->___typingCoroutine = L_37;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___typingCoroutine), (void*)L_37);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:614>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:610>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = __this->___infoBubbleWrong;
 		NullCheck(L_38);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_38, (bool)1, NULL);
@@ -12198,7 +12171,7 @@ IL_00ec:
 
 IL_010b:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:618>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:614>
 		return;
 	}
 }
@@ -15878,7 +15851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DuckDragController__ctor_m11D3768983F52A
 		List_1__ctor_mCFD506BD61B9797893EFFC33F89A219BD17C92C9(L_6, List_1__ctor_mCFD506BD61B9797893EFFC33F89A219BD17C92C9_RuntimeMethod_var);
 		__this->___requirementTypes = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___requirementTypes), (void*)L_6);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:200>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:196>
 		List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE* L_7 = (List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE*)il2cpp_codegen_object_new(List_1_tA847E29F596B87CD8AB7CB4CB060AB5D0986C4AE_il2cpp_TypeInfo_var);
 		List_1__ctor_m695FF6539BC6D2224433B93A7D6CD9367F4B7135(L_7, List_1__ctor_m695FF6539BC6D2224433B93A7D6CD9367F4B7135_RuntimeMethod_var);
 		__this->___currentAffectedSeats = L_7;
@@ -16175,7 +16148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFlyToSeatU3Ed__52_MoveNext_mE907036A6
 IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:485>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:481>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_4 = V_1;
 		NullCheck(L_4);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_5 = L_4->___currentSeat;
@@ -16203,14 +16176,14 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:487>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:483>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_12 = V_1;
 		NullCheck(L_12);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_13 = L_12->___currentSeat;
 		NullCheck(L_13);
 		L_13->___currentOccupant = (DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&L_13->___currentOccupant), (void*)(DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A*)NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:488>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:484>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_14 = V_1;
 		NullCheck(L_14);
 		L_14->___currentSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
@@ -16219,11 +16192,11 @@ IL_001a:
 
 IL_0055:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:492>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:488>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_15 = V_1;
 		NullCheck(L_15);
 		DuckDragController_SetSpineAnimation_m6B4B353E70B4841FC8488249A6A44E42DC145066(L_15, _stringLiteral75E2A0D8675870D8DAC7F557F20C62EDF787C242, (bool)1, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:493>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:489>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_16 = V_1;
 		NullCheck(L_16);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_17 = L_16->___skeletonAnimation;
@@ -16236,7 +16209,7 @@ IL_0055:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:493>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:489>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_19 = V_1;
 		NullCheck(L_19);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_20 = L_19->___skeletonAnimation;
@@ -16248,7 +16221,7 @@ IL_0055:
 
 IL_0085:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:496>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:492>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_22 = V_1;
 		NullCheck(L_22);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_23 = L_22->___skeletonAnimation;
@@ -16261,7 +16234,7 @@ IL_0085:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:498>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:494>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_25 = V_1;
 		NullCheck(L_25);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_26 = L_25->___skeletonAnimation;
@@ -16269,7 +16242,7 @@ IL_0085:
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_27;
 		L_27 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_26, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
 		V_2 = L_27;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:499>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:495>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_28 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_29;
@@ -16280,7 +16253,7 @@ IL_0085:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:499>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:495>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_30 = V_2;
 		NullCheck(L_30);
 		Renderer_set_sortingOrder_m4C67F002AD68CA0D55D20D6B78CDED3DB24467DA(L_30, ((int32_t)100), NULL);
@@ -16288,9 +16261,9 @@ IL_0085:
 
 IL_00b0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:502>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:498>
 		__this->___U3CtimeU3E5__2 = (0.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:503>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:499>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_31 = V_1;
 		NullCheck(L_31);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
@@ -16299,7 +16272,7 @@ IL_00b0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
 		L_33 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_32, NULL);
 		__this->___U3CstartPosU3E5__3 = L_33;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:504>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:500>
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_34 = __this->___targetSeat;
 		NullCheck(L_34);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35;
@@ -16313,7 +16286,7 @@ IL_00b0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
 		L_39 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_36, L_38, NULL);
 		__this->___U3CtargetPosU3E5__4 = L_39;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:505>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:501>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_40 = V_1;
 		NullCheck(L_40);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
@@ -16327,7 +16300,7 @@ IL_00b0:
 
 IL_0103:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:509>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:505>
 		float L_43 = __this->___U3CtimeU3E5__2;
 		float L_44;
 		L_44 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -16335,16 +16308,16 @@ IL_0103:
 		NullCheck(L_45);
 		float L_46 = L_45->___snapBackSpeed;
 		__this->___U3CtimeU3E5__2 = ((float)il2cpp_codegen_add(L_43, ((float)il2cpp_codegen_multiply(L_44, L_46))));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:510>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:506>
 		float L_47 = __this->___U3CtimeU3E5__2;
 		float L_48;
 		L_48 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_47, NULL);
 		V_3 = L_48;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:511>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:507>
 		float L_49 = V_3;
 		float L_50 = V_3;
 		V_4 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract((1.0f), L_49)), ((float)il2cpp_codegen_subtract((1.0f), L_50))))));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:513>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:509>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_51 = V_1;
 		NullCheck(L_51);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52;
@@ -16356,7 +16329,7 @@ IL_0103:
 		L_56 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_53, L_54, L_55, NULL);
 		NullCheck(L_52);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_52, L_56, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:514>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:510>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_57 = V_1;
 		NullCheck(L_57);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_58;
@@ -16369,7 +16342,7 @@ IL_0103:
 		L_62 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_59, L_60, L_61, NULL);
 		NullCheck(L_58);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_58, L_62, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:516>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:512>
 		float L_63 = V_3;
 		if ((((float)L_63) >= ((float)(1.0f))))
 		{
@@ -16377,7 +16350,7 @@ IL_0103:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:517>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:513>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -16391,7 +16364,7 @@ IL_0192:
 
 IL_0199:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:507>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:503>
 		float L_64 = __this->___U3CtimeU3E5__2;
 		if ((((float)L_64) < ((float)(1.0f))))
 		{
@@ -16401,12 +16374,12 @@ IL_0199:
 
 IL_01a9:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:521>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:517>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_65 = V_1;
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_66 = __this->___targetSeat;
 		NullCheck(L_65);
 		DuckDragController_SitOnSeat_m96B03D7F7AF5AC2C0E4CAD6D77A844D0D55F353D(L_65, L_66, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:522>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:518>
 		return (bool)0;
 	}
 }
@@ -16504,7 +16477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSnapBackToOriginU3Ed__51_MoveNext_m5A
 IL_001a:
 	{
 		__this->___U3CU3E1__state = (-1);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:428>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:424>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_4 = V_1;
 		NullCheck(L_4);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_5 = L_4->___currentSeat;
@@ -16517,7 +16490,7 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:430>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:426>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_7 = V_1;
 		NullCheck(L_7);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_8 = L_7->___currentSeat;
@@ -16533,7 +16506,7 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:430>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:426>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_12 = V_1;
 		NullCheck(L_12);
 		SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C* L_13 = L_12->___currentSeat;
@@ -16544,7 +16517,7 @@ IL_001a:
 
 IL_004e:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:431>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:427>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_14 = V_1;
 		NullCheck(L_14);
 		L_14->___currentSeat = (SeatController_t0E94FAC4063750836DC68004CE0142695C38B48C*)NULL;
@@ -16553,7 +16526,7 @@ IL_004e:
 
 IL_0055:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:435>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:431>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_15 = V_1;
 		NullCheck(L_15);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_16 = L_15->___skeletonAnimation;
@@ -16566,7 +16539,7 @@ IL_0055:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:437>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:433>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_18 = V_1;
 		NullCheck(L_18);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_19 = L_18->___skeletonAnimation;
@@ -16574,7 +16547,7 @@ IL_0055:
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_20;
 		L_20 = Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB(L_19, Component_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m0EDA0079FA3617687C4A28623B79A37D618D9CFB_RuntimeMethod_var);
 		V_2 = L_20;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:438>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:434>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_21 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_22;
@@ -16585,7 +16558,7 @@ IL_0055:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:438>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:434>
 		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_23 = V_2;
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_24 = V_1;
 		NullCheck(L_24);
@@ -16602,7 +16575,7 @@ IL_0055:
 
 IL_00a1:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:441>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:437>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_30 = V_1;
 		NullCheck(L_30);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_31 = L_30->___skeletonAnimation;
@@ -16610,7 +16583,7 @@ IL_00a1:
 		Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* L_32 = ((SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A*)L_31)->___skeleton;
 		NullCheck(L_32);
 		Skeleton_SetToSetupPose_m1FD427BDA6A0C72F654B91CEC6ED3A497EEF6AB5(L_32, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:442>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:438>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_33 = V_1;
 		NullCheck(L_33);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_34 = L_33->___skeletonAnimation;
@@ -16618,7 +16591,7 @@ IL_00a1:
 		AnimationState_t0D97CF3E19AA7FBB3BB8B8D1C0CEC02461B67A41* L_35 = L_34->___state;
 		NullCheck(L_35);
 		AnimationState_ClearTracks_m804AF6A24F296A1A34841D147DFFBC80F91B4BCA(L_35, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:445>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:441>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_36 = V_1;
 		NullCheck(L_36);
 		String_t* L_37 = L_36->___initialAnimationName;
@@ -16645,7 +16618,7 @@ IL_00d5:
 IL_00db:
 	{
 		V_3 = G_B13_0;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:446>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:442>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_41 = V_1;
 		NullCheck(L_41);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_42 = L_41->___skeletonAnimation;
@@ -16659,9 +16632,9 @@ IL_00db:
 
 IL_00f0:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:449>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:445>
 		__this->___U3CtimeU3E5__2 = (0.0f);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:450>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:446>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_46 = V_1;
 		NullCheck(L_46);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_47;
@@ -16670,7 +16643,7 @@ IL_00f0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48;
 		L_48 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_47, NULL);
 		__this->___U3CstartPosU3E5__3 = L_48;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:451>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:447>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_49 = V_1;
 		NullCheck(L_49);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_50;
@@ -16684,7 +16657,7 @@ IL_00f0:
 
 IL_0122:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:456>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:452>
 		float L_52 = __this->___U3CtimeU3E5__2;
 		float L_53;
 		L_53 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -16692,16 +16665,16 @@ IL_0122:
 		NullCheck(L_54);
 		float L_55 = L_54->___snapBackSpeed;
 		__this->___U3CtimeU3E5__2 = ((float)il2cpp_codegen_add(L_52, ((float)il2cpp_codegen_multiply(L_53, L_55))));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:457>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:453>
 		float L_56 = __this->___U3CtimeU3E5__2;
 		float L_57;
 		L_57 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_56, NULL);
 		V_4 = L_57;
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:460>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:456>
 		float L_58 = V_4;
 		float L_59 = V_4;
 		V_5 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract((1.0f), L_58)), ((float)il2cpp_codegen_subtract((1.0f), L_59))))));
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:462>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:458>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_60 = V_1;
 		NullCheck(L_60);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_61;
@@ -16715,7 +16688,7 @@ IL_0122:
 		L_66 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_62, L_64, L_65, NULL);
 		NullCheck(L_61);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_61, L_66, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:463>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:459>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_67 = V_1;
 		NullCheck(L_67);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68;
@@ -16728,7 +16701,7 @@ IL_0122:
 		L_72 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_69, L_70, L_71, NULL);
 		NullCheck(L_68);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_68, L_72, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:465>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:461>
 		float L_73 = V_4;
 		if ((((float)L_73) >= ((float)(1.0f))))
 		{
@@ -16736,7 +16709,7 @@ IL_0122:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:466>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:462>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -16750,7 +16723,7 @@ IL_01b5:
 
 IL_01bc:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:454>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:450>
 		float L_74 = __this->___U3CtimeU3E5__2;
 		if ((((float)L_74) < ((float)(1.0f))))
 		{
@@ -16760,7 +16733,7 @@ IL_01bc:
 
 IL_01cc:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:468>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:464>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_75 = V_1;
 		NullCheck(L_75);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_76;
@@ -16770,7 +16743,7 @@ IL_01cc:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = L_77->___originalPosition;
 		NullCheck(L_76);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_76, L_78, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:469>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:465>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_79 = V_1;
 		NullCheck(L_79);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_80;
@@ -16779,7 +16752,7 @@ IL_01cc:
 		L_81 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		NullCheck(L_80);
 		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_80, L_81, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:472>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:468>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_82 = V_1;
 		NullCheck(L_82);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_83 = L_82->___skeletonAnimation;
@@ -16792,7 +16765,7 @@ IL_01cc:
 		}
 	}
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:474>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:470>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_85 = V_1;
 		NullCheck(L_85);
 		SkeletonAnimation_tA7637DB9E47845B3BFB091C272604F43BC71B29A* L_86 = L_85->___skeletonAnimation;
@@ -16804,11 +16777,11 @@ IL_01cc:
 
 IL_0215:
 	{
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:478>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:474>
 		DuckDragController_tC6C166CE52FEAD0444CDC196ED304DFD285D3B6A* L_88 = V_1;
 		NullCheck(L_88);
 		DuckDragController_UpdateFaceExpression_mD58F431A343F8003E70CB5EE5CCCF295CCE9A447(L_88, NULL);
-		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:479>
+		//<source_info:/Users/buiduy/Documents/MySeat/Assets/Scripts/Player/DuckController/DuckDragController_Input.cs:475>
 		return (bool)0;
 	}
 }

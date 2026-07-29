@@ -3398,8 +3398,6 @@ struct U3CStartU3Ed__11_tB1B72D72CEBEA173BE1695647DA7D4C81E00F6D4  : public Runt
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	HomeMapController_t13E5A8B7F7662A506E1664405CD3B59AF613995D* ___U3CU3E4__this;
-	int32_t ___U3CjustCompletedLevelU3E5__2;
-	int32_t ___U3CunlockedLevelU3E5__3;
 };
 struct U3CFlashRoutineU3Ed__9_t06B8259FE633B5CEED5647711FAAA434A8DDBB30  : public RuntimeObject
 {
@@ -3712,8 +3710,9 @@ struct U3CCoverScreenU3Ed__6_t4D133335BAB9D3F57ED0EF9D8718735946988A85  : public
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : public RuntimeObject
 {
@@ -3721,8 +3720,9 @@ struct U3CRevealScreenU3Ed__7_t95E8FCE51C84FDB4DBAF70645DFB2E2E597FF7D4  : publi
 	RuntimeObject* ___U3CU3E2__current;
 	SceneTransitionManager_tD01F6613CD559F2FDC031F89912659FB201F5011* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___U3CrtU3E5__2;
-	float ___U3CscreenHeightU3E5__3;
-	float ___U3CelapsedU3E5__4;
+	float ___U3CstartYU3E5__3;
+	float ___U3CendYU3E5__4;
+	float ___U3CelapsedU3E5__5;
 };
 struct U3CTransitionAndLoadU3Ed__9_tF423D7CB6A07F7A5F26065CA5E11E13DE21C74DA  : public RuntimeObject
 {
