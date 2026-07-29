@@ -16,7 +16,8 @@ MonoBehaviour:
     m_Code: en-GB
   m_SharedData: {fileID: 11400000, guid: 827f0a39296e34c90a0bedf3973d03de, type: 2}
   m_Metadata:
-    m_Items: []
+    m_Items:
+    - rid: 5062256646585843993
   m_TableData:
   - m_Id: 1549513252864
     m_Localized: I can sit anywhere
@@ -146,6 +147,17 @@ MonoBehaviour:
     m_Localized: This is not by the window
     m_Metadata:
       m_Items: []
+  - m_Id: 32740295565312
+    m_Localized: Level Race
+    m_Metadata:
+      m_Items:
+      - rid: 5062256646585843993
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 5062256646585843993
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 32740295565312

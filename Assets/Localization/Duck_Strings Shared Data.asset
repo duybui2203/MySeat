@@ -143,6 +143,10 @@ MonoBehaviour:
     m_Key: hint_wrong_WindowSeat
     m_Metadata:
       m_Items: []
+  - m_Id: 32740295565312
+    m_Key: ui_btn_level_race
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
