@@ -1,46 +1,68 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.EnhancedTouch;
 using Spine.Unity;
+using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch;
 
 public class DuckInputManager : MonoBehaviour
 {
     private DuckDragController currentDraggedDuck = null;
     private float dragThreshold = 20f;
     private Vector2 pointerDownPos;
-    private bool isPointerDown = false;
+    private Finger trackingFinger = null;
 
-    private bool hasLoggedNullPointer = false;
+    [Header("Tối ưu hóa (Optimization)")]
+    [Tooltip("Chọn đúng Layer của Vịt để bỏ qua việc quét các vật thể thừa (Ghế, Nền)")]
+    public LayerMask duckLayerMask = ~0; // Mặc định là All (Everything)
+    private Camera mainCamera;
+    
+    // Mảng cố định để chứa kết quả va chạm, KHÔNG tốn rác RAM (GC Allocation)
+    private Collider2D[] hitResults = new Collider2D[20]; 
 
-    void Update()
+    void Awake()
     {
-        if (Pointer.current == null) 
+        mainCamera = Camera.main; // Lưu sẵn Camera để tránh Unity phải đi tìm mỗi khi chạm
+    }
+
+    // 1. Đăng ký Event (Chỉ lắng nghe, không tốn CPU mỗi frame)
+    void OnEnable()
+    {
+        EnhancedTouchSupport.Enable();
+        Touch.onFingerDown += OnFingerDown;
+        Touch.onFingerMove += OnFingerMove;
+        Touch.onFingerUp += OnFingerUp;
+    }
+
+    // 2. Hủy đăng ký Event để dọn dẹp bộ nhớ
+    void OnDisable()
+    {
+        Touch.onFingerDown -= OnFingerDown;
+        Touch.onFingerMove -= OnFingerMove;
+        Touch.onFingerUp -= OnFingerUp;
+        EnhancedTouchSupport.Disable();
+    }
+
+    // 3. EVENT: Chỉ bắn ra đúng 1 lần khi có ngón tay CHẠM vào màn hình
+    private void OnFingerDown(Finger finger)
+    {
+        // Đang kéo vịt rồi thì bỏ qua các ngón tay khác chạm thêm vào
+        if (currentDraggedDuck != null) return;
+
+        Vector2 mousePos = finger.screenPosition;
+        // Dùng Camera đã cache (Nhanh hơn Camera.main)
+        Vector2 worldPos = mainCamera.ScreenToWorldPoint(mousePos);
+        
+        // Zero GC Allocation: Bắn tia quét và lưu kết quả vào mảng có sẵn (hitResults). Kèm theo lọc Layer.
+        int hitCount = Physics2D.OverlapPointNonAlloc(worldPos, hitResults, duckLayerMask.value);
+        
+        DuckDragController topDuck = null;
+        int maxOrder = int.MinValue;
+
+        for (int i = 0; i < hitCount; i++)
         {
-            if (!hasLoggedNullPointer)
+            if (hitResults[i].TryGetComponent<DuckDragController>(out var duck))
             {
-                Debug.Log("[DuckInputManager] 🚨 LỖI: Pointer.current bị NULL! Hệ thống New Input System chưa được kích hoạt hoặc thiết bị không có chuột/cảm ứng.");
-                hasLoggedNullPointer = true;
-            }
-            return;
-        }
-
-        // 1. POINTER DOWN (Chạm tay)
-        if (Pointer.current.press.wasPressedThisFrame)
-        {
-            Vector2 mousePos = Pointer.current.position.ReadValue();
-            Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
-            
-            // Dò tất cả các collider tại điểm chạm
-            Collider2D[] hits = Physics2D.OverlapPointAll(worldPos);
-            Debug.Log($"[DuckInputManager] 🖱️ Màn hình bị chạm tại {worldPos}. Tìm thấy {hits.Length} Colliders!");
-
-            DuckDragController topDuck = null;
-            int maxOrder = int.MinValue;
-
-            // Lọc ra con vịt nằm trên cùng bằng sortingOrder (Xuyên qua mọi cái ghế)
-            foreach(var hit in hits)
-            {
-                DuckDragController duck = hit.GetComponent<DuckDragController>();
-                if (duck != null && !duck.hasWon)
+                if (!duck.hasWon)
                 {
                     MeshRenderer mr = duck.skeletonAnimation != null ? duck.skeletonAnimation.GetComponent<MeshRenderer>() : null;
                     int order = mr != null ? mr.sortingOrder : 0;
@@ -51,58 +73,60 @@ public class DuckInputManager : MonoBehaviour
                     }
                 }
             }
+        }
 
-            if (topDuck != null)
+        if (topDuck != null)
+        {
+            Debug.Log($"[DuckInputManager EVENT] 🎯 Chọn trúng Vịt: {topDuck.gameObject.name}");
+            currentDraggedDuck = topDuck;
+            trackingFinger = finger;
+            pointerDownPos = mousePos;
+            currentDraggedDuck.OnManualPointerDown();
+        }
+    }
+
+    // 4. EVENT: Chỉ bắn ra liên tục khi ngón tay DI CHUYỂN (không di chuyển = không chạy)
+    private void OnFingerMove(Finger finger)
+    {
+        if (currentDraggedDuck != null && trackingFinger == finger)
+        {
+            Vector2 mousePos = finger.screenPosition;
+            
+            if (!currentDraggedDuck.isDragging)
             {
-                Debug.Log($"[DuckInputManager] ✅ Đã chọn được Vịt: {topDuck.gameObject.name} (SortingOrder cao nhất: {maxOrder})");
-                currentDraggedDuck = topDuck;
-                isPointerDown = true;
-                pointerDownPos = mousePos;
-                currentDraggedDuck.OnManualPointerDown();
+                // Nếu ngón tay trượt quá ngưỡng dragThreshold -> Bắt đầu nhấc vịt lên
+                if (Vector2.Distance(pointerDownPos, mousePos) > dragThreshold)
+                {
+                    if (currentDraggedDuck.introManager == null || currentDraggedDuck.introManager.CanDrag())
+                    {
+                        currentDraggedDuck.OnManualBeginDrag(mousePos);
+                    }
+                }
             }
             else
             {
-                Debug.Log($"[DuckInputManager] ❌ Nhấn trượt! Không trúng con Vịt nào hợp lệ.");
+                // Cập nhật tọa độ vịt theo tay
+                currentDraggedDuck.OnManualDrag(mousePos);
             }
         }
+    }
 
-        // 2. BEGIN DRAG (Bắt đầu kéo)
-        if (isPointerDown && currentDraggedDuck != null && !currentDraggedDuck.isDragging)
+    // 5. EVENT: Chỉ bắn ra đúng 1 lần khi NHẤC ngón tay lên
+    private void OnFingerUp(Finger finger)
+    {
+        if (currentDraggedDuck != null && trackingFinger == finger)
         {
-            Vector2 mousePos = Pointer.current.position.ReadValue();
-            if (Vector2.Distance(pointerDownPos, mousePos) > dragThreshold)
+            if (currentDraggedDuck.isDragging)
             {
-                if (currentDraggedDuck.introManager == null || currentDraggedDuck.introManager.CanDrag())
-                {
-                    currentDraggedDuck.OnManualBeginDrag(mousePos);
-                }
+                currentDraggedDuck.OnManualEndDrag();
             }
-        }
-
-        // 3. DRAG (Đang kéo)
-        if (currentDraggedDuck != null && currentDraggedDuck.isDragging)
-        {
-            Vector2 mousePos = Pointer.current.position.ReadValue();
-            currentDraggedDuck.OnManualDrag(mousePos);
-        }
-
-        // 4. POINTER UP (Thả tay)
-        if (Pointer.current.press.wasReleasedThisFrame)
-        {
-            if (currentDraggedDuck != null)
+            else
             {
-                if (currentDraggedDuck.isDragging)
-                {
-                    currentDraggedDuck.OnManualEndDrag();
-                }
-                else if (isPointerDown)
-                {
-                    // Nếu chỉ tap nhẹ mà không kéo
-                    currentDraggedDuck.ToggleInfoBubble();
-                }
-                currentDraggedDuck = null;
+                // Nếu chỉ tap nhẹ (không trượt quá dragThreshold) -> Hiện bong bóng thông tin
+                currentDraggedDuck.ToggleInfoBubble();
             }
-            isPointerDown = false;
+            currentDraggedDuck = null;
+            trackingFinger = null;
         }
     }
 }

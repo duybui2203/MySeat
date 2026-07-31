@@ -20,6 +20,9 @@ public class SplashLoading : MonoBehaviour
 
     void Start()
     {
+        // Khóa tốc độ khung hình ở mức 60 FPS cho toàn bộ game để đảm bảo độ mượt mà
+        Application.targetFrameRate = 60;
+
         // 1. Dọn dẹp dữ liệu nếu được yêu cầu
         if (clearDataOnLaunch)
         {

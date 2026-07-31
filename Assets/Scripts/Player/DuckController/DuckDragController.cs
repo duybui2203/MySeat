@@ -25,6 +25,21 @@ public enum DuckRequirementType
 
 public partial class DuckDragController : MonoBehaviour
 {
+    // --- CACHE TỐI ƯU HÓA TOÀN CỤC ---
+    public static System.Collections.Generic.List<DuckDragController> AllDucks = new System.Collections.Generic.List<DuckDragController>();
+    public static Camera CachedCamera;
+
+    void OnEnable()
+    {
+        if (!AllDucks.Contains(this)) AllDucks.Add(this);
+        if (CachedCamera == null) CachedCamera = Camera.main;
+    }
+
+    void OnDisable()
+    {
+        if (AllDucks.Contains(this)) AllDucks.Remove(this);
+    }
+
     [Header("--- CORE COMPONENTS ---")]
     public BaseLevelManager introManager;      // Kéo script Quản lý màn chơi (LevelIntroManager hoặc SubwayLevelManager) vào đây
     public SkeletonAnimation skeletonAnimation; // Kéo bộ Spine của con vịt vào đây

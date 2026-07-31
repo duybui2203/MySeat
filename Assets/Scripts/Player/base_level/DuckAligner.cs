@@ -18,7 +18,7 @@ public class DuckAligner : MonoBehaviour
         if (duckCount == 0) return;
 
         // Tìm điểm chính giữa màn hình theo trục X
-        Camera cam = Camera.main;
+        Camera cam = DuckDragController.CachedCamera != null ? DuckDragController.CachedCamera : Camera.main;
         float zDepth = Mathf.Abs(cam.transform.position.z);
         float centerX = cam.ScreenToWorldPoint(new Vector3(Screen.width / 2f, 0, zDepth)).x;
 

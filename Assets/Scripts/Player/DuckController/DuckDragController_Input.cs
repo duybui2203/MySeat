@@ -14,10 +14,17 @@ public partial class DuckDragController : MonoBehaviour
         // isPointerDown và pointerDownPos giờ đã được chuyển sang DuckInputManager
     }
 
+    private Vector3 targetPos;
+    private float targetTiltAngle = 0f;
+    private Coroutine dragAnimCoroutine;
+
     public void OnManualBeginDrag(Vector2 mousePos)
     {
         Debug.Log($"[{gameObject.name}] 🚀 OnManualBeginDrag (Bắt đầu nhấc lên)");
         if (hasWon) return;
+
+        Vector2 worldPos = DuckDragController.CachedCamera.ScreenToWorldPoint(mousePos);
+        targetPos = (Vector3)worldPos + dragOffset;
 
         StartDrag(mousePos);
     }
@@ -26,25 +33,11 @@ public partial class DuckDragController : MonoBehaviour
     {
         if (hasWon || !isDragging) return;
 
-        Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
+        Vector2 worldPos = DuckDragController.CachedCamera.ScreenToWorldPoint(mousePos);
         
-        // Bắt con vịt bay theo tay, giữ nguyên khoảng cách dragOffset (luôn cao hơn ngón tay)
-        transform.position = (Vector3)worldPos + dragOffset; 
-
-        // Không cập nhật vị trí bằng code nữa để icHandDrag tự đi theo Transform con của vịt
-
-        // --- TÍNH TOÁN VẬT LÝ QUÁN TÍNH ---
-        float deltaX = mousePos.x - lastMousePosition.x;
-        
-        // Kéo sang trái (delta âm) -> nghiêng qua phải (góc dương) và ngược lại
-        float tiltAngle = -deltaX * tiltMultiplier;
-        tiltAngle = Mathf.Clamp(tiltAngle, -maxTiltAngle, maxTiltAngle);
-        
-        // Dùng Lerp xoay trục Z từ từ để tạo cảm giác nặng/lơ lửng
-        targetRotation = new Vector3(0, 0, tiltAngle);
-        transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(targetRotation), Time.deltaTime * 10f);
-
-        lastMousePosition = mousePos;
+        // Thay vì ép vị trí ngay lập tức (gây giật), ta chỉ set mục tiêu (targetPos)
+        // Việc làm mượt (Lerp) sẽ do DragAnimationRoutine đảm nhiệm
+        targetPos = (Vector3)worldPos + dragOffset; 
 
         // --- HỆ THỐNG DÒ TÌM GHẾ BẰNG RAYCAST (Laser Béo) - Bắn từ tâm con vịt thay vì ngón tay ---
         RaycastHit2D[] hits = Physics2D.CircleCastAll(transform.position, raycastThickness, Vector2.zero);
@@ -123,7 +116,7 @@ public partial class DuckDragController : MonoBehaviour
         {
             // Dò dựa trên khoảng cách tới vị trí gốc (originalPosition) thay vì Collider,
             // để bắt được cả những ô vuông của vịt đang ngồi trên ghế.
-            DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+            var allDucks = DuckDragController.AllDucks;
             float minDistance = 1.0f; // Khoảng cách bắt dính
             
             foreach (var duck in allDucks)
@@ -178,16 +171,6 @@ public partial class DuckDragController : MonoBehaviour
         }
     }
 
-    void LateUpdate()
-    {
-        // Phải cập nhật vị trí ở LateUpdate để đảm bảo nó khóa chặt sau khi con vịt (parent) di chuyển
-        if (swapHighlightSquare != null && swapHighlightSquare.activeSelf)
-        {
-            Vector3 idealPos = originalPosition + new Vector3(squareInitialLocalPos.x * transform.localScale.x, squareInitialLocalPos.y * transform.localScale.y, 0);
-            swapHighlightSquare.transform.position = idealPos;
-            swapHighlightSquare.transform.rotation = Quaternion.identity;
-        }
-    }
 
     // Lưu lại cái ghế cũ trước khi bị nhấc bổng
     private SeatController previousSeat = null;
@@ -195,24 +178,37 @@ public partial class DuckDragController : MonoBehaviour
     private bool hoveringOwnOrigin = false;
     private System.Collections.Generic.List<SeatController> currentAffectedSeats = new System.Collections.Generic.List<SeatController>();
 
+    private SpriteRenderer swapHighlightSprite;
+    private Vector3 cachedSwapPos = Vector3.zero;
+    private bool isSwapCached = false;
+
     public void SetSwapHighlight(bool isHighlighted, bool isVisible)
     {
         if (swapHighlightSquare != null)
         {
+            if (!isSwapCached)
+            {
+                cachedSwapPos = originalPosition + new Vector3(squareInitialLocalPos.x * transform.localScale.x, squareInitialLocalPos.y * transform.localScale.y, 0);
+                swapHighlightSprite = swapHighlightSquare.GetComponent<SpriteRenderer>();
+                
+                // Cắt đứt hoàn toàn ô vuông khỏi con vịt (SetParent null). Nó sẽ nằm im tuyệt đối trên mặt đất.
+                swapHighlightSquare.transform.SetParent(null);
+                swapHighlightSquare.transform.position = cachedSwapPos;
+                swapHighlightSquare.transform.rotation = Quaternion.identity;
+                
+                if (swapHighlightSprite != null)
+                {
+                    swapHighlightSprite.sortingOrder = originalSortingOrder - 1;
+                }
+                isSwapCached = true;
+            }
+
             swapHighlightSquare.SetActive(isVisible);
 
-            // Bắt buộc ô vuông phải nằm ở vị trí gốc trên vỉa hè, cộng với tọa độ offset bạn đã kéo trong Inspector
-            Vector3 idealPos = originalPosition + new Vector3(squareInitialLocalPos.x * transform.localScale.x, squareInitialLocalPos.y * transform.localScale.y, 0);
-            swapHighlightSquare.transform.position = idealPos;
-            swapHighlightSquare.transform.rotation = Quaternion.identity;
-
-            SpriteRenderer sr = swapHighlightSquare.GetComponent<SpriteRenderer>();
-            if (sr != null)
+            if (swapHighlightSprite != null && isVisible)
             {
-                // Màu xanh nhạt khi chưa kéo vào, màu xanh đậm khi highlight
-                sr.color = isHighlighted ? new Color(0.1f, 0.5f, 1f, 1f) : new Color(0.6f, 0.8f, 1f, 0.8f);
-                // Đảm bảo ô vuông luôn nằm ngay sát dưới con vịt để không bị chìm xuống dưới đường
-                sr.sortingOrder = originalSortingOrder - 1;
+                // Chỉ đổi màu nếu nó đang được bật (đỡ tốn công đổi màu vô ích)
+                swapHighlightSprite.color = isHighlighted ? new Color(0.1f, 0.5f, 1f, 1f) : new Color(0.6f, 0.8f, 1f, 0.8f);
             }
         }
     }
@@ -242,11 +238,15 @@ public partial class DuckDragController : MonoBehaviour
         // Gọi các con vịt lân cận check lại mặt mũi (vì lỡ mình rời đi làm đứa khác vui/buồn)
         UpdateAffectedArea(previousSeat, null, false);
 
+        // Khởi động luồng (Coroutine) lo việc Animation Physics Mượt Mà
+        if (dragAnimCoroutine != null) StopCoroutine(dragAnimCoroutine);
+        dragAnimCoroutine = StartCoroutine(DragAnimationRoutine());
+
         // Ép tắt cái thông báo và cái bàn tay hướng dẫn
         if (introManager != null) introManager.ForceHideTutorial();
 
         // Ẩn tất cả bong bóng chat và mũi tên của các con vịt khác khi bắt đầu kéo
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        var allDucks = DuckDragController.AllDucks;
         foreach (var duck in allDucks)
         {
             if (duck.infoBubble != null) duck.infoBubble.SetActive(false);
@@ -271,9 +271,53 @@ public partial class DuckDragController : MonoBehaviour
         {
             skeletonAnimation.skeleton.SetAttachment("shadow", null);
         }
-
+        
         // Bật icon bàn tay
         if (icHandDrag != null) icHandDrag.SetActive(true);
+
+        // (Vẫn giữ Animator nếu có, nhưng thường Spine sẽ xài SkeletonAnimation)
+        // SetAnimatorBool("isDragging", true);
+    }
+
+    private System.Collections.IEnumerator DragAnimationRoutine()
+    {
+        Vector3 lastPos = transform.position;
+        targetTiltAngle = 0f;
+
+        while (isDragging)
+        {
+            // 1. Làm mượt vị trí: Tránh việc ngón tay rung nhẹ phần cứng gây giật vị trí
+            transform.position = Vector3.Lerp(transform.position, targetPos, Time.deltaTime * 25f);
+
+            // 2. Tính vận tốc mượt trong thế giới game (World Space) thay vì Pixel (Screen Space)
+            float deltaX = transform.position.x - lastPos.x;
+            lastPos = transform.position;
+
+            // Nhân hệ số to hơn vì deltaX theo World Space rất nhỏ. (Ví dụ 500f bù đắp cho pixel ratio)
+            float calculatedTilt = -deltaX * (tiltMultiplier * 400f);
+            
+            // 3. Làm mượt góc mục tiêu chống rung/giật (Jitter)
+            targetTiltAngle = Mathf.Lerp(targetTiltAngle, calculatedTilt, Time.deltaTime * 15f);
+            targetTiltAngle = Mathf.Clamp(targetTiltAngle, -maxTiltAngle, maxTiltAngle);
+            
+            // 4. Nội suy trục quay
+            targetRotation = new Vector3(0, 0, targetTiltAngle);
+            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(targetRotation), Time.deltaTime * 12f);
+
+            yield return null;
+        }
+
+        // Khi hạ cánh, từ từ xoay trả về thẳng đứng (0 độ)
+        while (!isDragging && Quaternion.Angle(transform.rotation, Quaternion.identity) > 0.1f)
+        {
+            transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.identity, Time.deltaTime * 15f);
+            yield return null;
+        }
+        
+        if (!isDragging)
+        {
+            transform.rotation = Quaternion.identity;
+        }
     }
 
     void EndDrag()
@@ -281,7 +325,7 @@ public partial class DuckDragController : MonoBehaviour
         isDragging = false;
         
         // Tắt tất cả ô vuông đổi chỗ của TẤT CẢ các vịt (bao gồm cả mình)
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        var allDucks = DuckDragController.AllDucks;
         foreach (var duck in allDucks)
         {
             duck.SetSwapHighlight(false, false);

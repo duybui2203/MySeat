@@ -5,7 +5,7 @@ public partial class DuckDragController : MonoBehaviour
 {
     private bool CheckGlobalWinCondition()
     {
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+        var allDucks = DuckDragController.AllDucks;
 
         // 1. Kiểm tra xem TẤT CẢ vịt đã ngồi và đã vui chưa?
         foreach (var duck in allDucks)

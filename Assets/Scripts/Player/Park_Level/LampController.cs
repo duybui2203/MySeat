@@ -25,30 +25,12 @@ public class LampController : MonoBehaviour
         }
     }
 
-    void Update()
-    {
-        // Kiểm tra người chơi chạm/click vào cái đèn
-        if (Pointer.current != null && Pointer.current.press.wasPressedThisFrame)
-        {
-            Vector2 mousePos = Pointer.current.position.ReadValue();
-            Vector2 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
-            
-            // Dùng Physics2D quét xem có chạm trúng BoxCollider2D nào không
-            Collider2D[] hits = Physics2D.OverlapPointAll(worldPos);
-            foreach(var hit in hits)
-            {
-                // Nếu bấm trúng chính object này HOẶC bấm trúng các object con (như lamp_park_0 có chứa collider)
-                if (hit != null && (hit.gameObject == this.gameObject || hit.transform.IsChildOf(this.transform)))
-                {
-                    ToggleLight();
-                    break; // Bấm trúng rồi thì thoát vòng lặp luôn
-                }
-            }
-        }
-    }
+    // Update() đã được gỡ bỏ để tối ưu hóa. Việc lắng nghe thao tác chạm sẽ do ParkManager đảm nhận.
 
-    private void ToggleLight()
+    public void ToggleLight()
     {
+        Debug.Log($"<color=cyan>[LampController]</color> Đèn <b>'{gameObject.name}'</b> vừa được click! Trạng thái chuyển từ {isOn} sang {!isOn}");
+        
         isOn = !isOn;
         UpdateLightEffect();
 
@@ -58,34 +40,39 @@ public class LampController : MonoBehaviour
         {
             parkManager.HideLampIntro();
         }
-        else
-        {
-            Debug.LogWarning("Không tìm thấy ParkManager trong Scene! Hãy kiểm tra xem GameManager đã được gắn script ParkManager chưa.");
-        }
 
         // Cập nhật trạng thái sáng/tối cho các ghế bị ảnh hưởng
+        Debug.Log($"<color=cyan>[LampController]</color> Đèn <b>'{gameObject.name}'</b> bắt đầu cập nhật {affectedSeats.Count} ghế bị ảnh hưởng...");
         foreach(var seat in affectedSeats)
         {
             if (seat != null)
             {
+                Debug.Log($"  -> Đang {(isOn ? "bật" : "tắt")} sáng cho ghế: <b>'{seat.gameObject.name}'</b> (Ghế này đang nằm trong cụm cha: <b>'{seat.transform.parent.name}'</b>)");
                 if (isOn) seat.AddLamp();
                 else seat.RemoveLamp();
             }
         }
 
-        // --- BÁO CHO TẤT CẢ VỊT ĐÁNH GIÁ LẠI SỰ HÀI LÒNG ---
-        // (Bởi vì đổi đèn có thể làm vịt đang vui thành buồn, hoặc ngược lại)
-        DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
-        foreach(var duck in allDucks)
+        // --- BÁO CHO CÁC VỊT BỊ ẢNH HƯỞNG ĐÁNH GIÁ LẠI ---
+        bool anyDuckAffected = false;
+        foreach (var seat in affectedSeats)
         {
-            duck.ReEvaluateFaceAndHint(); 
+            if (seat != null && seat.currentOccupant != null)
+            {
+                seat.currentOccupant.ReEvaluateFaceAndHint();
+                anyDuckAffected = true;
+            }
         }
         
         // --- KIỂM TRA ĐIỀU KIỆN THẮNG SAU KHI ĐỔI ĐÈN ---
-        // Nếu ngẫu nhiên bật đèn xong thỏa mãn điều kiện con cuối cùng -> Thắng luôn!
-        if (allDucks.Length > 0)
+        // Chỉ gọi kiểm tra nếu có ít nhất 1 con vịt bị ảnh hưởng (tránh gọi dư thừa)
+        if (anyDuckAffected)
         {
-            allDucks[0].CheckWinConditionAfterLampToggled();
+            DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>(); // Hoặc dùng DuckDragController.AllDucks nếu bạn có cache tĩnh
+            if (allDucks.Length > 0)
+            {
+                allDucks[0].CheckWinConditionAfterLampToggled();
+            }
         }
     }
 

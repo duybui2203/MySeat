@@ -48,6 +48,9 @@ public abstract class BaseLevelManager : MonoBehaviour
 
     protected virtual void Awake()
     {
+        // Đảm bảo 60fps nếu play thẳng từ Scene màn chơi (bỏ qua Splash)
+        Application.targetFrameRate = 60;
+
         if (PlaySceneUI.Instance != null)
         {
             topBar = PlaySceneUI.Instance.topBar;

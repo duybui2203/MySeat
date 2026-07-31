@@ -3,57 +3,61 @@ using UnityEngine;
 
 public partial class DuckDragController : MonoBehaviour
 {
+    // --- CACHE UI VISUALS ---
+    private TMPro.TMP_Text txtWrongBubble;
+    private Canvas canvasWrongBubble;
+    private UnityEngine.Rendering.SortingGroup sgWrongBubble;
+    
+    private Canvas canvasInfoBubble;
+    private UnityEngine.Rendering.SortingGroup sgInfoBubble;
+    private Transform bgImageInfoBubble;
+    private RectTransform containerRectInfoBubble;
+    
+    private UnityEngine.UI.Image pointerImage;
+    private SpriteRenderer pointerSprite;
+
+    private static WaitForSeconds typeWait = new WaitForSeconds(0.04f);
+    private static WaitForSeconds oneSecWait = new WaitForSeconds(1.0f);
+
     private Coroutine typingCoroutine;
 
     private IEnumerator TypewriterEffect(string message)
     {
-        // Tự động tìm TextMeshPro bên trong infoBubbleWrong (Dùng TMP_Text để hỗ trợ cả 3D Text và UI Text)
-        TMPro.TMP_Text txt = infoBubbleWrong.GetComponentInChildren<TMPro.TMP_Text>(true);
-        if (txt == null)
-        {
-            Debug.LogWarning("Chưa có TextMeshPro bên trong infoBubbleWrong!");
-            yield break;
-        }
+        if (txtWrongBubble == null) txtWrongBubble = infoBubbleWrong.GetComponentInChildren<TMPro.TMP_Text>(true);
+        if (txtWrongBubble == null) yield break;
 
-        // Bổ sung: Ép Bong bóng sai lên lớp trên (Dùng cho Canvas)
-        Canvas canvas = infoBubbleWrong.GetComponent<Canvas>();
-        if (canvas != null)
+        if (canvasWrongBubble == null) canvasWrongBubble = infoBubbleWrong.GetComponent<Canvas>();
+        if (canvasWrongBubble != null)
         {
-            canvas.overrideSorting = true;
-            canvas.sortingOrder = 100; // Đẩy hẳn lên 100 để đè vịt
+            canvasWrongBubble.overrideSorting = true;
+            canvasWrongBubble.sortingOrder = 100;
         }
         else
         {
-            // Dự phòng nếu không phải Canvas thì dùng SortingGroup
-            UnityEngine.Rendering.SortingGroup sg = infoBubbleWrong.GetComponent<UnityEngine.Rendering.SortingGroup>();
-            if (sg == null) sg = infoBubbleWrong.AddComponent<UnityEngine.Rendering.SortingGroup>();
-            sg.sortingOrder = 100;
+            if (sgWrongBubble == null) sgWrongBubble = infoBubbleWrong.GetComponent<UnityEngine.Rendering.SortingGroup>();
+            if (sgWrongBubble == null) sgWrongBubble = infoBubbleWrong.AddComponent<UnityEngine.Rendering.SortingGroup>();
+            sgWrongBubble.sortingOrder = 100;
         }
         
-        // SỬA LỖI Z-AXIS: Kéo Bong bóng nhô hẳn ra phía trước Camera để dứt điểm vụ bị đè
         Vector3 localPos = infoBubbleWrong.transform.localPosition;
-        localPos.z = -5f; // Trục Z càng âm thì càng gần mặt người chơi
+        localPos.z = -5f;
         infoBubbleWrong.transform.localPosition = localPos;
         infoBubbleWrong.SetActive(true);
-        txt.gameObject.SetActive(true);
+        txtWrongBubble.gameObject.SetActive(true);
         
-        // Hiển thị sẵn toàn bộ text ẩn để cố định khung Bubble không bị co dãn
-        txt.text = message;
-        txt.maxVisibleCharacters = 0;
+        txtWrongBubble.text = message;
+        txtWrongBubble.maxVisibleCharacters = 0;
 
-        // Hiệu ứng gõ từng chữ bằng cách hiện dần các ký tự từ trái qua phải
         for (int i = 0; i <= message.Length; i++)
         {
-            txt.maxVisibleCharacters = i;
-            yield return new WaitForSeconds(0.04f); // Tốc độ gõ chữ
+            txtWrongBubble.maxVisibleCharacters = i;
+            yield return typeWait; // Dùng biến tĩnh thay vì new WaitForSeconds mỗi chữ cái
         }
 
-        // Đợi 1 giây sau khi gõ xong
-        yield return new WaitForSeconds(1.0f);
+        yield return oneSecWait; // Dùng biến tĩnh thay vì new
 
-        // Ẩn đi và Reset
         infoBubbleWrong.SetActive(false);
-        txt.maxVisibleCharacters = 99999; 
+        txtWrongBubble.maxVisibleCharacters = 99999; 
     }
 
     [Header("--- HÌNH MŨI TÊN ---")]
@@ -70,21 +74,19 @@ public partial class DuckDragController : MonoBehaviour
             Transform arrowObj = pointDuck.transform.Find("arrow");
             if (arrowObj != null)
             {
-                // Kiểm tra xem mũi tên đang dùng Image (UI) hay SpriteRenderer (2D)
-                UnityEngine.UI.Image img = arrowObj.GetComponent<UnityEngine.UI.Image>();
-                if (img != null)
+                if (pointerImage == null && pointerSprite == null)
                 {
-                    if (isEnemy && arrowRed != null) img.sprite = arrowRed;
-                    else if (!isEnemy && arrowWhite != null) img.sprite = arrowWhite;
+                    pointerImage = arrowObj.GetComponent<UnityEngine.UI.Image>();
+                    if (pointerImage == null) pointerSprite = arrowObj.GetComponent<SpriteRenderer>();
                 }
-                else
+                
+                if (pointerImage != null)
                 {
-                    SpriteRenderer sr = arrowObj.GetComponent<SpriteRenderer>();
-                    if (sr != null)
-                    {
-                        if (isEnemy && arrowRed != null) sr.sprite = arrowRed;
-                        else if (!isEnemy && arrowWhite != null) sr.sprite = arrowWhite;
-                    }
+                    pointerImage.sprite = isEnemy ? arrowRed : arrowWhite;
+                }
+                else if (pointerSprite != null)
+                {
+                    pointerSprite.sprite = isEnemy ? arrowRed : arrowWhite;
                 }
             }
 
@@ -133,18 +135,17 @@ public partial class DuckDragController : MonoBehaviour
 
             if (!isActive) // Vừa được bật lên
             {
-                // Bổ sung: Ép Bong bóng gợi ý lên lớp trên (Dùng cho Canvas)
-                Canvas canvas = infoBubble.GetComponent<Canvas>();
-                if (canvas != null)
+                if (canvasInfoBubble == null) canvasInfoBubble = infoBubble.GetComponent<Canvas>();
+                if (canvasInfoBubble != null)
                 {
-                    canvas.overrideSorting = true;
-                    canvas.sortingOrder = 100;
+                    canvasInfoBubble.overrideSorting = true;
+                    canvasInfoBubble.sortingOrder = 100;
                 }
                 else
                 {
-                    UnityEngine.Rendering.SortingGroup sg = infoBubble.GetComponent<UnityEngine.Rendering.SortingGroup>();
-                    if (sg == null) sg = infoBubble.AddComponent<UnityEngine.Rendering.SortingGroup>();
-                    sg.sortingOrder = 100;
+                    if (sgInfoBubble == null) sgInfoBubble = infoBubble.GetComponent<UnityEngine.Rendering.SortingGroup>();
+                    if (sgInfoBubble == null) sgInfoBubble = infoBubble.AddComponent<UnityEngine.Rendering.SortingGroup>();
+                    sgInfoBubble.sortingOrder = 100;
                 }
                 
                 // SỬA LỖI Z-AXIS: Kéo Bong bóng nhô hẳn ra phía trước Camera
@@ -153,50 +154,50 @@ public partial class DuckDragController : MonoBehaviour
                 infoBubble.transform.localPosition = localPos;
 
                 // KIỂM TRA TRÀN MÀN HÌNH: Tính toán chính xác mép phải của bong bóng
-                if (Camera.main != null)
+                if (DuckDragController.CachedCamera != null)
                 {
-                    Transform bgImage = infoBubble.transform.Find("Bubble_Container/Background_Image");
-                    RectTransform containerRect = infoBubble.transform.Find("Bubble_Container")?.GetComponent<RectTransform>();
+                    if (bgImageInfoBubble == null) bgImageInfoBubble = infoBubble.transform.Find("Bubble_Container/Background_Image");
+                    if (containerRectInfoBubble == null) containerRectInfoBubble = infoBubble.transform.Find("Bubble_Container")?.GetComponent<RectTransform>();
 
-                    if (bgImage != null && containerRect != null)
+                    if (bgImageInfoBubble != null && containerRectInfoBubble != null)
                     {
                         float flipOffset = 100f; // Khoảng cách muốn dịch thêm sang trái khi lật
-                        float currentPosX = Mathf.Abs(containerRect.anchoredPosition.x); 
+                        float currentPosX = Mathf.Abs(containerRectInfoBubble.anchoredPosition.x); 
                         
                         // FIX LỖI CỘNG DỒN: Nếu trước đó bong bóng đã lật, currentPosX đang bị cộng thêm flipOffset
                         // Ta phải trừ nó ra để trả về tọa độ gốc ban đầu
-                        if (bgImage.localScale.x < 0)
+                        if (bgImageInfoBubble.localScale.x < 0)
                         {
                             currentPosX -= flipOffset;
                         }
                         
                         // 1. Tạm thời set về bên phải (trạng thái gốc) để đo đạc
-                        bgImage.localScale = new Vector3(1, 1, 1);
-                        containerRect.anchoredPosition = new Vector2(currentPosX, containerRect.anchoredPosition.y);
+                        bgImageInfoBubble.localScale = new Vector3(1, 1, 1);
+                        containerRectInfoBubble.anchoredPosition = new Vector2(currentPosX, containerRectInfoBubble.anchoredPosition.y);
                         
                         // Bắt buộc Canvas tính toán lại kích thước khung ngay lập tức
-                        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(containerRect);
+                        UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate(containerRectInfoBubble);
 
                         // 2. Lấy tọa độ 4 góc của Bubble_Container trong không gian
                         Vector3[] corners = new Vector3[4];
-                        containerRect.GetWorldCorners(corners);
+                        containerRectInfoBubble.GetWorldCorners(corners);
                         
                         // corners[2] là góc trên bên phải. Quy đổi góc này ra tọa độ màn hình
-                        Vector3 topRightScreen = Camera.main.WorldToScreenPoint(corners[2]);
+                        Vector3 topRightScreen = DuckDragController.CachedCamera.WorldToScreenPoint(corners[2]);
 
                         // 3. Nếu mép phải của bong bóng bị tràn ra khỏi màn hình (chừa 10 pixel an toàn)
                         if (topRightScreen.x > Screen.width - 10f)
                         {
                             // Lật ngược hình nền (cái đuôi bong bóng)
-                            bgImage.localScale = new Vector3(-1, 1, 1);
+                            bgImageInfoBubble.localScale = new Vector3(-1, 1, 1);
                             // Đẩy cụm bong bóng sang trái và cộng thêm phần dịch chuyển (flipOffset)
-                            containerRect.anchoredPosition = new Vector2(-currentPosX - flipOffset, containerRect.anchoredPosition.y);
+                            containerRectInfoBubble.anchoredPosition = new Vector2(-currentPosX - flipOffset, containerRectInfoBubble.anchoredPosition.y);
                         }
                     }
                 }
 
                 // Tắt tất cả bong bóng và mũi tên của các con Vịt khác trước
-                DuckDragController[] allDucks = FindObjectsOfType<DuckDragController>();
+                var allDucks = DuckDragController.AllDucks;
                 foreach (var duck in allDucks)
                 {
                     if (duck != this && duck.infoBubble != null)
