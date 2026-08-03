@@ -286,7 +286,8 @@ public class HomeMapController : MonoBehaviour
 
         // 5. CẬP NHẬT LẠI LIST GHẾ (BĂNG CHUYỀN - CONVEYOR BELT)
         // Hủy ghế số 1 (cũ) để user không thể cuộn xuống xem lại nữa
-        DestroyImmediate(generatedSeats[0].gameObject);
+        generatedSeats[0].gameObject.SetActive(false);
+        Destroy(generatedSeats[0].gameObject);
 
         // Dịch chuyển mảng (Ghế 2 thành Ghế 1, Ghế 3 thành Ghế 2...)
         for (int i = 0; i < generatedSeats.Length - 1; i++)

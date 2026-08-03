@@ -40,6 +40,14 @@ public partial class DuckDragController : MonoBehaviour
         if (AllDucks.Contains(this)) AllDucks.Remove(this);
     }
 
+    void OnDestroy()
+    {
+        if (skeletonAnimation != null)
+        {
+            skeletonAnimation.UpdateLocal -= OnSkeletonAnimationUpdateLocal;
+        }
+    }
+
     [Header("--- CORE COMPONENTS ---")]
     public BaseLevelManager introManager;      // Kéo script Quản lý màn chơi (LevelIntroManager hoặc SubwayLevelManager) vào đây
     public SkeletonAnimation skeletonAnimation; // Kéo bộ Spine của con vịt vào đây
@@ -123,15 +131,7 @@ public partial class DuckDragController : MonoBehaviour
             }
 
             // Phóng to bóng dưới chân vịt vì nó hơi nhỏ
-            skeletonAnimation.UpdateLocal += (anim) => 
-            {
-                var shadowBone = anim.Skeleton.FindBone("shadow");
-                if (shadowBone != null)
-                {
-                    shadowBone.ScaleX = 1.2f;
-                    shadowBone.ScaleY = 1.2f;
-                }
-            };
+            skeletonAnimation.UpdateLocal += OnSkeletonAnimationUpdateLocal;
         }
 
         // Tự động tìm ô vuông nếu bạn quên kéo thả vào Inspector
@@ -158,6 +158,16 @@ public partial class DuckDragController : MonoBehaviour
 
         // ÁP DỤNG KỊCH BẢN THOẠI VÀO UI CỦA CON VỊT NÀY
         ApplyHintProfile();
+    }
+
+    private void OnSkeletonAnimationUpdateLocal(ISkeletonAnimation anim)
+    {
+        var shadowBone = anim.Skeleton.FindBone("shadow");
+        if (shadowBone != null)
+        {
+            shadowBone.ScaleX = 1.2f;
+            shadowBone.ScaleY = 1.2f;
+        }
     }
 
     private void ApplyHintProfile()

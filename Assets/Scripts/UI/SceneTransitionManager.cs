@@ -126,8 +126,12 @@ public class SceneTransitionManager : MonoBehaviour
         // 1. Chờ màn đen che kín
         yield return StartCoroutine(CoverScreen());
         
-        // 2. Load Scene mới (Dùng Single để chắc chắn hủy vĩnh viễn Scene cũ khỏi RAM)
-        UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName, UnityEngine.SceneManagement.LoadSceneMode.Single);
+        // 2. Load Scene mới (Dùng Async để không bị giật lag/ANR)
+        AsyncOperation asyncLoad = UnityEngine.SceneManagement.SceneManager.LoadSceneAsync(sceneName, UnityEngine.SceneManagement.LoadSceneMode.Single);
+        while (!asyncLoad.isDone)
+        {
+            yield return null;
+        }
 
         // 3. Mở rèm (Có thể gọi ở Start của Scene mới cũng được, nhưng gọi luôn ở đây cho tiện)
         yield return StartCoroutine(RevealScreen());
