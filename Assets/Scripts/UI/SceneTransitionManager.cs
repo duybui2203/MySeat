@@ -118,6 +118,12 @@ public class SceneTransitionManager : MonoBehaviour
     /// </summary>
     public void LoadScene(string sceneName)
     {
+        // Khi bắt đầu chuyển cảnh (ví dụ bấm nút Play), tắt luôn Banner ngay lập tức cho đỡ vướng
+        if (AdManager.Instance != null)
+        {
+            AdManager.Instance.HideBannerAd();
+        }
+
         StartCoroutine(TransitionAndLoad(sceneName));
     }
 

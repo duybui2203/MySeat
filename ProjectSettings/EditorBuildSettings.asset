@@ -17,6 +17,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Player/PlayScene.unity
     guid: 6d182d242599a486eb0c9023d19766c8
+  - enabled: 1
+    path: Assets/MySeat_V2/Scenes/Gameplay.unity
+    guid: e9903ae2712444595918791958ee1942
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 168e86ab12c4e41a789256e711dd8a4a, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

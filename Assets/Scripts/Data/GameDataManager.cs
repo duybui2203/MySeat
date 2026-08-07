@@ -7,6 +7,7 @@ public static class GameDataManager
     private const string KEY_TOTAL_COINS = "TotalCoins";
     private const string KEY_HAS_SHOWN_DRAG_TUTORIAL = "HasShownDragTutorial";
     private const string KEY_CURRENT_PLAYING_LEVEL = "CurrentPlayingLevel";
+    private const string KEY_PENDING_COIN_REWARD = "PendingCoinReward";
 
     // 1. Level cao nhất đã mở khóa (Mặc định bắt đầu từ Level 1)
     public static int UnlockedLevel
@@ -28,6 +29,13 @@ public static class GameDataManager
     {
         get { return PlayerPrefs.GetInt(KEY_CURRENT_PLAYING_LEVEL, 1); }
         set { PlayerPrefs.SetInt(KEY_CURRENT_PLAYING_LEVEL, value); PlayerPrefs.Save(); }
+    }
+
+    // Tiền thưởng đang chờ được cộng (Sau khi xem ads xong hoặc ấn continue)
+    public static int PendingCoinReward
+    {
+        get { return PlayerPrefs.GetInt(KEY_PENDING_COIN_REWARD, 0); }
+        set { PlayerPrefs.SetInt(KEY_PENDING_COIN_REWARD, value); PlayerPrefs.Save(); }
     }
 
     // 4. Tổng số tiền (Coins)

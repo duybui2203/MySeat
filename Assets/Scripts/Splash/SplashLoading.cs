@@ -11,7 +11,7 @@ public class SplashLoading : MonoBehaviour
     public TextMeshProUGUI loadingText; // Khai báo dòng chữ cần tạo hiệu ứng
     
     [Header("Settings")]
-    public float loadingTime = 2f; // Thời gian chạy (2 giây)
+    public float loadingTime = 3f; // Thời gian chạy thanh Progress (3 giây)
     public string nextSceneName = "HomeScene"; // Tên scene tiếp theo
     
     [Header("--- DEV HACK ---")]
@@ -95,6 +95,37 @@ public class SplashLoading : MonoBehaviour
             Color finalColor = loadingText.color;
             finalColor.a = 1f; // Sáng rõ 100%
             loadingText.color = finalColor;
+        }
+
+        // --- TỐI ƯU HÓA OPEN ADS (BẢN CHUẨN MAIN THREAD) ---
+        // Thanh progress đã chạy xong 3s. Giờ kiểm tra xem quảng cáo đã có chưa.
+        // Nếu chưa có, bắt Main Thread đứng đợi thêm TỐI ĐA 3 GIÂY nữa.
+        float waitAdTimer = 0f;
+        while (AdManager.Instance != null && !AdManager.Instance.IsAppOpenAdAvailable && waitAdTimer < 3f)
+        {
+            waitAdTimer += Time.unscaledDeltaTime; // Dùng unscaled để đếm giây thực tế
+            yield return null;
+        }
+
+        // Nếu mạng tải xong (kể cả ngay lập tức sau 3s đầu, hoặc trong 3s chờ thêm), ta bật nó lên!
+        if (AdManager.Instance != null && AdManager.Instance.IsAppOpenAdAvailable && AdManager.Instance.isFirstLoad)
+        {
+            AdManager.Instance.isFirstLoad = false;
+#if !UNITY_EDITOR
+            AdManager.Instance.ShowAppOpenAd();
+            
+            // --- ĐIỂM CHỐT QUAN TRỌNG ---
+            // Bắt Splash Scene ĐỨNG IM CHỜ ĐỢI cho đến khi người chơi xem xong và bấm (X) tắt quảng cáo
+            while (AdManager.Instance.isShowingAppOpenAd)
+            {
+                yield return null;
+            }
+            
+            // Người chơi đã tắt quảng cáo xong, chờ thêm 1 tí cho êm rồi mới sang màn Home
+            yield return new WaitForSecondsRealtime(0.2f);
+#else
+            Debug.Log("Đã bỏ qua hiển thị Open Ads trên Editor để tránh lỗi Pause Game.");
+#endif
         }
 
         Debug.Log("Loading xong 100%! Chuẩn bị chuyển cảnh...");

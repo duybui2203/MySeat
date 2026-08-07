@@ -363,6 +363,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80c26a1643a3d41568fdb0241360eb00, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DuckInputManager
+  duckLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
 --- !u!4 &291615554
 Transform:
   m_ObjectHideFlags: 0
@@ -635,6 +638,104 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 531556995}
   m_CullTransparentMesh: 1
+--- !u!1 &532562870 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1055638496278427598, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+  m_PrefabInstance: {fileID: 1841944326}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &532562872 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3044107032783080400, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+  m_PrefabInstance: {fileID: 1841944326}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532562870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &532562874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532562870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a62b833c65d24d73873b03b029300fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonClickEffect
+  pressedScale: 0.9
+  animationSpeed: 20
+--- !u!114 &532562875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532562870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 532562872}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 532562876}
+        m_TargetAssemblyTypeName: WinPanelController, Assembly-CSharp
+        m_MethodName: OnX2RewardClicked
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &532562876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532562870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f513ce075e1f74f56866825aaddedc60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WinPanelController
 --- !u!1 &611484198 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8533106195330543063, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
@@ -669,17 +770,6 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 100
   m_TargetDisplay: 0
---- !u!114 &611484201 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7824567825831448362, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
-  m_PrefabInstance: {fileID: 1841944326}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 611484198}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f513ce075e1f74f56866825aaddedc60, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WinPanelController
 --- !u!114 &611484202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1020,7 +1110,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 611484201}
+      - m_Target: {fileID: 841472288}
         m_TargetAssemblyTypeName: WinPanelController, Assembly-CSharp
         m_MethodName: OnContinueClicked
         m_Mode: 1
@@ -1057,6 +1147,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &841472288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841472282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f513ce075e1f74f56866825aaddedc60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WinPanelController
 --- !u!1 &866126330
 GameObject:
   m_ObjectHideFlags: 0
@@ -2334,9 +2436,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1833143420}
     m_Modifications:
+    - target: {fileID: 3173810623332767886, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173810623332767886, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173810623332767886, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 449.95386
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173810623332767886, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50
+      objectReference: {fileID: 0}
     - target: {fileID: 6845726535428563033, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
       propertyPath: m_Sprite
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7102136573588394795, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7102136573588394795, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7102136573588394795, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 149.98462
+      objectReference: {fileID: 0}
+    - target: {fileID: 7102136573588394795, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50
+      objectReference: {fileID: 0}
+    - target: {fileID: 8292132543993793970, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8533106195330543063, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
       propertyPath: m_Name
@@ -2448,12 +2586,24 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8533106195330543063, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 611484202}
+    - targetCorrespondingSourceObject: {fileID: 1055638496278427598, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 532562876}
+    - targetCorrespondingSourceObject: {fileID: 1055638496278427598, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 532562875}
+    - targetCorrespondingSourceObject: {fileID: 1055638496278427598, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 532562874}
     - targetCorrespondingSourceObject: {fileID: 2205140762570787908, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 841472285}
     - targetCorrespondingSourceObject: {fileID: 2205140762570787908, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 841472284}
+    - targetCorrespondingSourceObject: {fileID: 2205140762570787908, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 841472288}
   m_SourcePrefab: {fileID: 100100000, guid: cf2ade5695e4f43de90b65fc8ba488e4, type: 3}
 --- !u!1 &1969900210
 GameObject:
@@ -2869,9 +3019,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelLoader
   levelPrefabs:
+  - {fileID: 2046660246992914132, guid: 5ecec2c79a17640b285b7f2ffd7bdc77, type: 3}
   - {fileID: 9044963122021295462, guid: 773d1c2fb1f0e49928c5f624473fcc90, type: 3}
   - {fileID: 3371657004038367784, guid: 5486864b07dfe4c26a1d63cf66294d8a, type: 3}
-  - {fileID: 2046660246992914132, guid: 5ecec2c79a17640b285b7f2ffd7bdc77, type: 3}
   - {fileID: 531691224567406878, guid: 8af11b6afac594cb3b163d2c9318bff1, type: 3}
   - {fileID: 73363539423420910, guid: ecbebf7e5f49b47ecb13c8d1bd746c47, type: 3}
   - {fileID: 5958273341864609340, guid: 800eef9bffa1b459da5f08e3e7e2e367, type: 3}
@@ -2966,6 +3116,10 @@ PrefabInstance:
     - target: {fileID: 3130624095834979160, guid: f1e626bfe63cb4574a5e470ef7e72d08, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3723444978660073000, guid: f1e626bfe63cb4574a5e470ef7e72d08, type: 3}
+      propertyPath: m_SortingOrder
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 7722309784038022803, guid: f1e626bfe63cb4574a5e470ef7e72d08, type: 3}
       propertyPath: m_Sprite

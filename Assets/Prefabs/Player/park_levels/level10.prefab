@@ -1689,9 +1689,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8244336911536300001}
     m_Modifications:
+    - target: {fileID: 305345828633557056, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat1_right
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426398342444873694, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat3_right
+      objectReference: {fileID: 0}
     - target: {fileID: 5881181556767987711, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
       propertyPath: m_Name
       value: seat_dai_park_right
+      objectReference: {fileID: 0}
+    - target: {fileID: 7953249191068033135, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat2_right
       objectReference: {fileID: 0}
     - target: {fileID: 8603729454809974376, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2422,9 +2434,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8244336911536300001}
     m_Modifications:
+    - target: {fileID: 305345828633557056, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat1_left
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426398342444873694, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat3_left
+      objectReference: {fileID: 0}
     - target: {fileID: 5881181556767987711, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
       propertyPath: m_Name
       value: seat_dai_park_left
+      objectReference: {fileID: 0}
+    - target: {fileID: 7953249191068033135, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
+      propertyPath: m_Name
+      value: Seat2_left
       objectReference: {fileID: 0}
     - target: {fileID: 8603729454809974376, guid: 1df37114295ef4e1ba120a78fc22d84f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3525,7 +3549,7 @@ PrefabInstance:
       objectReference: {fileID: 7206675351142948562}
     - target: {fileID: 2128710148039236533, guid: 939f54549cb884c5680d59dbcfdda51f, type: 3}
       propertyPath: m_Name
-      value: Lamp_right
+      value: Lamp_left
       objectReference: {fileID: 0}
     - target: {fileID: 2128710148039236533, guid: 939f54549cb884c5680d59dbcfdda51f, type: 3}
       propertyPath: m_IsActive
@@ -3602,9 +3626,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8923731372955865864}
     m_Modifications:
+    - target: {fileID: 4042208873320729126, guid: d7bc64bcc14e147f4b2735591e575410, type: 3}
+      propertyPath: m_Name
+      value: Seat1_couple
+      objectReference: {fileID: 0}
     - target: {fileID: 4241101660755540873, guid: d7bc64bcc14e147f4b2735591e575410, type: 3}
       propertyPath: m_Name
       value: seat_couple_park_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4336754874932433382, guid: d7bc64bcc14e147f4b2735591e575410, type: 3}
+      propertyPath: m_Name
+      value: Seat2_couple
       objectReference: {fileID: 0}
     - target: {fileID: 4815198481484818046, guid: d7bc64bcc14e147f4b2735591e575410, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5036,7 +5068,7 @@ PrefabInstance:
       objectReference: {fileID: 8447679849912371921}
     - target: {fileID: 2128710148039236533, guid: 939f54549cb884c5680d59dbcfdda51f, type: 3}
       propertyPath: m_Name
-      value: Lamp_left
+      value: Lamp_right
       objectReference: {fileID: 0}
     - target: {fileID: 2770207742987314855, guid: 939f54549cb884c5680d59dbcfdda51f, type: 3}
       propertyPath: m_IsActive
