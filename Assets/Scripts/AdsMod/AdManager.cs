@@ -92,6 +92,9 @@ public class AdManager : MonoBehaviour
     // ================= BANNER ADS =================
     public void ShowBannerAd()
     {
+        if (GameDataManager.IsNoAds || !GameDataManager.IsRemoteAdsEnabled) return;
+
+
         // TRICK TRÁNH GIẬT UI: Dùng lại chiều cao của Banner lần trước lưu trong bộ nhớ
         // để đẩy UI lên NGAY LẬP TỨC tạo khoảng trống, trong lúc chờ mạng load Banner về.
         float savedHeight = PlayerPrefs.GetFloat("SavedBannerHeight", 0f);
@@ -155,6 +158,8 @@ public class AdManager : MonoBehaviour
     // ================= INTERSTITIAL ADS (FULL) =================
     public void LoadInterstitialAd()
     {
+        if (GameDataManager.IsNoAds || !GameDataManager.IsRemoteAdsEnabled) return;
+
         if (_interstitialAd != null)
         {
             _interstitialAd.Destroy();
@@ -189,6 +194,13 @@ public class AdManager : MonoBehaviour
 
     public void ShowInterstitialAd(Action onClosed = null)
     {
+        if (GameDataManager.IsNoAds || !GameDataManager.IsRemoteAdsEnabled)
+        {
+            Debug.Log("[AdManager] Bỏ qua Interstitial (Do đã mua NoAds hoặc Remote Config tắt).");
+            onClosed?.Invoke();
+            return;
+        }
+
         if (_interstitialAd != null && _interstitialAd.CanShowAd())
         {
             Debug.Log("[AdManager] 🚀 Bắn Interstitial Ad lên màn hình!");
@@ -263,6 +275,8 @@ public class AdManager : MonoBehaviour
     // ================= APP OPEN ADS =================
     public void LoadAppOpenAd()
     {
+        if (GameDataManager.IsNoAds || !GameDataManager.IsRemoteAdsEnabled) return;
+
         if (_appOpenAd != null)
         {
             _appOpenAd.Destroy();
@@ -297,6 +311,8 @@ public class AdManager : MonoBehaviour
 
     public void ShowAppOpenAd()
     {
+        if (GameDataManager.IsNoAds || !GameDataManager.IsRemoteAdsEnabled) return;
+
         if (_appOpenAd != null && _appOpenAd.CanShowAd() && DateTime.Now < _appOpenExpireTime)
         {
             Debug.Log("[AdManager] 🚀 Bắn App Open Ad lên màn hình!");

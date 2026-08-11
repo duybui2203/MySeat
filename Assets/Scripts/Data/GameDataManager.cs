@@ -38,6 +38,23 @@ public static class GameDataManager
         set { PlayerPrefs.SetInt(KEY_PENDING_COIN_REWARD, value); PlayerPrefs.Save(); }
     }
 
+    public static int CurrentLevel
+    {
+        get => PlayerPrefs.GetInt("CurrentLevel", 1);
+        set => PlayerPrefs.SetInt("CurrentLevel", value);
+    }
+
+    // --- IAP Settings ---
+    public static bool IsNoAds
+    {
+        get => PlayerPrefs.GetInt("IsNoAds", 0) == 1;
+        set => PlayerPrefs.SetInt("IsNoAds", value ? 1 : 0);
+    }
+
+    // --- Remote Config Settings ---
+    public static bool IsRemoteAdsEnabled { get; set; } = true;
+    public static int RemoteLevelRewardCoin { get; set; } = 10;
+
     // 4. Tổng số tiền (Coins)
     public static int TotalCoins
     {

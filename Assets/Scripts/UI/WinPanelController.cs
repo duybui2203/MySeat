@@ -6,23 +6,27 @@ public class WinPanelController : MonoBehaviour
     // Hàm này sẽ được gán vào sự kiện OnClick() của Nút Continue
     public void OnContinueClicked()
     {
+        int baseReward = GameDataManager.RemoteLevelRewardCoin;
+        
         if (AdManager.Instance != null)
         {
             // Bấm Continue thì hiện Ads Full (Interstitial), tắt ads thì chạy tiếp luồng bình thường
             AdManager.Instance.ShowInterstitialAd(onClosed: () => 
             {
-                ProceedToHome(10); // Nhận 10 vàng
+                ProceedToHome(baseReward); // Nhận vàng theo Remote Config
             });
         }
         else
         {
-            ProceedToHome(10);
+            ProceedToHome(baseReward);
         }
     }
 
     // Hàm này sẽ được gán vào sự kiện OnClick() của Nút X2 Reward
     public void OnX2RewardClicked()
     {
+        int baseReward = GameDataManager.RemoteLevelRewardCoin;
+        
         if (AdManager.Instance != null)
         {
             bool isRewarded = false;
@@ -33,15 +37,15 @@ public class WinPanelController : MonoBehaviour
                 },
                 onClosed: () => 
                 {
-                    // Đóng ads xong thì về Home, nếu có xem thành công thì x2 vàng (20), còn nếu tắt ngang thì chỉ được 10 vàng
-                    ProceedToHome(isRewarded ? 20 : 10);
+                    // Đóng ads xong thì về Home, nếu có xem thành công thì x2 vàng, còn nếu tắt ngang thì x1
+                    ProceedToHome(isRewarded ? baseReward * 2 : baseReward);
                 }
             );
         }
         else
         {
-            // Nếu không có ads (hoặc mạng lỗi) thì luồng bình thường, user yêu cầu x2 reward vẫn được 20 vàng
-            ProceedToHome(20);
+            // Nếu không có ads (hoặc mạng lỗi) thì luồng bình thường, user yêu cầu x2 reward vẫn được x2
+            ProceedToHome(baseReward * 2);
         }
     }
 

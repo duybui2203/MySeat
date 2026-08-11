@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186296564000",
+    "project_id": "myseat-c2d11",
+    "storage_bucket": "myseat-c2d11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186296564000:android:fb8dd10ef4f93401727f45",
+        "android_client_info": {
+          "package_name": "com.buiduy.myseat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUbdK5szb5q_VfU_cC0pXXEQCz_XjMC64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
