@@ -4711,7 +4711,7 @@ void MeshAssignmentDelegateSingle_Invoke_m6BEFF111A1D02F7FE1049738E23129CC644B8A
 	typedef void (*FunctionPointerType) (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_mesh, ___1_graphicMaterial, ___2_texture, method);
 }
-// Method Definition Index: 94259
+// Method Definition Index: 94325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateSingle__ctor_m64410568C7A74DCABFC6BE480492EC062ADDCD13 (MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -4748,13 +4748,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateSingle__ctor_m6441
 	}
 	__this->___extra_arg = (intptr_t)&MeshAssignmentDelegateSingle_Invoke_m6BEFF111A1D02F7FE1049738E23129CC644B8ABC_Multicast;
 }
-// Method Definition Index: 94260
+// Method Definition Index: 94326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateSingle_Invoke_m6BEFF111A1D02F7FE1049738E23129CC644B8ABC (MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_graphicMaterial, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___2_texture, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_mesh, ___1_graphicMaterial, ___2_texture, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94261
+// Method Definition Index: 94327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshAssignmentDelegateSingle_BeginInvoke_mCAD77E558F9667D56FC6115D6C79664662026FE7 (MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_graphicMaterial, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___2_texture, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_callback, RuntimeObject* ___4_object, const RuntimeMethod* method) 
 {
 	void *__d_args[4] = {0};
@@ -4763,7 +4763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshAssignmentDelegateSingle_B
 	__d_args[2] = ___2_texture;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_callback, (RuntimeObject*)___4_object);
 }
-// Method Definition Index: 94262
+// Method Definition Index: 94328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateSingle_EndInvoke_mD5AD3274D0D1390D49AD1C0778D4838DF3F7738A (MeshAssignmentDelegateSingle_t447849DCB2A18D9EA18ECBA24FCAF4C32F84EBF9* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -4797,7 +4797,7 @@ void MeshAssignmentDelegateMultiple_Invoke_m538A5CD4BAB31C0A83EB83B162079164DE12
 	typedef void (*FunctionPointerType) (int32_t, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689*, MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D*, TextureU5BU5D_t0C3F884241E8243E791A31B920CAA89212888E46*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_meshCount, ___1_meshes, ___2_graphicMaterials, ___3_textures, method);
 }
-// Method Definition Index: 94263
+// Method Definition Index: 94329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateMultiple__ctor_mBF094B547BEDBDE31785CD6AC19A457F1E711150 (MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -4826,13 +4826,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateMultiple__ctor_mBF
 	}
 	__this->___extra_arg = (intptr_t)&MeshAssignmentDelegateMultiple_Invoke_m538A5CD4BAB31C0A83EB83B162079164DE1224AC_Multicast;
 }
-// Method Definition Index: 94264
+// Method Definition Index: 94330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateMultiple_Invoke_m538A5CD4BAB31C0A83EB83B162079164DE1224AC (MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395* __this, int32_t ___0_meshCount, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___1_meshes, MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___2_graphicMaterials, TextureU5BU5D_t0C3F884241E8243E791A31B920CAA89212888E46* ___3_textures, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689*, MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D*, TextureU5BU5D_t0C3F884241E8243E791A31B920CAA89212888E46*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_meshCount, ___1_meshes, ___2_graphicMaterials, ___3_textures, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94265
+// Method Definition Index: 94331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshAssignmentDelegateMultiple_BeginInvoke_m02B492419115CEE5919AE9EEE5E63DE1C5344EC7 (MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395* __this, int32_t ___0_meshCount, MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___1_meshes, MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D* ___2_graphicMaterials, TextureU5BU5D_t0C3F884241E8243E791A31B920CAA89212888E46* ___3_textures, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_callback, RuntimeObject* ___5_object, const RuntimeMethod* method) 
 {
 	void *__d_args[5] = {0};
@@ -4842,7 +4842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshAssignmentDelegateMultiple
 	__d_args[3] = ___3_textures;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_callback, (RuntimeObject*)___5_object);
 }
-// Method Definition Index: 94266
+// Method Definition Index: 94332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshAssignmentDelegateMultiple_EndInvoke_m62EE555BB35A9CE84780372046EA0280C9ABF380 (MeshAssignmentDelegateMultiple_tA6DCF62F784D585A0009906E8ABAC425871E3395* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -4897,7 +4897,7 @@ void SkeletonRendererDelegate_Invoke_m40DF297FDFB33E63867AA73F6324A40D7EB2E6D1_O
 	NullCheck(___0_skeletonGraphic);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_skeletonGraphic);
 }
-// Method Definition Index: 94267
+// Method Definition Index: 94333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate__ctor_m382555DC2F7A64AE78B08B22AFC891566E61DB88 (SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -4950,20 +4950,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate__ctor_m382555DC
 	}
 	__this->___extra_arg = (intptr_t)&SkeletonRendererDelegate_Invoke_m40DF297FDFB33E63867AA73F6324A40D7EB2E6D1_Multicast;
 }
-// Method Definition Index: 94268
+// Method Definition Index: 94334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_Invoke_m40DF297FDFB33E63867AA73F6324A40D7EB2E6D1 (SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* __this, SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* ___0_skeletonGraphic, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_skeletonGraphic, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94269
+// Method Definition Index: 94335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SkeletonRendererDelegate_BeginInvoke_m7DFC9C24808699C8035364775B14F03460DEFDD8 (SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* __this, SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* ___0_skeletonGraphic, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_skeletonGraphic;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94270
+// Method Definition Index: 94336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_EndInvoke_m668E32416B7E75CE883EDCC39CEF38591C15216F (SkeletonRendererDelegate_tF00A46D09906FA01EB8DC11B3306FE0E7C3A8A1C* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -5018,7 +5018,7 @@ void InstructionDelegate_Invoke_m3936252400C291859EEFCB06A360882A2CA7C96F_OpenGe
 	NullCheck(___0_instruction);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_instruction);
 }
-// Method Definition Index: 94271
+// Method Definition Index: 94337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate__ctor_m9CEBEE9E473EE3894E39D55C167B61DC368A9192 (InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -5071,20 +5071,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate__ctor_m9CEBEE9E473EE
 	}
 	__this->___extra_arg = (intptr_t)&InstructionDelegate_Invoke_m3936252400C291859EEFCB06A360882A2CA7C96F_Multicast;
 }
-// Method Definition Index: 94272
+// Method Definition Index: 94338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate_Invoke_m3936252400C291859EEFCB06A360882A2CA7C96F (InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_instruction, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94273
+// Method Definition Index: 94339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InstructionDelegate_BeginInvoke_mAF8B93582028592E77F0709AE6FD6BA62FA55C01 (InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_instruction;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94274
+// Method Definition Index: 94340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate_EndInvoke_mD8A3C9EFFEF9B1DDB05390290B32406361CF6149 (InstructionDelegate_t988293D7248CB8357CB32A3E01420AB3BDAAD060* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -5097,7 +5097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate_EndInvoke_mD8A3C9EFF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94275
+// Method Definition Index: 94341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* SkeletonMecanim_get_Translator_mD755CDF71B40A45102D28B37A829799F34292C58 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5106,7 +5106,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MecanimTranslator_t5800213863911163AA0614B23B
 		return L_0;
 	}
 }
-// Method Definition Index: 94276
+// Method Definition Index: 94342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add__OnAnimationRebuild_m4438CDB9734322F0A0F18122AC6AB6A783E99C4B (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5149,7 +5149,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94277
+// Method Definition Index: 94343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove__OnAnimationRebuild_m1501E870BF11F928FD644F9AE9BB701CC7291F6E (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5192,7 +5192,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94278
+// Method Definition Index: 94344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add__BeforeApply_m1F58384647D27FDF206B1859E554FE064CD1D145 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5235,7 +5235,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94279
+// Method Definition Index: 94345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove__BeforeApply_mE1B23A7659C1598606896B47C4F3A89871CEA795 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5278,7 +5278,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94280
+// Method Definition Index: 94346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add__UpdateLocal_m07F16F7281EE9C7746C9152497132044EBA95CC5 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5321,7 +5321,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94281
+// Method Definition Index: 94347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove__UpdateLocal_m133491BA8601ED7DAC70BB57A31ECE3034CA5DB0 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5364,7 +5364,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94282
+// Method Definition Index: 94348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add__UpdateWorld_m96484118EA579DFF152087B95096AAA82770E391 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5407,7 +5407,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94283
+// Method Definition Index: 94349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove__UpdateWorld_mFAEFE50D563923CAB060F11B97591004310E21F7 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5450,7 +5450,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94284
+// Method Definition Index: 94350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add__UpdateComplete_mA3F0D611664A0E0E0D36C611BDE488DAC5EB693A (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5493,7 +5493,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94285
+// Method Definition Index: 94351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove__UpdateComplete_m74059CDE6DA08DAEE8365BE2A309BB511CAE79CD (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5536,7 +5536,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94286
+// Method Definition Index: 94352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_OnAnimationRebuild_m25602B7ACD5418C51853E2DD85A8A9A0D6CF1A26 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5547,7 +5547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_OnAnimationRebuild_m
 		return;
 	}
 }
-// Method Definition Index: 94287
+// Method Definition Index: 94353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_OnAnimationRebuild_mB82F4F1D9F2D7920B2BC8C6E79D54CEBAFB4751C (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5558,7 +5558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_OnAnimationRebuil
 		return;
 	}
 }
-// Method Definition Index: 94288
+// Method Definition Index: 94354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_BeforeApply_m8AA6AB9F6131F43968F06B294AD90CA784B719F6 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5569,7 +5569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_BeforeApply_m8AA6AB9
 		return;
 	}
 }
-// Method Definition Index: 94289
+// Method Definition Index: 94355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_BeforeApply_m735770EB7A473DB6F1F9A072C73A957D009A95D8 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5580,7 +5580,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_BeforeApply_m7357
 		return;
 	}
 }
-// Method Definition Index: 94290
+// Method Definition Index: 94356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateLocal_m6531E37D7AC258303F68C26C318C06BC0300962D (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5591,7 +5591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateLocal_m6531E37
 		return;
 	}
 }
-// Method Definition Index: 94291
+// Method Definition Index: 94357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateLocal_m2B4B9A5082A64B498299EBA72A8E10CB7D14210A (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5602,7 +5602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateLocal_m2B4B
 		return;
 	}
 }
-// Method Definition Index: 94292
+// Method Definition Index: 94358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateWorld_mA2CEE091EEC1780D714AE3BAD77BAE21183166AE (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5613,7 +5613,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateWorld_mA2CEE09
 		return;
 	}
 }
-// Method Definition Index: 94293
+// Method Definition Index: 94359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateWorld_mE8FF305F95352444BE12602872D4592E0248A14F (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5624,7 +5624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateWorld_mE8FF
 		return;
 	}
 }
-// Method Definition Index: 94294
+// Method Definition Index: 94360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateComplete_m3552456869984AED50597E4C265C33979FC798EB (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5635,7 +5635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_add_UpdateComplete_m3552
 		return;
 	}
 }
-// Method Definition Index: 94295
+// Method Definition Index: 94361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateComplete_m2DB588CA7EB0F9287A2B71AD358CAECAEA64D883 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5646,7 +5646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_remove_UpdateComplete_m2
 		return;
 	}
 }
-// Method Definition Index: 94296
+// Method Definition Index: 94362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SkeletonMecanim_get_UpdateTiming_m43AC74DAA1D5577382DD2460B4E908B11C85FCC1 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5655,7 +5655,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SkeletonMecanim_get_UpdateTiming_m43A
 		return L_0;
 	}
 }
-// Method Definition Index: 94297
+// Method Definition Index: 94363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_set_UpdateTiming_mAC4EBAD766F1F9BE3DF1932B6429AE7ABAAB24F9 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5666,7 +5666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_set_UpdateTiming_mAC4EBA
 		return;
 	}
 }
-// Method Definition Index: 94298
+// Method Definition Index: 94364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_Initialize_m24EB50AFE1213437EF07F6A1B620E970C416F7B5 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, bool ___0_overwrite, bool ___1_quiet, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5762,7 +5762,7 @@ IL_0062:
 		return;
 	}
 }
-// Method Definition Index: 94299
+// Method Definition Index: 94365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_Update_mC414ED5297DAAFB7750C993C7FA183B841DDA2A1 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5797,7 +5797,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 94300
+// Method Definition Index: 94366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_FixedUpdate_m4E36B465A61C224D295CA8878CF6C1E30C175B69 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5832,7 +5832,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 94301
+// Method Definition Index: 94367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_Update_mE36023DFFF5541BCB68540674BEE99EC9EB6B58C (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -5857,7 +5857,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 94302
+// Method Definition Index: 94368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_UpdateAnimation_mB859E4A42F95AE4373F163D13E82F443DF7EDCAF (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -5890,7 +5890,7 @@ IL_0011:
 		return;
 	}
 }
-// Method Definition Index: 94303
+// Method Definition Index: 94369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_ApplyAnimation_m3AD347A09A252572100E32229C8BD190BC7E9723 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5921,7 +5921,7 @@ IL_0014:
 		return;
 	}
 }
-// Method Definition Index: 94304
+// Method Definition Index: 94370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_AfterAnimationApplied_m4ADC3D6954544BFE1C5C6A73060512B95BC0FE72 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5988,7 +5988,7 @@ IL_0053:
 		return;
 	}
 }
-// Method Definition Index: 94305
+// Method Definition Index: 94371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_LateUpdate_mB9CC5E9137FA2AA4218ECC44D9FA3E9CBED7C634 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6061,7 +6061,7 @@ IL_0045:
 		return;
 	}
 }
-// Method Definition Index: 94306
+// Method Definition Index: 94372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim_OnBecameVisible_m8B4BDBA30ABF3447A9F2321F577DA680C39681D4 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -6111,7 +6111,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 94307
+// Method Definition Index: 94373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim__ctor_m3784F27786F8B38C68635A03CA5DE513D315C652 (SkeletonMecanim_t6D76ED18C7FBA29899333DAB0057AB986351A493* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6138,7 +6138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonMecanim__ctor_m3784F27786F8B38C6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94308
+// Method Definition Index: 94374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_add__OnClipApplied_m511426FB0DBC8AA17DCC161FD1CF6EC1E90771B8 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6181,7 +6181,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94309
+// Method Definition Index: 94375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_remove__OnClipApplied_mF06730107BD90AE025B36FFB1B32B761C77168C8 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6224,7 +6224,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94310
+// Method Definition Index: 94376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_add_OnClipApplied_m1EFCE691CE9185D63BA18393DD8BCEE2513E7855 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6235,7 +6235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_add_OnClipApplied_m1EF
 		return;
 	}
 }
-// Method Definition Index: 94311
+// Method Definition Index: 94377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_remove_OnClipApplied_m469B418423FB7F4D4D40752654EFCC0D74E8E4E4 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6246,7 +6246,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_remove_OnClipApplied_m
 		return;
 	}
 }
-// Method Definition Index: 94312
+// Method Definition Index: 94378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* MecanimTranslator_get_Animator_m315DE6F4469A268FC8D32A715B24AC1CAEC107DD (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6255,7 +6255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Animator_t8A52E42AE54F76681838FE9E632683EF395
 		return L_0;
 	}
 }
-// Method Definition Index: 94313
+// Method Definition Index: 94379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MecanimTranslator_get_MecanimLayerCount_mEEA6859D11BAB7BEEEB55FE1DCADA7B12C8830C0 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6290,7 +6290,7 @@ IL_000f:
 		return L_3;
 	}
 }
-// Method Definition Index: 94314
+// Method Definition Index: 94380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* MecanimTranslator_get_MecanimLayerNames_mCD3873C1BA5D163A228CE8F1A80F78604AC0B647 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6369,7 +6369,7 @@ IL_003c:
 		return L_15;
 	}
 }
-// Method Definition Index: 94315
+// Method Definition Index: 94381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_Initialize_mD3F130B4F845BBBB6BF6622790FA524FEE4181D5 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___0_animator, SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F* ___1_skeletonDataAsset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6483,7 +6483,7 @@ IL_0069:
 		return;
 	}
 }
-// Method Definition Index: 94316
+// Method Definition Index: 94382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MecanimTranslator_ApplyAnimation_m7D528A9F4BD46FFFEA4331CCD8BF7008220EF071 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___0_skeleton, AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03 ___1_info, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 ___2_stateInfo, int32_t ___3_layerIndex, float ___4_layerWeight, int32_t ___5_layerBlendMode, bool ___6_useCustomClipWeight, float ___7_customClipWeight, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6614,7 +6614,7 @@ IL_00a6:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 94317
+// Method Definition Index: 94383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MecanimTranslator_ApplyInterruptionAnimation_m34C86E60356DBB8655A24DA8E695A13AE969A5B0 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___0_skeleton, bool ___1_interpolateWeightTo1, AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03 ___2_info, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 ___3_stateInfo, int32_t ___4_layerIndex, float ___5_layerWeight, int32_t ___6_layerBlendMode, float ___7_interruptingClipTimeAddition, bool ___8_useCustomClipWeight, float ___9_customClipWeight, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6768,7 +6768,7 @@ IL_00c2:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 94318
+// Method Definition Index: 94384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_OnClipAppliedCallback_mDFEDD41390C1B64CB8A28AC727E961F857F6F266 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___0_clip, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2 ___1_stateInfo, int32_t ___2_layerIndex, float ___3_time, bool ___4_isLooping, float ___5_weight, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6834,7 +6834,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 94319
+// Method Definition Index: 94385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_Apply_mCDC4CC38A5CA9D1CF13936E1A1EBFA9D34D0F462 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___0_skeleton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8176,7 +8176,7 @@ IL_05e7:
 		return;
 	}
 }
-// Method Definition Index: 94320
+// Method Definition Index: 94386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_MatchWeights_mFEE7930A3546969053B9BA1108D0D21F3254678B (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, ClipInfos_t0657F01941474F81FA57BA0EE6C62D89C5E1696F* ___0_clipInfos, bool ___1_hasNext, bool ___2_isInterruptionActive, int32_t ___3_clipInfoCount, int32_t ___4_nextClipInfoCount, int32_t ___5_interruptingClipInfoCount, RuntimeObject* ___6_clipInfo, RuntimeObject* ___7_nextClipInfo, RuntimeObject* ___8_interruptingClipInfo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8494,7 +8494,7 @@ IL_0141:
 		return;
 	}
 }
-// Method Definition Index: 94321
+// Method Definition Index: 94387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyValuePair_2_tB0D3CE21708A5E38DB579F49A400B8BDBBCAD736 MecanimTranslator_GetActiveAnimationAndTime_mA860CA2E0DFD0133D095CAAD6B7052781EC36402 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8630,7 +8630,7 @@ IL_006f:
 		return L_33;
 	}
 }
-// Method Definition Index: 94322
+// Method Definition Index: 94388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MecanimTranslator_AnimationTime_mC4D734DD171D4B896BC64E5B9C6CF13D79701C6B (float ___0_normalizedTime, float ___1_clipLength, bool ___2_loop, bool ___3_reversed, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -8677,7 +8677,7 @@ IL_001b:
 		return L_10;
 	}
 }
-// Method Definition Index: 94323
+// Method Definition Index: 94389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MecanimTranslator_ToSpineAnimationTime_m2FA5EC82989E8BD633D548C309BB51EE6913DDA0 (float ___0_normalizedTime, float ___1_clipLength, bool ___2_loop, bool ___3_reversed, const RuntimeMethod* method) 
 {
 	float G_B6_0 = 0.0f;
@@ -8736,7 +8736,7 @@ IL_002d:
 		return ((float)il2cpp_codegen_multiply(L_5, L_6));
 	}
 }
-// Method Definition Index: 94324
+// Method Definition Index: 94390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_InitClipInfosForLayers_m0A409A93FCCBD7711C76B6407A1E60082CDA4E75 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8828,7 +8828,7 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 94325
+// Method Definition Index: 94391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_ClearClipInfosForLayers_mFAC8289249533373449E01BEAE2A78A815E1DD05 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8947,7 +8947,7 @@ IL_007c:
 		return;
 	}
 }
-// Method Definition Index: 94326
+// Method Definition Index: 94392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MecanimTranslator_GetMixMode_m510C099A2853473D99220E6B61F7AAACB28C59EB (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, int32_t ___0_layer, int32_t ___1_layerBlendMode, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -9017,7 +9017,7 @@ IL_002c:
 		return (int32_t)(0);
 	}
 }
-// Method Definition Index: 94327
+// Method Definition Index: 94393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_GetStateUpdatesFromAnimator_m9F15C8A3A780DD9E22A7CA9BAC2B38108B73163D (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9305,7 +9305,7 @@ IL_014e:
 		return;
 	}
 }
-// Method Definition Index: 94328
+// Method Definition Index: 94394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_GetAnimatorClipInfos_mE302664B956312A0C2091C85E3002B7ABEB547C3 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, int32_t ___0_layer, bool* ___1_isInterruptionActive, int32_t* ___2_clipInfoCount, int32_t* ___3_nextClipInfoCount, int32_t* ___4_interruptingClipInfoCount, RuntimeObject** ___5_clipInfo, RuntimeObject** ___6_nextClipInfo, RuntimeObject** ___7_interruptingClipInfo, bool* ___8_shallInterpolateWeightTo1, const RuntimeMethod* method) 
 {
 	ClipInfos_t0657F01941474F81FA57BA0EE6C62D89C5E1696F* V_0 = NULL;
@@ -9399,7 +9399,7 @@ IL_004c:
 		return;
 	}
 }
-// Method Definition Index: 94329
+// Method Definition Index: 94395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator_GetAnimatorStateInfos_m450A8E7DEBD0AE48071624BBD2370D88C79B64A7 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, int32_t ___0_layer, bool* ___1_isInterruptionActive, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* ___2_stateInfo, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* ___3_nextStateInfo, AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* ___4_interruptingStateInfo, float* ___5_interruptingClipTimeAddition, const RuntimeMethod* method) 
 {
 	ClipInfos_t0657F01941474F81FA57BA0EE6C62D89C5E1696F* V_0 = NULL;
@@ -9473,7 +9473,7 @@ IL_004e:
 		return;
 	}
 }
-// Method Definition Index: 94330
+// Method Definition Index: 94396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* MecanimTranslator_GetAnimation_m924457A6ED7BC41D811B17F7BB6443352021C55F (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* ___0_clip, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9529,7 +9529,7 @@ IL_0029:
 		return L_12;
 	}
 }
-// Method Definition Index: 94331
+// Method Definition Index: 94397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MecanimTranslator__ctor_mDCB2A01DE5F6F1D70DE3D9D22B5F33DBA5976008 (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9638,7 +9638,7 @@ void OnClipAppliedDelegate_Invoke_m8957E878DE7A011865B96688D5DAD877EE320DBE_Open
 	NullCheck(___0_clip);
 	GenericInterfaceActionInvoker5< int32_t, float, float, float, bool >::Invoke(method, ___0_clip, ___1_layerIndex, ___2_weight, ___3_time, ___4_lastTime, ___5_playsBackward);
 }
-// Method Definition Index: 94332
+// Method Definition Index: 94398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnClipAppliedDelegate__ctor_mD0FFABC9DC171AC237BEDB7AB5ACAC5DB3F98F38 (OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -9691,13 +9691,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnClipAppliedDelegate__ctor_mD0FFABC9DC1
 	}
 	__this->___extra_arg = (intptr_t)&OnClipAppliedDelegate_Invoke_m8957E878DE7A011865B96688D5DAD877EE320DBE_Multicast;
 }
-// Method Definition Index: 94333
+// Method Definition Index: 94399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnClipAppliedDelegate_Invoke_m8957E878DE7A011865B96688D5DAD877EE320DBE (OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* __this, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___0_clip, int32_t ___1_layerIndex, float ___2_weight, float ___3_time, float ___4_lastTime, bool ___5_playsBackward, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8*, int32_t, float, float, float, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_clip, ___1_layerIndex, ___2_weight, ___3_time, ___4_lastTime, ___5_playsBackward, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94334
+// Method Definition Index: 94400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnClipAppliedDelegate_BeginInvoke_mD74FC6E7DCA363B41AD047C718F04E3FD57004F3 (OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* __this, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___0_clip, int32_t ___1_layerIndex, float ___2_weight, float ___3_time, float ___4_lastTime, bool ___5_playsBackward, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___6_callback, RuntimeObject* ___7_object, const RuntimeMethod* method) 
 {
 	void *__d_args[7] = {0};
@@ -9709,7 +9709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnClipAppliedDelegate_BeginInv
 	__d_args[5] = Box(il2cpp_defaults.boolean_class, &___5_playsBackward);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___6_callback, (RuntimeObject*)___7_object);
 }
-// Method Definition Index: 94335
+// Method Definition Index: 94401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnClipAppliedDelegate_EndInvoke_m3DDED0FE82E99E7800050078BCD26788DEA9A2C6 (OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -9730,7 +9730,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnClipAppliedDelegate_EndInvoke_m3DDED0F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94336
+// Method Definition Index: 94402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClipInfos__ctor_m739C2F5E72FFDF05B4CCAEC96DB6B710440B11AA (ClipInfos_t0657F01941474F81FA57BA0EE6C62D89C5E1696F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9781,7 +9781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClipInfos__ctor_m739C2F5E72FFDF05B4CCAEC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94337
+// Method Definition Index: 94403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnimationClipEqualityComparer_Equals_mEC326E261E21334F1CED7254F037003FD4C29B97 (AnimationClipEqualityComparer_t1F25997D75418886820E9398DE93C7E809091D7A* __this, AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* ___0_x, AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -9797,7 +9797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnimationClipEqualityComparer_Equals_mEC
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
-// Method Definition Index: 94338
+// Method Definition Index: 94404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnimationClipEqualityComparer_GetHashCode_m310210EFF2CE842A629E8414016B3C8BF3F2C928 (AnimationClipEqualityComparer_t1F25997D75418886820E9398DE93C7E809091D7A* __this, AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* ___0_o, const RuntimeMethod* method) 
 {
 	{
@@ -9809,7 +9809,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnimationClipEqualityComparer_GetHash
 		return L_1;
 	}
 }
-// Method Definition Index: 94339
+// Method Definition Index: 94405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipEqualityComparer__ctor_m7F99F75572BDC8BAF3B75A61688625C83237BB7B (AnimationClipEqualityComparer_t1F25997D75418886820E9398DE93C7E809091D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9817,7 +9817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipEqualityComparer__ctor_m7F9
 		return;
 	}
 }
-// Method Definition Index: 94340
+// Method Definition Index: 94406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipEqualityComparer__cctor_m8870276E4C2F4796540F012D23D22D7BD0B5E359 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9843,7 +9843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationClipEqualityComparer__cctor_m88
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94341
+// Method Definition Index: 94407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntEqualityComparer_Equals_m50D966090193C56E30F8557532501A110B6EDF99 (IntEqualityComparer_tA8A9EA3FCD96EA4C10E1514EE72186D8E421BFFE* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -9853,7 +9853,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntEqualityComparer_Equals_m50D966090193
 		return (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 94342
+// Method Definition Index: 94408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntEqualityComparer_GetHashCode_m993AFDE447382D3122408048E5B1F71F260F4B9B (IntEqualityComparer_tA8A9EA3FCD96EA4C10E1514EE72186D8E421BFFE* __this, int32_t ___0_o, const RuntimeMethod* method) 
 {
 	{
@@ -9862,7 +9862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntEqualityComparer_GetHashCode_m993A
 		return L_0;
 	}
 }
-// Method Definition Index: 94343
+// Method Definition Index: 94409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntEqualityComparer__ctor_mEF1E76A7243D4E31EB9DE15106F8DDA192F36D56 (IntEqualityComparer_tA8A9EA3FCD96EA4C10E1514EE72186D8E421BFFE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9870,7 +9870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntEqualityComparer__ctor_mEF1E76A7243D4
 		return;
 	}
 }
-// Method Definition Index: 94344
+// Method Definition Index: 94410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntEqualityComparer__cctor_m197407C0D843F470302CE8D116D24205C055AC16 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9896,7 +9896,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IntEqualityComparer__cctor_m197407C0D843
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94345
+// Method Definition Index: 94411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* SkeletonPartsRenderer_get_MeshGenerator_m4EA522C6E03CD0F81ADCAA221DA6AA59CB46DEEA (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9907,7 +9907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshGenerator_t754492D79919D913B93BE05E83D270
 		return L_0;
 	}
 }
-// Method Definition Index: 94346
+// Method Definition Index: 94412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* SkeletonPartsRenderer_get_MeshRenderer_mC53C18C2D1B3A5909B63E1677FEB6D42AF5157B9 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9918,7 +9918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshRenderer_t4B7747212F0B88244BB7790C61AE124
 		return L_0;
 	}
 }
-// Method Definition Index: 94347
+// Method Definition Index: 94413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5* SkeletonPartsRenderer_get_MeshFilter_m13CDFF6F504F234A0756E5B0CE76ED17A21B55B6 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9929,7 +9929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshFilter_t6D1CE2473A1E45AC73013400585A1163B
 		return L_0;
 	}
 }
-// Method Definition Index: 94348
+// Method Definition Index: 94414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_add_OnMeshAndMaterialsUpdated_m1178928B35EF81C8C891BE0A4E07F1495B35AA54 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9972,7 +9972,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94349
+// Method Definition Index: 94415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_remove_OnMeshAndMaterialsUpdated_m90436DF02E37EEC284A520920A8B11DB8889BAE2 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10015,7 +10015,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94350
+// Method Definition Index: 94416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_LazyIntialize_m10A8F0D1B1CC65F2E3AAACAFEF60146DCF364147 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10086,7 +10086,7 @@ IL_0055:
 		return;
 	}
 }
-// Method Definition Index: 94351
+// Method Definition Index: 94417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_OnDestroy_m937E4256ABEE3831EBB5B77F7C6989D683D8B74E (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10110,7 +10110,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 94352
+// Method Definition Index: 94418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_ClearMesh_m22CD8B9A2C144402749378E9233A3B64D95597D6 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10124,7 +10124,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_ClearMesh_m22CD8B9
 		return;
 	}
 }
-// Method Definition Index: 94353
+// Method Definition Index: 94419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_RenderParts_mEF9D0B8D5F12202BFE6FAC009DF1F545812101A6 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, ExposedList_1_t2402BC75E08430029FC7A87C9C9ADE973106AAB7* ___0_instructions, int32_t ___1_startSubmesh, int32_t ___2_endSubmesh, const RuntimeMethod* method) 
 {
 	SmartMesh_tF3C34CB0726F6D0EE815F734E62B5B2761A41C0F* V_0 = NULL;
@@ -10358,7 +10358,7 @@ IL_016a:
 		return;
 	}
 }
-// Method Definition Index: 94354
+// Method Definition Index: 94420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_SetPropertyBlock_mAA5670C842A035F78F15A7B80B18DBFF1ECC04D7 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_block, const RuntimeMethod* method) 
 {
 	{
@@ -10373,7 +10373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer_SetPropertyBlock_m
 		return;
 	}
 }
-// Method Definition Index: 94355
+// Method Definition Index: 94421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* SkeletonPartsRenderer_NewPartsRendererGameObject_m46731A9D768FE078CC7DAA1E6FE096A83F3A2E95 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_name, int32_t ___2_sortingOrder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10431,7 +10431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD
 		return L_13;
 	}
 }
-// Method Definition Index: 94356
+// Method Definition Index: 94422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRenderer__ctor_m7FB23E5B026681086B697C463F5D2EDBDDC7B925 (SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10500,7 +10500,7 @@ void SkeletonPartsRendererDelegate_Invoke_m7AD864F803F016B84B96CB8F8ADE43AACD00D
 	NullCheck(___0_skeletonPartsRenderer);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_skeletonPartsRenderer);
 }
-// Method Definition Index: 94357
+// Method Definition Index: 94423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate__ctor_mA070F62BCA9D4A14A0F51FF901AC3121507CC5ED (SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -10553,20 +10553,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate__ctor_mA07
 	}
 	__this->___extra_arg = (intptr_t)&SkeletonPartsRendererDelegate_Invoke_m7AD864F803F016B84B96CB8F8ADE43AACD00D9DC_Multicast;
 }
-// Method Definition Index: 94358
+// Method Definition Index: 94424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate_Invoke_m7AD864F803F016B84B96CB8F8ADE43AACD00D9DC (SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* __this, SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* ___0_skeletonPartsRenderer, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_skeletonPartsRenderer, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94359
+// Method Definition Index: 94425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SkeletonPartsRendererDelegate_BeginInvoke_m9028CB29585FB53181C7D51A33288DB275250678 (SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* __this, SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* ___0_skeletonPartsRenderer, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_skeletonPartsRenderer;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94360
+// Method Definition Index: 94426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate_EndInvoke_m8E8470B5BED7E98443A89BE6707F832F249A5EFC (SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -10579,7 +10579,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate_EndInvoke_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94361
+// Method Definition Index: 94427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* SkeletonRenderSeparator_get_SkeletonRenderer_m70AC29928DF1437DEF6C485AC888A2E379425256 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10588,7 +10588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonRenderer_t6D14A218C3A502F075DC4C4423E
 		return L_0;
 	}
 }
-// Method Definition Index: 94362
+// Method Definition Index: 94428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_set_SkeletonRenderer_mFB2937DFFA28793352EC51B34B65D3BF7E29CAA1 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10646,7 +10646,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 94363
+// Method Definition Index: 94429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_add_OnMeshAndMaterialsUpdated_m8E32E465629C2713FFE275F7777300B108F6D1CD (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10689,7 +10689,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94364
+// Method Definition Index: 94430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_remove_OnMeshAndMaterialsUpdated_mDFD916602751262F7F485CE22D63D5A3D07BE957 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10732,7 +10732,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94365
+// Method Definition Index: 94431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* SkeletonRenderSeparator_AddToSkeletonRenderer_mF8E62916C63C12819D5E512C946E6B682E39B79A (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_skeletonRenderer, int32_t ___1_sortingLayerID, int32_t ___2_extraPartsRenderers, int32_t ___3_sortingOrderIncrement, int32_t ___4_baseSortingOrder, bool ___5_addMinimumPartsRenderers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10887,7 +10887,7 @@ IL_0091:
 		return L_34;
 	}
 }
-// Method Definition Index: 94366
+// Method Definition Index: 94432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* SkeletonRenderSeparator_AddPartsRenderer_mF9D6387EC98E60267A265B1E2A9C6B04555C23E3 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, int32_t ___0_sortingOrderIncrement, String_t* ___1_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11003,7 +11003,7 @@ IL_005b:
 		return L_27;
 	}
 }
-// Method Definition Index: 94367
+// Method Definition Index: 94433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_OnEnable_mB92E7D62588B649ACFA4AD5BDFBB19C8133B9DA2 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11230,7 +11230,7 @@ IL_0134:
 		return;
 	}
 }
-// Method Definition Index: 94368
+// Method Definition Index: 94434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_Update_m39687B15B2D5AA2153D0CFB2624B5B4FB0CC41CC (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11240,7 +11240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_Update_m39687B15
 		return;
 	}
 }
-// Method Definition Index: 94369
+// Method Definition Index: 94435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_OnDisable_mA488DEAA879CA0C3BB2C2463E45CD07182B87E71 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11285,7 +11285,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 94370
+// Method Definition Index: 94436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_UpdateVisibility_m2425DC3FF560FA53765DD4DD02CD8E6059A3A1AF (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11439,7 +11439,7 @@ IL_008a:
 		return;
 	}
 }
-// Method Definition Index: 94371
+// Method Definition Index: 94437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_HandleRender_m160B812EB359B1AE83A141798139406D641264C3 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11769,7 +11769,7 @@ IL_01a8:
 		return;
 	}
 }
-// Method Definition Index: 94372
+// Method Definition Index: 94438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator_ClearPartsRendererMeshes_m4E6BEE272E85798DC101AFB9A9E7C016DCC5CC02 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11858,7 +11858,7 @@ IL_003e:
 		return;
 	}
 }
-// Method Definition Index: 94373
+// Method Definition Index: 94439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator__ctor_m30C27EBDD567C8008A076BC5FC9D3AF7D0B258D9 (SkeletonRenderSeparator_t1DFE75BAF91824B87DD05D478D6F87CD4EBC5B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11892,7 +11892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderSeparator__ctor_m30C27EBDD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94374
+// Method Definition Index: 94440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SkeletonRenderer_get_UpdateMode_m321DCA524188B8EF9D67C34B14A1491FE65D1DE5 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11901,7 +11901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SkeletonRenderer_get_UpdateMode_m321D
 		return L_0;
 	}
 }
-// Method Definition Index: 94375
+// Method Definition Index: 94441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_set_UpdateMode_m363D3182749CB3EC97C37DE73F7328CF4CA51383 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -11912,7 +11912,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_set_UpdateMode_m363D318
 		return;
 	}
 }
-// Method Definition Index: 94376
+// Method Definition Index: 94442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_add_generateMeshOverride_m331053F7C8D54E7447DDCB9383E0F0DAE1BF38AD (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11955,7 +11955,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94377
+// Method Definition Index: 94443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_remove_generateMeshOverride_m36E9B23D25F01E55155C8DBCB9E24098CC58672D (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11998,7 +11998,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94378
+// Method Definition Index: 94444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_add_GenerateMeshOverride_m52D654ECF5995FB494EA14C2741DAB28253D6B25 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12057,7 +12057,7 @@ IL_003f:
 		return;
 	}
 }
-// Method Definition Index: 94379
+// Method Definition Index: 94445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_remove_GenerateMeshOverride_mB809081452B4F6E97B498FADD298D8F0E0B97F2C (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12110,7 +12110,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 94380
+// Method Definition Index: 94446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_add_OnPostProcessVertices_m3143E7303E3C6C182ABCC66CB87AEBC9A5D36D67 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12153,7 +12153,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94381
+// Method Definition Index: 94447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_remove_OnPostProcessVertices_m0FFF97BDF0EB5FE0921460BF85ECDCA33307793B (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12196,7 +12196,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94382
+// Method Definition Index: 94448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A132FF9745F* SkeletonRenderer_get_CustomMaterialOverride_m15F19644A865586E604AD928ED6DA25D7238DC1E (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12205,7 +12205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A1
 		return L_0;
 	}
 }
-// Method Definition Index: 94383
+// Method Definition Index: 94449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t48934936522AEB6F71D7681E71616505B5032D05* SkeletonRenderer_get_CustomSlotMaterials_m9126AA8FFB45AB7E4D56577699BBC69868F30D57 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12214,7 +12214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t48934936522AEB6F71D7681E7161650
 		return L_0;
 	}
 }
-// Method Definition Index: 94384
+// Method Definition Index: 94450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* SkeletonRenderer_get_SkeletonClipping_m991201CBC3F8F5D5ECE80EB29EDA4CC477653A7C (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12226,7 +12226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53F3F236677EEA
 		return L_1;
 	}
 }
-// Method Definition Index: 94385
+// Method Definition Index: 94451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* SkeletonRenderer_get_Skeleton_m69E331637D4F03DDC95B8A92945301D8C032D9DC (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12237,7 +12237,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Skeleton_t6D24E966A8D69348CB28690C5EF25427526
 		return L_0;
 	}
 }
-// Method Definition Index: 94386
+// Method Definition Index: 94452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SkeletonRenderer_get_PhysicsPositionInheritanceFactor_m05FD57EAF75382A4A2F878EF1A85895619162B03 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12246,7 +12246,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		return L_0;
 	}
 }
-// Method Definition Index: 94387
+// Method Definition Index: 94453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_set_PhysicsPositionInheritanceFactor_mA4E4FC8B73F64C0F4130D688C6B40B9244605CB1 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -12286,7 +12286,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 94388
+// Method Definition Index: 94454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SkeletonRenderer_get_PhysicsRotationInheritanceFactor_mA9B25C1215DFDC0A7D9F1AFF688A24103BC2D550 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12295,7 +12295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SkeletonRenderer_get_PhysicsRotationInh
 		return L_0;
 	}
 }
-// Method Definition Index: 94389
+// Method Definition Index: 94455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_set_PhysicsRotationInheritanceFactor_mF50953389114FD21F18BEE775E1B6DE043CF8EBD (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -12327,7 +12327,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 94390
+// Method Definition Index: 94456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SkeletonRenderer_get_PhysicsMovementRelativeTo_m23D3F5F34BA1AD794F5E80837674DAEB0E12DFFE (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12336,7 +12336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		return L_0;
 	}
 }
-// Method Definition Index: 94391
+// Method Definition Index: 94457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_set_PhysicsMovementRelativeTo_m5240B4043743C2331A6B61ACAE46A7D2302E7BE5 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -12380,7 +12380,7 @@ IL_0032:
 		return;
 	}
 }
-// Method Definition Index: 94392
+// Method Definition Index: 94458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastPosition_mC6261A7EA349DB53A046E29E95F5F9BA463A4BED (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12392,7 +12392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastPosition_mC626
 		return;
 	}
 }
-// Method Definition Index: 94393
+// Method Definition Index: 94459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastRotation_m8C1C7DC2281E7CEF54403A8D53B1ADF4DB5D3DB9 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12404,7 +12404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastRotation_m8C1C
 		return;
 	}
 }
-// Method Definition Index: 94394
+// Method Definition Index: 94460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastPositionAndRotation_m534AF5347198532D09B4A71E25D0E52B18A5B3F7 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12420,7 +12420,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ResetLastPositionAndRot
 		return;
 	}
 }
-// Method Definition Index: 94395
+// Method Definition Index: 94461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_add_OnRebuild_mF7BD380CEA9673BC199D689C23260F27F9A57352 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12463,7 +12463,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94396
+// Method Definition Index: 94462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_remove_OnRebuild_m869AEE52F24ABF92B9AFB5670557B11E46600402 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12506,7 +12506,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94397
+// Method Definition Index: 94463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_add_OnMeshAndMaterialsUpdated_mAE966A2B8E230B31DFA48A0C47384BDE946F8EEE (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12549,7 +12549,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94398
+// Method Definition Index: 94464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_remove_OnMeshAndMaterialsUpdated_m9156CB51255AD0B91E3782AC2A7EDA8264F90A04 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12592,7 +12592,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94399
+// Method Definition Index: 94465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A6513D1C5FEFB8809F* SkeletonRenderer_get_SkeletonDataAsset_mEE54424022679F2FCDE06068DED24424F036D95C (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12601,7 +12601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonDataAsset_tCA945F8ACCDEEE8C8424D2A651
 		return L_0;
 	}
 }
-// Method Definition Index: 94402
+// Method Definition Index: 94468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_SetMeshSettings_mF0316CC04D139D9C20398C4B1A791D502D5A6725 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, Settings_t22C6DEF1F8E3EC7ECC9C4EBF9B8F098E2450CDA8 ___0_settings, const RuntimeMethod* method) 
 {
 	{
@@ -12638,7 +12638,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_SetMeshSettings_mF0316C
 		return;
 	}
 }
-// Method Definition Index: 94403
+// Method Definition Index: 94469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_Awake_m6B31B8927E41645775909B62F6AE37501AA24BBE (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12672,7 +12672,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 94404
+// Method Definition Index: 94470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnDisable_mE320483A30BF31EA331AD49FBF53FEC2E400513D (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12701,7 +12701,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 94405
+// Method Definition Index: 94471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnDestroy_m28326EB9F125D6997E01793E023177CF5FC327B6 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12715,7 +12715,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnDestroy_m28326EB9F125
 		return;
 	}
 }
-// Method Definition Index: 94406
+// Method Definition Index: 94472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ClearState_m5161007D66AF4AB82DBC35EFC9B4743431E48F8A (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12774,7 +12774,7 @@ IL_0035:
 		return;
 	}
 }
-// Method Definition Index: 94407
+// Method Definition Index: 94473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_EnsureMeshGeneratorCapacity_mDC6A29D5BC099095F12C96AC80C8C936B7CC7539 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, int32_t ___0_minimumVertexCount, const RuntimeMethod* method) 
 {
 	{
@@ -12787,7 +12787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_EnsureMeshGeneratorCapa
 		return;
 	}
 }
-// Method Definition Index: 94408
+// Method Definition Index: 94474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_Initialize_m3AE5BB641DC8574FC779E8CB341C05E9F3D1477A (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, bool ___0_overwrite, bool ___1_quiet, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13121,7 +13121,7 @@ IL_017f:
 		return;
 	}
 }
-// Method Definition Index: 94409
+// Method Definition Index: 94475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ApplyTransformMovementToPhysics_mCEA8E5DF62D9F8BD18D46FDB7BDAB82F72381DE3 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13258,7 +13258,7 @@ IL_00e4:
 		return;
 	}
 }
-// Method Definition Index: 94410
+// Method Definition Index: 94476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SkeletonRenderer_GetPhysicsTransformPosition_m9F8C67A59552A7C795D970532E1A0B030C851FE7 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13330,7 +13330,7 @@ IL_003e:
 		return L_13;
 	}
 }
-// Method Definition Index: 94411
+// Method Definition Index: 94477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SkeletonRenderer_GetPhysicsTransformRotation_m047865D032AD5562552FFBD68F0F2C291F718464 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13423,7 +13423,7 @@ IL_0058:
 		return L_21;
 	}
 }
-// Method Definition Index: 94412
+// Method Definition Index: 94478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_UpdateWorldTransform_m495B240E2F3E1023BD6B709B09A7DCDA631E24F3 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, int32_t ___0_physics, const RuntimeMethod* method) 
 {
 	{
@@ -13436,7 +13436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_UpdateWorldTransform_m4
 		return;
 	}
 }
-// Method Definition Index: 94413
+// Method Definition Index: 94479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_LateUpdate_mA6C29F7773C13B34FB8CDB5FD334B89DCCE6BE3D (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13474,7 +13474,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 94414
+// Method Definition Index: 94480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_LateUpdateMesh_m275F2C2980C9ADA4BAD940A5B722BF3B1F2054CD (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14014,7 +14014,7 @@ IL_035e:
 		return;
 	}
 }
-// Method Definition Index: 94415
+// Method Definition Index: 94481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnBecameVisible_m4107E857FD29970BFA795465ED4BC2FC115B4FAE (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14039,7 +14039,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 94416
+// Method Definition Index: 94482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnBecameInvisible_mE266588AF252D4CA1BAEC8BA9A30897EA39360BA (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14050,7 +14050,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_OnBecameInvisible_mE266
 		return;
 	}
 }
-// Method Definition Index: 94417
+// Method Definition Index: 94483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_FindAndApplySeparatorSlots_m5F62A11AED0DD0597CDCD1F81EA7723A0D5EACE7 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, String_t* ___0_startsWith, bool ___1_clearExistingSeparators, bool ___2_updateStringArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14104,7 +14104,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 94418
+// Method Definition Index: 94484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_FindAndApplySeparatorSlots_m2E27B227CAEF31BFB9DA35B6CBA9E365A0DE5E1E (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, Func_2_tAB9727E0C937894E19032D575D98A8A9AB5EE47D* ___0_slotNamePredicate, bool ___1_clearExistingSeparators, bool ___2_updateStringArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14410,7 +14410,7 @@ IL_0101:
 		return;
 	}
 }
-// Method Definition Index: 94419
+// Method Definition Index: 94485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_ReapplySeparatorSlotNames_mD87E639EB2A73308683E3E0168F4DD14F86F265B (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14501,7 +14501,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 94420
+// Method Definition Index: 94486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_AssignSpriteMaskMaterials_mF1F9EFF417E4A91C74CBFCDB3B53D663E7FF5738 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14728,7 +14728,7 @@ IL_010c:
 		return;
 	}
 }
-// Method Definition Index: 94421
+// Method Definition Index: 94487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonRenderer_InitSpriteMaskMaterialsInsideMask_mF9B534FF91608BBD4B0B9A59F96A451194CCF4D1 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14741,7 +14741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonRenderer_InitSpriteMaskMaterials
 		return L_2;
 	}
 }
-// Method Definition Index: 94422
+// Method Definition Index: 94488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonRenderer_InitSpriteMaskMaterialsOutsideMask_m3BD3C49082C4D7A885D8AD4A290FD2B210A6C93B (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14754,7 +14754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonRenderer_InitSpriteMaskMaterials
 		return L_2;
 	}
 }
-// Method Definition Index: 94423
+// Method Definition Index: 94489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonRenderer_InitSpriteMaskMaterialsForMaskType_mA413CE51CC0FC895F0BFED4AF4822AEE6ED18667 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, int32_t ___0_maskFunction, MaterialU5BU5D_t2B1D11C42DB07A4400C0535F92DBB87A2E346D3D** ___1_materialsToFill, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14866,7 +14866,7 @@ IL_004b:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 94424
+// Method Definition Index: 94490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_HandleOnDemandLoading_m6E581B24AB8B385B4426525ACE5D363AD5C33C60 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15012,7 +15012,7 @@ IL_0079:
 		return;
 	}
 }
-// Method Definition Index: 94425
+// Method Definition Index: 94491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer_SetMaterialSettingsToFixDrawOrder_mEE7623C59BAD8436C377560C922BA99D0EBCD4EE (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15161,7 +15161,7 @@ IL_009b:
 		return;
 	}
 }
-// Method Definition Index: 94426
+// Method Definition Index: 94492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer__ctor_m683F6C4DAFD31AED8A4FDB6D3ADEA8B96C0CC906 (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15240,7 +15240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer__ctor_m683F6C4DAFD31AED
 		return;
 	}
 }
-// Method Definition Index: 94427
+// Method Definition Index: 94493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer__cctor_m0AB13A89A323A753163EC156C26E37FCBA74122C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15271,7 +15271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRenderer__cctor_m0AB13A89A323A75
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94428
+// Method Definition Index: 94494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteMaskInteractionMaterials_get_AnyMaterialCreated_mE9622BFD1BC2A52BAC54C7618728879290A0401C (SpriteMaskInteractionMaterials_tF9C97C34FC619F4BCF4E47C16262899351C10720* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15304,7 +15304,7 @@ IL_001d:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 94429
+// Method Definition Index: 94495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteMaskInteractionMaterials__ctor_m4F1E31DFF7FFCA67EF4A53F78E26C7903A8C868F (SpriteMaskInteractionMaterials_tF9C97C34FC619F4BCF4E47C16262899351C10720* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15380,7 +15380,7 @@ void InstructionDelegate_Invoke_m62BCAA5A5A44BED3368E534BEDEA4228B9ADF1BC_OpenGe
 	NullCheck(___0_instruction);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_instruction);
 }
-// Method Definition Index: 94430
+// Method Definition Index: 94496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate__ctor_m8501743005CF33FB26B0CE5DF0D6E47FE0417E1B (InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -15433,20 +15433,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate__ctor_m8501743005CF3
 	}
 	__this->___extra_arg = (intptr_t)&InstructionDelegate_Invoke_m62BCAA5A5A44BED3368E534BEDEA4228B9ADF1BC_Multicast;
 }
-// Method Definition Index: 94431
+// Method Definition Index: 94497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate_Invoke_m62BCAA5A5A44BED3368E534BEDEA4228B9ADF1BC (InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_instruction, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94432
+// Method Definition Index: 94498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* InstructionDelegate_BeginInvoke_mDC31AC73DCEC721546E99CF984A24EEC16E825E6 (InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_instruction;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94433
+// Method Definition Index: 94499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InstructionDelegate_EndInvoke_mBD2EF52EF743D36997E7DC82B639081917E41513 (InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -15501,7 +15501,7 @@ void SkeletonRendererDelegate_Invoke_m1DFB18B29B96488A1CCA9CC58AA8D283DFAB7C05_O
 	NullCheck(___0_skeletonRenderer);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_skeletonRenderer);
 }
-// Method Definition Index: 94434
+// Method Definition Index: 94500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate__ctor_mE51AA95D04491A0D789EF44167A933DD172FA52D (SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -15554,20 +15554,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate__ctor_mE51AA95D
 	}
 	__this->___extra_arg = (intptr_t)&SkeletonRendererDelegate_Invoke_m1DFB18B29B96488A1CCA9CC58AA8D283DFAB7C05_Multicast;
 }
-// Method Definition Index: 94435
+// Method Definition Index: 94501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_Invoke_m1DFB18B29B96488A1CCA9CC58AA8D283DFAB7C05 (SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* __this, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_skeletonRenderer, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_skeletonRenderer, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94436
+// Method Definition Index: 94502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SkeletonRendererDelegate_BeginInvoke_m139FD51BD5DAE5124109BCE9C9C37C7C4E93D5C4 (SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* __this, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_skeletonRenderer, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_skeletonRenderer;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94437
+// Method Definition Index: 94503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_EndInvoke_m145996F3C0D88DA6F4F74C58A11255D022C2AE1A (SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -15580,7 +15580,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_EndInvoke_m1459
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94438
+// Method Definition Index: 94504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass99_0__ctor_mF7AD3D48EB43F63DD909655D5655A3852516586A (U3CU3Ec__DisplayClass99_0_t36ADA47A51C4F07920F626FA369E05A1E49115C5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15588,7 +15588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass99_0__ctor_mF7AD3D4
 		return;
 	}
 }
-// Method Definition Index: 94439
+// Method Definition Index: 94505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass99_0_U3CFindAndApplySeparatorSlotsU3Eb__0_mA6E091C2D72DB60622A2E74470E3F0522EFC0216 (U3CU3Ec__DisplayClass99_0_t36ADA47A51C4F07920F626FA369E05A1E49115C5* __this, String_t* ___0_slotName, const RuntimeMethod* method) 
 {
 	{
@@ -15609,7 +15609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass99_0_U3CFindAndAppl
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94440
+// Method Definition Index: 94506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_SetCustomMaterialOverrides_mF28E7E7FECC26E621B7B4E4B4B350D25250EF198 (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15708,7 +15708,7 @@ IL_0052:
 		return;
 	}
 }
-// Method Definition Index: 94441
+// Method Definition Index: 94507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_RemoveCustomMaterialOverrides_mC1F1030DCBFB1AEE74C62CE3FF54365E95B62406 (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15828,7 +15828,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 94442
+// Method Definition Index: 94508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_SetCustomTextureOverrides_m8C380B0D5A4683ABD326F121CC1050ED660215F4 (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15927,7 +15927,7 @@ IL_0052:
 		return;
 	}
 }
-// Method Definition Index: 94443
+// Method Definition Index: 94509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_RemoveCustomTextureOverrides_m61F27AD35CF03016B0FFFEB7491E9FD74FE1066C (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16047,7 +16047,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 94444
+// Method Definition Index: 94510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_OnEnable_m92579655933DE9E5AD4D11B18E00E7B76149A357 (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16112,7 +16112,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 94445
+// Method Definition Index: 94511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials_OnDisable_mE52DBB249210130F6124DB2FC5DDAE6A4816DFBA (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16152,7 +16152,7 @@ IL_0019:
 		return;
 	}
 }
-// Method Definition Index: 94446
+// Method Definition Index: 94512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonGraphicCustomMaterials__ctor_mF95810164DE0ED804C0A8948091D5A42F5B9BE97 (SkeletonGraphicCustomMaterials_t25DEBE3DDD0C0FE053CECEA83A4523C935482C90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16241,7 +16241,7 @@ IL2CPP_EXTERN_C void AtlasMaterialOverride_t90720B0A648B7E43B2E50B2533099C59A14B
 IL2CPP_EXTERN_C void AtlasMaterialOverride_t90720B0A648B7E43B2E50B2533099C59A14B518C_marshal_com_cleanup(AtlasMaterialOverride_t90720B0A648B7E43B2E50B2533099C59A14B518C_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 94447
+// Method Definition Index: 94513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AtlasMaterialOverride_Equals_mFB3ACF0BF8E07E98659758CABC399AD1C225429C (AtlasMaterialOverride_t90720B0A648B7E43B2E50B2533099C59A14B518C* __this, AtlasMaterialOverride_t90720B0A648B7E43B2E50B2533099C59A14B518C ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16358,7 +16358,7 @@ IL2CPP_EXTERN_C void AtlasTextureOverride_tDE83955EB2F03720B0B0AD8E5E3E1DF978B18
 IL2CPP_EXTERN_C void AtlasTextureOverride_tDE83955EB2F03720B0B0AD8E5E3E1DF978B187E0_marshal_com_cleanup(AtlasTextureOverride_tDE83955EB2F03720B0B0AD8E5E3E1DF978B187E0_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 94448
+// Method Definition Index: 94514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AtlasTextureOverride_Equals_mA04F4F7C5F3AA9BC57943C9D38A0583FB40CF0E8 (AtlasTextureOverride_tDE83955EB2F03720B0B0AD8E5E3E1DF978B187E0* __this, AtlasTextureOverride_tDE83955EB2F03720B0B0AD8E5E3E1DF978B187E0 ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16421,7 +16421,7 @@ IL2CPP_EXTERN_C  bool AtlasTextureOverride_Equals_mA04F4F7C5F3AA9BC57943C9D38A05
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94449
+// Method Definition Index: 94515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_SetCustomSlotMaterials_m12BA70987FEFBFAE30392125400D821B8E0B0558 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16548,7 +16548,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 94450
+// Method Definition Index: 94516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_RemoveCustomSlotMaterials_m3875577F8FD110134280E6559BA0CAB07023A811 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16696,7 +16696,7 @@ IL_008a:
 		return;
 	}
 }
-// Method Definition Index: 94451
+// Method Definition Index: 94517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_SetCustomMaterialOverrides_m26B6B02B9142253C6C3CF082491856DD729A8FD4 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16795,7 +16795,7 @@ IL_0052:
 		return;
 	}
 }
-// Method Definition Index: 94452
+// Method Definition Index: 94518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_RemoveCustomMaterialOverrides_m968AEA7DC8035E4ABF9D3DC7EFF0093A1929FE14 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16915,7 +16915,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 94453
+// Method Definition Index: 94519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_OnEnable_m1F8F5480311383E92F0E3C667B04CC2D12380E04 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16980,7 +16980,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 94454
+// Method Definition Index: 94520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials_OnDisable_m14BFA987AE01C62DC05F4827EFFE709AEBE58C63 (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17020,7 +17020,7 @@ IL_0019:
 		return;
 	}
 }
-// Method Definition Index: 94455
+// Method Definition Index: 94521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonRendererCustomMaterials__ctor_m37DF744084DDF0D3A07B605D45E5396277C4A3AD (SkeletonRendererCustomMaterials_t1DB99079C69C634E0F4EF184C7568734164CD1B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17109,7 +17109,7 @@ IL2CPP_EXTERN_C void SlotMaterialOverride_tD4F9203A940F56D51ABB89E576AE2F9A8A821
 IL2CPP_EXTERN_C void SlotMaterialOverride_tD4F9203A940F56D51ABB89E576AE2F9A8A82154E_marshal_com_cleanup(SlotMaterialOverride_tD4F9203A940F56D51ABB89E576AE2F9A8A82154E_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 94456
+// Method Definition Index: 94522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SlotMaterialOverride_Equals_m4553ED47D88CBAC12A783B23B631BA0936B6C8EE (SlotMaterialOverride_tD4F9203A940F56D51ABB89E576AE2F9A8A82154E* __this, SlotMaterialOverride_tD4F9203A940F56D51ABB89E576AE2F9A8A82154E ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17225,7 +17225,7 @@ IL2CPP_EXTERN_C void AtlasMaterialOverride_t5C36C7E96DFD795612692C656DFE54481902
 IL2CPP_EXTERN_C void AtlasMaterialOverride_t5C36C7E96DFD795612692C656DFE544819023BA6_marshal_com_cleanup(AtlasMaterialOverride_t5C36C7E96DFD795612692C656DFE544819023BA6_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 94457
+// Method Definition Index: 94523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AtlasMaterialOverride_Equals_m77DA17B29ED1C6731FADFEDB976B9CD3E10422B5 (AtlasMaterialOverride_t5C36C7E96DFD795612692C656DFE544819023BA6* __this, AtlasMaterialOverride_t5C36C7E96DFD795612692C656DFE544819023BA6 ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17288,7 +17288,7 @@ IL2CPP_EXTERN_C  bool AtlasMaterialOverride_Equals_m77DA17B29ED1C6731FADFEDB976B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94458
+// Method Definition Index: 94524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_Start_mEA56303D3AF0D490048B2D6EC0D8A327FF04EFE2 (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17357,7 +17357,7 @@ IL_0043:
 		return;
 	}
 }
-// Method Definition Index: 94459
+// Method Definition Index: 94525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_FixedUpdate_m3CECE5370B52DE58B8B6CF7002E7C9FD177700B8 (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17400,7 +17400,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 94460
+// Method Definition Index: 94526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_HandleFlip_m4DFFBA6B55000942533650DC1E206948CB133B08 (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, bool ___0_isFlippedX, const RuntimeMethod* method) 
 {
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
@@ -17536,7 +17536,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 94461
+// Method Definition Index: 94527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_ResetJointPositions_m1F28C2A2BBF1DF391F596CF443E9A7EBEEBA8A4D (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, HingeJoint2DU5BU5D_t2DED829677317582C4C46815587F41383F27FDD6* ___0_joints, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17604,7 +17604,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 94462
+// Method Definition Index: 94528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_CompensateMovementAfterFlipX_m8B092B7BA2F66D100124865B7ADE86C66B5534DF (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_toActivate, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_toDeactivate, const RuntimeMethod* method) 
 {
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
@@ -17646,7 +17646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection_CompensateM
 		return;
 	}
 }
-// Method Definition Index: 94463
+// Method Definition Index: 94529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection__ctor_m696E1462A6A72D64EFB81CA7AFBD987378A8B898 (ActivateBasedOnFlipDirection_tC145F40AF7B7C54CB635E6C8803D1AB9842D59D0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17662,7 +17662,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActivateBasedOnFlipDirection__ctor_m696E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94464
+// Method Definition Index: 94530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody_Awake_m730E81B88BE1660344A87A0B1A831667577055A9 (FollowLocationRigidbody_tA52B660CA639AAED069E4E97D228FA7FC97992F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17681,7 +17681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody_Awake_m730E81B88
 		return;
 	}
 }
-// Method Definition Index: 94465
+// Method Definition Index: 94531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody_FixedUpdate_m550DC892D3E441A3351F063CC8C8E4451D802938 (FollowLocationRigidbody_tA52B660CA639AAED069E4E97D228FA7FC97992F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17705,7 +17705,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody_FixedUpdate_m550
 		return;
 	}
 }
-// Method Definition Index: 94466
+// Method Definition Index: 94532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody__ctor_m1D564196AFD4FAB1B5806A1B5FA0775E3EFA0DE9 (FollowLocationRigidbody_tA52B660CA639AAED069E4E97D228FA7FC97992F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17721,7 +17721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody__ctor_m1D564196A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94467
+// Method Definition Index: 94533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody2D_Awake_mD82A58ECF0F9D093CB05D8F50E3B1A0014CF82A4 (FollowLocationRigidbody2D_t0D79AB61026B11A9AB6D17784331F4E402FE1067* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17740,7 +17740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody2D_Awake_mD82A58E
 		return;
 	}
 }
-// Method Definition Index: 94468
+// Method Definition Index: 94534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody2D_FixedUpdate_m3C737C56500EE8672113F75F8E866BC10857A251 (FollowLocationRigidbody2D_t0D79AB61026B11A9AB6D17784331F4E402FE1067* __this, const RuntimeMethod* method) 
 {
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
@@ -17801,7 +17801,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 94469
+// Method Definition Index: 94535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody2D__ctor_m4B5A1FAEB3BCF2C0B213F67EFECCFADC3FAB3854 (FollowLocationRigidbody2D_t0D79AB61026B11A9AB6D17784331F4E402FE1067* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17817,7 +17817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowLocationRigidbody2D__ctor_m4B5A1FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94470
+// Method Definition Index: 94536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_Start_m68C8B2708A3043F39808A1B99B06EECDE13CA23A (FollowSkeletonUtilityRootRotation_t789247CBEAACAC6FD0DDEDAF9DA3B3C06FF9DF79* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17832,7 +17832,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_Start_
 		return;
 	}
 }
-// Method Definition Index: 94471
+// Method Definition Index: 94537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_FixedUpdate_mBF853CA181DBF4F93061046F6CCE8F3EACEA0095 (FollowSkeletonUtilityRootRotation_t789247CBEAACAC6FD0DDEDAF9DA3B3C06FF9DF79* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -17912,7 +17912,7 @@ IL_0078:
 		return;
 	}
 }
-// Method Definition Index: 94472
+// Method Definition Index: 94538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_CompensatePositionToYRotation_mF1511104D9A44B42A1C0B927002146E40578507B (FollowSkeletonUtilityRootRotation_t789247CBEAACAC6FD0DDEDAF9DA3B3C06FF9DF79* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -17955,7 +17955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_Compen
 		return;
 	}
 }
-// Method Definition Index: 94473
+// Method Definition Index: 94539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_CompensatePositionToXRotation_m97869FEB12AEE04D66D141E1713599EE60700A3B (FollowSkeletonUtilityRootRotation_t789247CBEAACAC6FD0DDEDAF9DA3B3C06FF9DF79* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -17998,7 +17998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation_Compen
 		return;
 	}
 }
-// Method Definition Index: 94474
+// Method Definition Index: 94540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation__ctor_m16146E67BD6AE577375296DE3E0F7EBC3320D1F2 (FollowSkeletonUtilityRootRotation_t789247CBEAACAC6FD0DDEDAF9DA3B3C06FF9DF79* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18014,7 +18014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FollowSkeletonUtilityRootRotation__ctor_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94475
+// Method Definition Index: 94541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E* SkeletonUtility_AddBoundingBoxGameObject_mEA0426B3A24000341C651929C33399C7A47055BC (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___0_skeleton, String_t* ___1_skinName, String_t* ___2_slotName, String_t* ___3_attachmentName, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_parent, bool ___5_isTrigger, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18208,7 +18208,7 @@ IL_009f:
 		return (PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E*)NULL;
 	}
 }
-// Method Definition Index: 94476
+// Method Definition Index: 94542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E* SkeletonUtility_AddBoundingBoxGameObject_m30BDA61E2E9E356D7ABBB17636F1B8A6256F6502 (String_t* ___0_name, BoundingBoxAttachment_t8D7BD64B4ED6D65956FAC1027CE4FDD7CF77D6AB* ___1_box, Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* ___2_slot, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_parent, bool ___4_isTrigger, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18296,7 +18296,7 @@ IL_0016:
 		return L_20;
 	}
 }
-// Method Definition Index: 94477
+// Method Definition Index: 94543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E* SkeletonUtility_AddBoundingBoxAsComponent_m407BC349B918AC91FE695103B6A3F31801DD3BDF (BoundingBoxAttachment_t8D7BD64B4ED6D65956FAC1027CE4FDD7CF77D6AB* ___0_box, Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* ___1_slot, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___2_gameObject, bool ___3_isTrigger, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18339,7 +18339,7 @@ IL_0005:
 		return L_5;
 	}
 }
-// Method Definition Index: 94478
+// Method Definition Index: 94544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_SetColliderPointsLocal_m1B00EB300DC5A427A6DC79D4C19A4995C6C37F58 (PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E* ___0_collider, Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* ___1_slot, BoundingBoxAttachment_t8D7BD64B4ED6D65956FAC1027CE4FDD7CF77D6AB* ___2_box, float ___3_scale, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18446,7 +18446,7 @@ IL_004f:
 		return;
 	}
 }
-// Method Definition Index: 94479
+// Method Definition Index: 94545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 SkeletonUtility_GetBoundingBoxBounds_m06A0D058FBDD9CDBBA6CA33CF1ABF5A9BEB2F4E6 (BoundingBoxAttachment_t8D7BD64B4ED6D65956FAC1027CE4FDD7CF77D6AB* ___0_boundingBox, float ___1_depth, const RuntimeMethod* method) 
 {
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
@@ -18535,7 +18535,7 @@ IL_0050:
 		return L_25;
 	}
 }
-// Method Definition Index: 94480
+// Method Definition Index: 94546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* SkeletonUtility_AddBoneRigidbody2D_m29109ABD88382549FCE3DFC03F5CE6C57E04A12E (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, bool ___1_isKinematic, float ___2_gravityScale, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18615,7 +18615,7 @@ IL_002b:
 		return L_10;
 	}
 }
-// Method Definition Index: 94481
+// Method Definition Index: 94547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_add_OnReset_m382D34E43869904E7DE1F6F74BF18FFD9B63FA84 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18658,7 +18658,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94482
+// Method Definition Index: 94548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_remove_OnReset_m4F7C095BE6C27D3692EF2AB9812BC1F80DD4F47D (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18701,7 +18701,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 94483
+// Method Definition Index: 94549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_Update_mABE66D87F654426037B091F1994D7727F5F0E3E7 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18926,7 +18926,7 @@ IL_012b:
 		return;
 	}
 }
-// Method Definition Index: 94484
+// Method Definition Index: 94550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateToMeshScaleAndOffset_m0757DEC990F08877B6EAB0E30A9FFDC8B0BF90B1 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A ___0_ignoredParameter, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19025,7 +19025,7 @@ IL_0098:
 		return;
 	}
 }
-// Method Definition Index: 94485
+// Method Definition Index: 94551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SkeletonUtility_get_SkeletonComponent_m690EF9A05D4A2708E51AD08B3691463F12CEEE88 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19119,7 +19119,7 @@ IL_004a:
 		return L_10;
 	}
 }
-// Method Definition Index: 94486
+// Method Definition Index: 94552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* SkeletonUtility_get_Skeleton_mEDAF52E18BDAF97DC878AB920CA39DB1FC2EE384 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19152,7 +19152,7 @@ IL_000a:
 		return L_2;
 	}
 }
-// Method Definition Index: 94487
+// Method Definition Index: 94553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonUtility_get_IsValid_mCDF174678070F32B855AB7F1929E410F0C68B850 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19212,7 +19212,7 @@ IL_0037:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 94488
+// Method Definition Index: 94554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SkeletonUtility_get_PositionScale_m731F77729DB16273B34EFF38475907B8D04EACB5 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19221,7 +19221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SkeletonUtility_get_PositionScale_m731F
 		return L_0;
 	}
 }
-// Method Definition Index: 94489
+// Method Definition Index: 94555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SkeletonUtility_get_PositionOffset_mF2F08ABDE2CBA9B4AFFA4488C633C297D6E7AE30 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19230,7 +19230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		return L_0;
 	}
 }
-// Method Definition Index: 94490
+// Method Definition Index: 94556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_ResubscribeEvents_mD121BC490BCC16444E55E304CD3B1914CA46B490 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19242,7 +19242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_ResubscribeEvents_mD121B
 		return;
 	}
 }
-// Method Definition Index: 94491
+// Method Definition Index: 94557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_ResubscribeIndependentEvents_mD7396A3E36E9639F15D83B758E9BA8BC35540B67 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19356,7 +19356,7 @@ IL_00de:
 		return;
 	}
 }
-// Method Definition Index: 94492
+// Method Definition Index: 94558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_ResubscribeDependentEvents_mB8E62974F525190F4E2FD8E5B93F6BB757D9CABD (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19438,7 +19438,7 @@ IL_007c:
 		return;
 	}
 }
-// Method Definition Index: 94493
+// Method Definition Index: 94559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_OnEnable_m2112464BA109E9ADEA14DC419BEA9E7970E481ED (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19656,7 +19656,7 @@ IL_00c8:
 		return;
 	}
 }
-// Method Definition Index: 94494
+// Method Definition Index: 94560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_Start_m27CEE2EC8D42BD641E3398BB537BDCFA67FC6FF1 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19666,7 +19666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_Start_m27CEE2EC8D42BD641
 		return;
 	}
 }
-// Method Definition Index: 94495
+// Method Definition Index: 94561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_OnDisable_mFB809A78CADDB6619C9628176325073C77C20314 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19769,7 +19769,7 @@ IL_00ae:
 		return;
 	}
 }
-// Method Definition Index: 94496
+// Method Definition Index: 94562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_HandleRendererReset_m7466CAE0D5DE0B34DB6B713FED58B29BE2E3BE5B (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_r, const RuntimeMethod* method) 
 {
 	{
@@ -19795,7 +19795,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 94497
+// Method Definition Index: 94563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_HandleRendererReset_m9DA342A1A9C1FF9A9283705EC6E93BC2909B6AD2 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* ___0_g, const RuntimeMethod* method) 
 {
 	{
@@ -19821,7 +19821,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 94498
+// Method Definition Index: 94564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_RegisterBone_mA639692F136F8985C4131BE5ACFC12058286CC99 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* ___0_bone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19861,7 +19861,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 94499
+// Method Definition Index: 94565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UnregisterBone_m51921FDC407F0264964D95C53090ABDA525E284D (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* ___0_bone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19881,7 +19881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UnregisterBone_m51921FDC
 		return;
 	}
 }
-// Method Definition Index: 94500
+// Method Definition Index: 94566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_RegisterConstraint_mD63E09E2441ED7A2CDBEFCCA6ECB88A7AB1D783C (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityConstraint_tDF043BEE808F1AF020EEB2BC58935EE5880DC811* ___0_constraint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19921,7 +19921,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 94501
+// Method Definition Index: 94567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UnregisterConstraint_mB0FF80DA4F279794949D4DE4780A106A9BAA5356 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, SkeletonUtilityConstraint_tDF043BEE808F1AF020EEB2BC58935EE5880DC811* ___0_constraint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19941,7 +19941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UnregisterConstraint_mB0
 		return;
 	}
 }
-// Method Definition Index: 94502
+// Method Definition Index: 94568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_CollectBones_mBE53AC5FC57B641634E93FA1E7BA36C918A80714 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20221,7 +20221,7 @@ IL_0141:
 		return;
 	}
 }
-// Method Definition Index: 94503
+// Method Definition Index: 94569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateLocal_m5007C24E95ABD9B829CB3FCB390DB4FC0DE48731 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, RuntimeObject* ___0_anim, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20309,7 +20309,7 @@ IL_0035:
 		return;
 	}
 }
-// Method Definition Index: 94504
+// Method Definition Index: 94570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateWorld_mA631A0C4ABE7AA8017FB59AC85E34BC4CAD326C0 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, RuntimeObject* ___0_anim, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20365,7 +20365,7 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 94505
+// Method Definition Index: 94571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateComplete_m6052F960AEA033EB257C59BE89927B4BC72BB226 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, RuntimeObject* ___0_anim, const RuntimeMethod* method) 
 {
 	{
@@ -20375,7 +20375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateComplete_m6052F960
 		return;
 	}
 }
-// Method Definition Index: 94506
+// Method Definition Index: 94572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility_UpdateAllBones_mB524F96F825F1C4C659F04FC6F949DAFC8BD872F (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, int32_t ___0_phase, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20466,7 +20466,7 @@ IL_003b:
 		return;
 	}
 }
-// Method Definition Index: 94507
+// Method Definition Index: 94573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SkeletonUtility_GetBoneRoot_m19A99BFA4FE09C521BA4DE052EBCFB7284D60667 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20558,7 +20558,7 @@ IL_0035:
 		return L_18;
 	}
 }
-// Method Definition Index: 94508
+// Method Definition Index: 94574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* SkeletonUtility_SpawnRoot_m4BD118D47D9AE09A9E75876F9C937D27045E2983 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, int32_t ___0_mode, bool ___1_pos, bool ___2_rot, bool ___3_sca, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20596,7 +20596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_10;
 	}
 }
-// Method Definition Index: 94509
+// Method Definition Index: 94575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* SkeletonUtility_SpawnHierarchy_m316A6A20D96D374509F8148BED45772D8B342A04 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, int32_t ___0_mode, bool ___1_pos, bool ___2_rot, bool ___3_sca, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20634,7 +20634,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_10;
 	}
 }
-// Method Definition Index: 94510
+// Method Definition Index: 94576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* SkeletonUtility_SpawnBoneRecursively_mF8FD609E1A4C4EC848670CE6DAAA7E989805A5D2 (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, Bone_tC5BB616A04722279E675558888991F720C090467* ___0_bone, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, int32_t ___2_mode, bool ___3_pos, bool ___4_rot, bool ___5_sca, const RuntimeMethod* method) 
 {
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
@@ -20713,7 +20713,7 @@ IL_0046:
 		return L_27;
 	}
 }
-// Method Definition Index: 94511
+// Method Definition Index: 94577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* SkeletonUtility_SpawnBone_m884AC4FE11E81869518B2A3F770F9DCCC60D598E (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, Bone_tC5BB616A04722279E675558888991F720C090467* ___0_bone, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, int32_t ___2_mode, bool ___3_pos, bool ___4_rot, bool ___5_sca, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20929,7 +20929,7 @@ IL_012e:
 		return L_62;
 	}
 }
-// Method Definition Index: 94512
+// Method Definition Index: 94578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtility__ctor_mC41F338BDD71D577C3F3A651752F4F1B1F2F5E1A (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21000,7 +21000,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_SkeletonUtilityDelegate_tA7917FDB91
 	il2cppPInvokeFunc();
 
 }
-// Method Definition Index: 94513
+// Method Definition Index: 94579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate__ctor_m511632B03FEACB5264601335511AF5DA4F05C080 (SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -21029,19 +21029,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate__ctor_m511632B03
 	}
 	__this->___extra_arg = (intptr_t)&SkeletonUtilityDelegate_Invoke_m721D1AB531E3D6195713B1FAEB54974217B87913_Multicast;
 }
-// Method Definition Index: 94514
+// Method Definition Index: 94580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate_Invoke_m721D1AB531E3D6195713B1FAEB54974217B87913 (SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94515
+// Method Definition Index: 94581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SkeletonUtilityDelegate_BeginInvoke_m2A8A5EB861BEAE8D0D3E4CFF3ED1B368CF0F66C0 (SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* __this, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___0_callback, RuntimeObject* ___1_object, const RuntimeMethod* method) 
 {
 	void *__d_args[1] = {0};
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___0_callback, (RuntimeObject*)___1_object);
 }
-// Method Definition Index: 94516
+// Method Definition Index: 94582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate_EndInvoke_mB414B809F27E2686F53F04E7029698F9ED555087 (SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -21054,7 +21054,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate_EndInvoke_mB414B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94517
+// Method Definition Index: 94583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonUtilityBone_get_IncompatibleTransformMode_m8B5B926883A24484C6E0C6317B79B117BD642182 (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21063,7 +21063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonUtilityBone_get_IncompatibleTran
 		return L_0;
 	}
 }
-// Method Definition Index: 94518
+// Method Definition Index: 94584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_Reset_mCE52D7062C3C5C1F3A9C9AF42987DCC332082569 (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21158,7 +21158,7 @@ IL_003e:
 		return;
 	}
 }
-// Method Definition Index: 94519
+// Method Definition Index: 94585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_OnEnable_m9D652F9AE615833FFAB575D88545A5BF109FF887 (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21225,7 +21225,7 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 94520
+// Method Definition Index: 94586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_HandleOnReset_mFCBBE2AB8D5F644A0F69F6379D2EE3B994DEE7DB (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21235,7 +21235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_HandleOnReset_mFCBBE
 		return;
 	}
 }
-// Method Definition Index: 94521
+// Method Definition Index: 94587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_OnDisable_m23CC97EB2A8EEF977A5CB1524FDC74674B909183 (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21276,7 +21276,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 94522
+// Method Definition Index: 94588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_DoUpdate_mD39C7867934D0B7829DB126E5C28DEC54C733FCE (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, int32_t ___0_phase, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22142,7 +22142,7 @@ IL_0563:
 		return;
 	}
 }
-// Method Definition Index: 94523
+// Method Definition Index: 94589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonUtilityBone_BoneTransformModeIncompatible_mA1DAB4DE0F14B5E0BFEEA1514C625BEF649EA74A (Bone_tC5BB616A04722279E675558888991F720C090467* ___0_bone, const RuntimeMethod* method) 
 {
 	{
@@ -22159,7 +22159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SkeletonUtilityBone_BoneTransformModeInc
 		return (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 94524
+// Method Definition Index: 94590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_AddBoundingBox_m33EB2B0854C83BB16F6F26001FC15B585CD346B4 (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, String_t* ___0_skinName, String_t* ___1_slotName, String_t* ___2_attachmentName, const RuntimeMethod* method) 
 {
 	{
@@ -22187,7 +22187,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone_AddBoundingBox_m33EB
 		return;
 	}
 }
-// Method Definition Index: 94525
+// Method Definition Index: 94591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone__ctor_m253471B1C6755C182E4DEB70F93B5AD5E33D72DC (SkeletonUtilityBone_t9568B35B3800279D1394B1D282DFCFBA96B2D7E8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22223,7 +22223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityBone__ctor_m253471B1C6755
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94526
+// Method Definition Index: 94592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityConstraint_OnEnable_m80064A37ECE0CA3D99507A0EFF47802542A6C3BA (SkeletonUtilityConstraint_tDF043BEE808F1AF020EEB2BC58935EE5880DC811* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22255,7 +22255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityConstraint_OnEnable_m8006
 		return;
 	}
 }
-// Method Definition Index: 94527
+// Method Definition Index: 94593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityConstraint_OnDisable_mE07969C55C851CA9BEA90BFFE43E47D5906642CC (SkeletonUtilityConstraint_tDF043BEE808F1AF020EEB2BC58935EE5880DC811* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22267,7 +22267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityConstraint_OnDisable_mE07
 		return;
 	}
 }
-// Method Definition Index: 94529
+// Method Definition Index: 94595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SkeletonUtilityConstraint__ctor_mB15E8A658E850D0FA65995A9B054311F90F5826D (SkeletonUtilityConstraint_tDF043BEE808F1AF020EEB2BC58935EE5880DC811* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22341,7 +22341,7 @@ void ISkeletonAnimationDelegate_Invoke_m332DA980F8297C264D6E09BEF1D1F1CE0C5A7DA1
 	NullCheck(___0_animated);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_animated);
 }
-// Method Definition Index: 94530
+// Method Definition Index: 94596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ISkeletonAnimationDelegate__ctor_mF880EAA7CB9E8EEF08D8DA20B7FEECA51003ECFA (ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -22394,20 +22394,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ISkeletonAnimationDelegate__ctor_mF880EA
 	}
 	__this->___extra_arg = (intptr_t)&ISkeletonAnimationDelegate_Invoke_m332DA980F8297C264D6E09BEF1D1F1CE0C5A7DA1_Multicast;
 }
-// Method Definition Index: 94531
+// Method Definition Index: 94597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ISkeletonAnimationDelegate_Invoke_m332DA980F8297C264D6E09BEF1D1F1CE0C5A7DA1 (ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* __this, RuntimeObject* ___0_animated, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_animated, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94532
+// Method Definition Index: 94598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ISkeletonAnimationDelegate_BeginInvoke_m4506100107FE54DBF5C35E62D86B0873C013DA80 (ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* __this, RuntimeObject* ___0_animated, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_animated;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94533
+// Method Definition Index: 94599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ISkeletonAnimationDelegate_EndInvoke_m100AA3CF941620F29BDA58496BCB21F299A36CEB (ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -22462,7 +22462,7 @@ void UpdateBonesDelegate_Invoke_m88C8AF209870728A9EBEC2B9C20BD37F8CB08A5A_OpenGe
 	NullCheck(___0_animated);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_animated);
 }
-// Method Definition Index: 94534
+// Method Definition Index: 94600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateBonesDelegate__ctor_m5D2643AAEC1F332B439ECC8C8EC749DB2428E48B (UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -22515,20 +22515,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateBonesDelegate__ctor_m5D2643AAEC1F3
 	}
 	__this->___extra_arg = (intptr_t)&UpdateBonesDelegate_Invoke_m88C8AF209870728A9EBEC2B9C20BD37F8CB08A5A_Multicast;
 }
-// Method Definition Index: 94535
+// Method Definition Index: 94601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateBonesDelegate_Invoke_m88C8AF209870728A9EBEC2B9C20BD37F8CB08A5A (UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* __this, RuntimeObject* ___0_animated, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_animated, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94536
+// Method Definition Index: 94602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UpdateBonesDelegate_BeginInvoke_m4E08AC268EE4886BA2A229111E2369E40D18D051 (UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* __this, RuntimeObject* ___0_animated, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_animated;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94537
+// Method Definition Index: 94603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateBonesDelegate_EndInvoke_mE06C1D94806D9E22737582FE19C20A76261B6209 (UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -22541,7 +22541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateBonesDelegate_EndInvoke_mE06C1D948
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94538
+// Method Definition Index: 94604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ISpineComponentExtensions_IsNullOrDestroyed_mC35DD2217E1BFDDF40E8468C4DE84E6021349BF1 (RuntimeObject* ___0_component, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22602,7 +22602,7 @@ void MeshGeneratorDelegate_Invoke_m9445072BFEFA593C9DF5F013B7A195948E041DBD_Open
 	typedef void (*FunctionPointerType) (MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_buffers, method);
 }
-// Method Definition Index: 94561
+// Method Definition Index: 94627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGeneratorDelegate__ctor_m065A8D382671D9F933DD23A220C4BEBF19E9F37B (MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -22631,13 +22631,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGeneratorDelegate__ctor_m065A8D38267
 	}
 	__this->___extra_arg = (intptr_t)&MeshGeneratorDelegate_Invoke_m9445072BFEFA593C9DF5F013B7A195948E041DBD_Multicast;
 }
-// Method Definition Index: 94562
+// Method Definition Index: 94628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGeneratorDelegate_Invoke_m9445072BFEFA593C9DF5F013B7A195948E041DBD (MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* __this, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A ___0_buffers, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_buffers, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94563
+// Method Definition Index: 94629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshGeneratorDelegate_BeginInvoke_m7662B61422C61A64AC98D770034BAF9BE905D1C3 (MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* __this, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A ___0_buffers, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22650,7 +22650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MeshGeneratorDelegate_BeginInv
 	__d_args[0] = Box(MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A_il2cpp_TypeInfo_var, &___0_buffers);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 94564
+// Method Definition Index: 94630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGeneratorDelegate_EndInvoke_mCE79469A59F47909D0A40BD36E575FCDAD165EA3 (MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -22717,7 +22717,7 @@ IL2CPP_EXTERN_C void MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F
 IL2CPP_EXTERN_C void MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A_marshal_com_cleanup(MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 94565
+// Method Definition Index: 94631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGeneratorBuffers_get_uv2Buffer_mA549000E8EA4190C5A79ACD9EB566BB8A0499610 (MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22738,7 +22738,7 @@ IL2CPP_EXTERN_C  Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGe
 	_returnValue = MeshGeneratorBuffers_get_uv2Buffer_mA549000E8EA4190C5A79ACD9EB566BB8A0499610(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 94566
+// Method Definition Index: 94632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGeneratorBuffers_get_uv3Buffer_mC6771B39C785B649B2B85E7AE57E71FD20C0ADBB (MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22767,7 +22767,7 @@ IL2CPP_EXTERN_C  Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGe
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94567
+// Method Definition Index: 94633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGenerator_get_UV2_m61127385D24C53D3BAE5733B37EB426F34CF2E2D (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22784,7 +22784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3
 		return L_4;
 	}
 }
-// Method Definition Index: 94568
+// Method Definition Index: 94634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* MeshGenerator_get_UV3_mC9F7AAE72985C12E0C08A0974A19CF968CEEDE4F (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22801,7 +22801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3
 		return L_4;
 	}
 }
-// Method Definition Index: 94569
+// Method Definition Index: 94635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MeshGenerator_get_VertexCount_m8DABE86192D53006E72C37DA27D75F130CCB72A7 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22812,7 +22812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MeshGenerator_get_VertexCount_m8DABE8
 		return L_1;
 	}
 }
-// Method Definition Index: 94570
+// Method Definition Index: 94636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MeshGenerator_SubmeshIndexCount_m612B5FFAAE0706DCCD22552605E4785D2F8FDB5A (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, int32_t ___0_submeshIndex, const RuntimeMethod* method) 
 {
 	{
@@ -22829,7 +22829,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MeshGenerator_SubmeshIndexCount_m612B
 		return L_5;
 	}
 }
-// Method Definition Index: 94571
+// Method Definition Index: 94637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A MeshGenerator_get_Buffers_m19A27FE5BADA07123759E32144A1A9616DEAC383 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A V_0;
@@ -22867,7 +22867,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshGeneratorBuffers_t9715CB517AFE608442C94A0
 		return L_7;
 	}
 }
-// Method Definition Index: 94572
+// Method Definition Index: 94638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* MeshGenerator_get_SkeletonClipping_m78C1CB84B5064F190E54D4981F1D6D18336BF099 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22876,7 +22876,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53F3F236677EEA
 		return L_0;
 	}
 }
-// Method Definition Index: 94573
+// Method Definition Index: 94639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator__ctor_m0FAA52EDE248E719D17502DFCE3E281A35841B68 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22956,7 +22956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator__ctor_m0FAA52EDE248E719D17
 		return;
 	}
 }
-// Method Definition Index: 94574
+// Method Definition Index: 94640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_GenerateSingleSubmeshInstruction_m3B5D50AFE334FA80C67F698A1909562394A1043C (SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instructionOutput, Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___1_skeleton, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___2_material, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23395,7 +23395,7 @@ IL_01fc:
 		return;
 	}
 }
-// Method Definition Index: 94575
+// Method Definition Index: 94641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MeshGenerator_RequiresMultipleSubmeshesByDrawOrder_m2F37A1E926DA7C68189C67332FCFD51C74F07834 (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___0_skeleton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23579,7 +23579,7 @@ IL_00a1:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 94576
+// Method Definition Index: 94642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_GenerateSkeletonRendererInstruction_mE4A647A59349E68593D1615A7ABCF64AEE0D7690 (SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instructionOutput, Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* ___1_skeleton, Dictionary_2_t48934936522AEB6F71D7681E71616505B5032D05* ___2_customSlotMaterials, List_1_tC0DB86C8C8EEBD50C33C1B9B8B375EBE994F49D8* ___3_separatorSlots, bool ___4_generateMeshOverride, bool ___5_immutableTriangles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24371,7 +24371,7 @@ IL_03b2:
 		return;
 	}
 }
-// Method Definition Index: 94577
+// Method Definition Index: 94643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_TryReplaceMaterials_mE056EA5B820A475F63A5C40B619CCFDEA3EF4710 (ExposedList_1_t2402BC75E08430029FC7A87C9C9ADE973106AAB7* ___0_workingSubmeshInstructions, Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A132FF9745F* ___1_customMaterialOverride, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24460,7 +24460,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 94578
+// Method Definition Index: 94644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_Begin_m7777EF1CF542D1029DE80E0530618D35A784CC5E (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24512,7 +24512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_Begin_m7777EF1CF542D1029DE
 		return;
 	}
 }
-// Method Definition Index: 94579
+// Method Definition Index: 94645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_AddSubmesh_mFA321C247BA31E2B4E820C3AD4E348EC0DE15606 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, SubmeshInstruction_t68BF4E59D915916B83DBECF9DBB712EA91F33ABF ___0_instruction, bool ___1_updateTriangles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26045,7 +26045,7 @@ IL_08c9:
 		return;
 	}
 }
-// Method Definition Index: 94580
+// Method Definition Index: 94646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_BuildMesh_m1CD4ABA110DA76ACCA13CE4B34653446FDB59157 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, bool ___1_updateTriangles, const RuntimeMethod* method) 
 {
 	SubmeshInstructionU5BU5D_t9FF64FD169A3AC0FACB3959CC597761E586FFF73* V_0 = NULL;
@@ -26101,7 +26101,7 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 94581
+// Method Definition Index: 94647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_BuildMeshWithArrays_mF95CA1CB4539973094C7D4119B9B751E1C888C37 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, bool ___1_updateTriangles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28551,7 +28551,7 @@ IL_0e35:
 		return;
 	}
 }
-// Method Definition Index: 94582
+// Method Definition Index: 94648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_ScaleVertexData_mBD924EC620EEB4DC733E0CEF390C6B6706218815 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, float ___0_scale, const RuntimeMethod* method) 
 {
 	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* V_0 = NULL;
@@ -28621,7 +28621,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 94583
+// Method Definition Index: 94649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_ScaleAndOffsetVertexData_m1F401AF90F8AD107B531FC1A316A56744A45DB3F (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, float ___0_scale, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_offset2D, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -28717,7 +28717,7 @@ IL_004d:
 		return;
 	}
 }
-// Method Definition Index: 94584
+// Method Definition Index: 94650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 MeshGenerator_GetMeshBounds_mAA84D5AD3879C99D1A1DA98B489E81E616E6C420 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_0;
@@ -28782,7 +28782,7 @@ IL_001c:
 		return L_23;
 	}
 }
-// Method Definition Index: 94585
+// Method Definition Index: 94651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_AddAttachmentTintBlack_mD26A1149A771D823F295B82744642C49652290AA (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, float ___0_r2, float ___1_g2, float ___2_b2, float ___3_a, int32_t ___4_vertexCount, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -28871,7 +28871,7 @@ IL_007b:
 		return;
 	}
 }
-// Method Definition Index: 94586
+// Method Definition Index: 94652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_PrepareOptionalUVBuffer_m5340F528323706D248E345F1D3C5B41C20AD9D8F (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, ExposedList_1_t5EFE88CC6EBCC80002FC5F97074B122092E478E6** ___0_uvBuffer, int32_t ___1_vertexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28936,7 +28936,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 94587
+// Method Definition Index: 94653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_ResizeOptionalUVBuffer_mFA5B98EC58872CC5B4F5E54BE9195BFFD76E3FA7 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, ExposedList_1_t5EFE88CC6EBCC80002FC5F97074B122092E478E6** ___0_uvBuffer, int32_t ___1_vertexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28989,7 +28989,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 94588
+// Method Definition Index: 94654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_FillVertexData_m728DCACC6172FB300C4D9578FC4535694451287A (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29288,7 +29288,7 @@ IL_0149:
 		return;
 	}
 }
-// Method Definition Index: 94589
+// Method Definition Index: 94655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_FillLateVertexData_mBADADCF2E917093ED13957A7A98FA972AD56BCE4 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29417,7 +29417,7 @@ IL_00b9:
 		return;
 	}
 }
-// Method Definition Index: 94590
+// Method Definition Index: 94656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_FillTriangles_m9D24DDEE6F3633C64766CCECEE05F6601C0A06A1 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -29485,7 +29485,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 94591
+// Method Definition Index: 94657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_EnsureVertexCapacity_m49CE400135FE920E1BFB300FA36EE5D10C3B6EB7 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, int32_t ___0_minimumVertexCount, bool ___1_inlcudeTintBlack, bool ___2_includeTangents, bool ___3_includeNormals, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29653,7 +29653,7 @@ IL_00cd:
 		return;
 	}
 }
-// Method Definition Index: 94592
+// Method Definition Index: 94658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_TrimExcess_mCBB63D893F342E7C5F4694CD8C3614F443F24614 (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29754,7 +29754,7 @@ IL_007d:
 		return;
 	}
 }
-// Method Definition Index: 94593
+// Method Definition Index: 94659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_SolveTangents2DEnsureSize_m21FBBB261BF5008DDF3F312A7025500731F825BB (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD** ___0_tangentBuffer, Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** ___1_tempTanBuffer, int32_t ___2_vertexCount, int32_t ___3_vertexBufferLength, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29831,7 +29831,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 94594
+// Method Definition Index: 94660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_SolveTangents2DTriangles_m5CFED96F406752539FC657A5A5E79325B14AE3E8 (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___0_tempTanBuffer, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___1_triangles, int32_t ___2_triangleCount, Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___3_vertices, Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___4_uvs, int32_t ___5_vertexCount, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -30100,7 +30100,7 @@ IL_01a5:
 		return;
 	}
 }
-// Method Definition Index: 94595
+// Method Definition Index: 94661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_SolveTangents2DBuffer_m913C86B8D3EF3F9AECE2066A2AAAEC4EC510D41C (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___0_tangents, Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___1_tempTanBuffer, int32_t ___2_vertexCount, const RuntimeMethod* method) 
 {
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
@@ -30245,7 +30245,7 @@ IL_00c7:
 		return;
 	}
 }
-// Method Definition Index: 94596
+// Method Definition Index: 94662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_FillMeshLocal_m6C3FF9A34F233409B19CA09AB0F2BAF33D0AF6CF (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* ___1_regionAttachment, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30567,7 +30567,7 @@ IL_0118:
 		return;
 	}
 }
-// Method Definition Index: 94597
+// Method Definition Index: 94663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator_FillMeshLocal_m69B7B8E3E5B5107D8E6DA1D6D811607581C144D9 (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* ___1_meshAttachment, SkeletonData_tB70775C0B4ED6E601C81959ECA4416D51DA72254* ___2_skeletonData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31045,7 +31045,7 @@ IL_01fd:
 		return;
 	}
 }
-// Method Definition Index: 94598
+// Method Definition Index: 94664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator__cctor_mBEC01C060161751D35C76D1F9D83EFEB0887BD81 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31089,19 +31089,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshGenerator__cctor_mBEC01C060161751D35
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 94531
+// Method Definition Index: 94597
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ISkeletonAnimationDelegate_Invoke_m332DA980F8297C264D6E09BEF1D1F1CE0C5A7DA1_inline (ISkeletonAnimationDelegate_tA6B87BF500D4CD6DAF3797EADE7201FE2BCAF2C4* __this, RuntimeObject* ___0_animated, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_animated, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94535
+// Method Definition Index: 94601
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UpdateBonesDelegate_Invoke_m88C8AF209870728A9EBEC2B9C20BD37F8CB08A5A_inline (UpdateBonesDelegate_tDF212048AB03483AD7CDAA46A3D862E4703361FD* __this, RuntimeObject* ___0_animated, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_animated, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94312
+// Method Definition Index: 94378
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* MecanimTranslator_get_Animator_m315DE6F4469A268FC8D32A715B24AC1CAEC107DD_inline (MecanimTranslator_t5800213863911163AA0614B23B48B6D207D09E8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31110,7 +31110,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Animator_t8A52E42AE54F76681838FE9
 		return L_0;
 	}
 }
-// Method Definition Index: 93586
+// Method Definition Index: 93652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tB85C18F6CA42A913025B77D04CB352D919551517* SkeletonData_get_Animations_mFF3F241238F0F7876FB094ABB12A58078D7B6954_inline (SkeletonData_tB70775C0B4ED6E601C81959ECA4416D51DA72254* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31119,7 +31119,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tB85C18F6CA42A91302
 		return L_0;
 	}
 }
-// Method Definition Index: 92487
+// Method Definition Index: 92553
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Animation_get_Name_m3C43B2DFFD1451C503D7E0781983F90C0451283F_inline (Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31128,7 +31128,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Animation_get_Name_m3C4
 		return L_0;
 	}
 }
-// Method Definition Index: 105386
+// Method Definition Index: 106925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorClipInfo_get_weight_m1CC29E2C37B30993EFFD12161059E4AD86EE287D_inline (AnimatorClipInfo_t0C913173594C893E36282602F54ABD06AC1CFA03* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31136,7 +31136,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorClipInfo_get_weight
 		return L_0;
 	}
 }
-// Method Definition Index: 105391
+// Method Definition Index: 106930
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_normalizedTime_m087C7E5A72122ADF18EBB4AC8391103B9119CCC6_inline (AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31144,7 +31144,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_norma
 		return L_0;
 	}
 }
-// Method Definition Index: 105392
+// Method Definition Index: 106931
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_speed_m473826E53D827AEE36A7FF0662AC4817C2EF3495_inline (AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31152,7 +31152,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_speed
 		return L_0;
 	}
 }
-// Method Definition Index: 105393
+// Method Definition Index: 106932
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_speedMultiplier_mA078AADECC98C266C82E2756A351235DDC63A107_inline (AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31160,7 +31160,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnimatorStateInfo_get_speed
 		return L_0;
 	}
 }
-// Method Definition Index: 92485
+// Method Definition Index: 92551
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Animation_get_Duration_mAD8913DDF83D2AB664AC0D5CB6969520E0907A23_inline (Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31169,13 +31169,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Animation_get_Duration_mAD8
 		return L_0;
 	}
 }
-// Method Definition Index: 94333
+// Method Definition Index: 94399
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnClipAppliedDelegate_Invoke_m8957E878DE7A011865B96688D5DAD877EE320DBE_inline (OnClipAppliedDelegate_t4EF1D92C60348A18CD6EE001DAE048EF1ED81D0D* __this, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8* ___0_clip, int32_t ___1_layerIndex, float ___2_weight, float ___3_time, float ___4_lastTime, bool ___5_playsBackward, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Animation_tE6B0909256B56F6C8BBFC866C44905F63EA1DEE8*, int32_t, float, float, float, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_clip, ___1_layerIndex, ___2_weight, ___3_time, ___4_lastTime, ___5_playsBackward, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 105389
+// Method Definition Index: 106928
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnimatorStateInfo_get_fullPathHash_m583FA8FAAC28BF65A65166D100949833E515210F_inline (AnimatorStateInfo_t1F47379289C7CE7FD588FBC3BBD79A777243B6B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31183,19 +31183,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnimatorStateInfo_get_ful
 		return L_0;
 	}
 }
-// Method Definition Index: 94358
+// Method Definition Index: 94424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SkeletonPartsRendererDelegate_Invoke_m7AD864F803F016B84B96CB8F8ADE43AACD00D9DC_inline (SkeletonPartsRendererDelegate_t1EA4CC6DF834252E074B178B51E5358771FA3109* __this, SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5* ___0_skeletonPartsRenderer, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonPartsRenderer_tDEF45CFD0A00C68F5856FD86B58DD1A4081C31E5*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_skeletonPartsRenderer, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94435
+// Method Definition Index: 94501
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SkeletonRendererDelegate_Invoke_m1DFB18B29B96488A1CCA9CC58AA8D283DFAB7C05_inline (SkeletonRendererDelegate_t8DAF5E58107FFA0E1E02F3869D004088226BF4F7* __this, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* ___0_skeletonRenderer, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_skeletonRenderer, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94572
+// Method Definition Index: 94638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* MeshGenerator_get_SkeletonClipping_m78C1CB84B5064F190E54D4981F1D6D18336BF099_inline (MeshGenerator_t754492D79919D913B93BE05E83D270CEACAC392C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31204,7 +31204,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SkeletonClipping_t6FF9081EEB99C53
 		return L_0;
 	}
 }
-// Method Definition Index: 45020
+// Method Definition Index: 45046
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31218,7 +31218,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 45016
+// Method Definition Index: 45042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -31238,7 +31238,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Equality_m6F2E069
 		return (bool)((((float)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_8)), ((float)il2cpp_codegen_multiply(L_9, L_10))))) < ((float)(9.99999944E-11f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 45017
+// Method Definition Index: 45043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Inequality_mBEA93B5A0E954FEFB863DC61CB209119980EC713_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -31249,7 +31249,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2_op_Inequality_mBEA93
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 93460
+// Method Definition Index: 93526
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Skeleton_set_ScaleX_m07D3147D70FE2A979795A4F240CFF98D4C9AB9CB_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31260,7 +31260,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Skeleton_set_ScaleX_m07D3147
 		return;
 	}
 }
-// Method Definition Index: 93462
+// Method Definition Index: 93528
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Skeleton_set_ScaleY_m1FC455B365B1472CFAFBD55B2AC18FD8819FE99E_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31271,7 +31271,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Skeleton_set_ScaleY_m1FC455B
 		return;
 	}
 }
-// Method Definition Index: 44875
+// Method Definition Index: 44901
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31297,7 +31297,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 44911
+// Method Definition Index: 44937
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31310,7 +31310,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_2;
 	}
 }
-// Method Definition Index: 44888
+// Method Definition Index: 44914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_rotation, const RuntimeMethod* method) 
 {
 	{
@@ -31319,7 +31319,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 44903
+// Method Definition Index: 44929
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
 {
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
@@ -31398,19 +31398,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_64;
 	}
 }
-// Method Definition Index: 94431
+// Method Definition Index: 94497
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void InstructionDelegate_Invoke_m62BCAA5A5A44BED3368E534BEDEA4228B9ADF1BC_inline (InstructionDelegate_t751C3C0C3012ADBD85CD298FF1DCCDE3541B57B6* __this, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163* ___0_instruction, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, SkeletonRendererInstruction_t7EBEBDCF3450913487EE58F1C3F0A0E084A51163*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_instruction, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 94562
+// Method Definition Index: 94628
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MeshGeneratorDelegate_Invoke_m9445072BFEFA593C9DF5F013B7A195948E041DBD_inline (MeshGeneratorDelegate_t799773C2F6BEC0D47D27646DB0FBE22A28821E8B* __this, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A ___0_buffers, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, MeshGeneratorBuffers_t9715CB517AFE608442C94A09B8D5CAE45C24F30A, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_buffers, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 93439
+// Method Definition Index: 93505
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t832DB618999898C4507FEDF55884721C3E514B2C* Skeleton_get_Slots_mEBFE3A5C93C20238369B247EC6BF1C8FFD3AF1A5_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31419,7 +31419,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t832DB618999898C450
 		return L_0;
 	}
 }
-// Method Definition Index: 93679
+// Method Definition Index: 93745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SlotData_t0301519741B248AFC95ADFF4C882677A25D70548* Slot_get_Data_mCB340909248DFD34D44BC9719A34EB9030DA3D88_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31428,7 +31428,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SlotData_t0301519741B248AFC95ADFF
 		return L_0;
 	}
 }
-// Method Definition Index: 93709
+// Method Definition Index: 93775
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SlotData_get_Name_mEFD64D16B35A61D5EBFEDB21C36F82E158A47F54_inline (SlotData_t0301519741B248AFC95ADFF4C882677A25D70548* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31437,7 +31437,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SlotData_get_Name_mEFD6
 		return L_0;
 	}
 }
-// Method Definition Index: 45021
+// Method Definition Index: 45047
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31451,7 +31451,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 94161
+// Method Definition Index: 94227
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t0EB522A36CBFB73E1DB8B66A87752EA513361ACD* SkeletonGraphic_get_CustomMaterialOverride_m68537FE5E6C681916C4A48CE178617269A91B22E_inline (SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31460,7 +31460,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t0EB522A36CBFB73E1DB
 		return L_0;
 	}
 }
-// Method Definition Index: 94160
+// Method Definition Index: 94226
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t5BE8DFCD10ADA75C178B92A43A8FF7EE49D7E610* SkeletonGraphic_get_CustomTextureOverride_mD9841180F8F211E7D7CE4DDCA6151D6820DE3FF7_inline (SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31469,7 +31469,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t5BE8DFCD10ADA75C178
 		return L_0;
 	}
 }
-// Method Definition Index: 94383
+// Method Definition Index: 94449
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t48934936522AEB6F71D7681E71616505B5032D05* SkeletonRenderer_get_CustomSlotMaterials_m9126AA8FFB45AB7E4D56577699BBC69868F30D57_inline (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31478,7 +31478,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t48934936522AEB6F71D
 		return L_0;
 	}
 }
-// Method Definition Index: 94382
+// Method Definition Index: 94448
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t7B0F5D63DDA1E532530982C8043F0A132FF9745F* SkeletonRenderer_get_CustomMaterialOverride_m15F19644A865586E604AD928ED6DA25D7238DC1E_inline (SkeletonRenderer_t6D14A218C3A502F075DC4C4423EE2ACEBFEB620A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31487,7 +31487,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t7B0F5D63DDA1E532530
 		return L_0;
 	}
 }
-// Method Definition Index: 93459
+// Method Definition Index: 93525
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_ScaleX_mE232B30B8D60A1ECCAD49A101B0EA4A2C7A80FB4_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31496,7 +31496,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_ScaleX_mE232B3
 		return L_0;
 	}
 }
-// Method Definition Index: 45019
+// Method Definition Index: 45045
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31514,7 +31514,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 44874
+// Method Definition Index: 44900
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31540,7 +31540,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 45018
+// Method Definition Index: 45044
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -31557,7 +31557,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 93436
+// Method Definition Index: 93502
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SkeletonData_tB70775C0B4ED6E601C81959ECA4416D51DA72254* Skeleton_get_Data_m083DE01C365FDC8A48FF4CAAB85D12A33D90E16D_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31566,7 +31566,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SkeletonData_tB70775C0B4ED6E601C8
 		return L_0;
 	}
 }
-// Method Definition Index: 93582
+// Method Definition Index: 93648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Skin_t2CEC4C1FD2758B250F60FAAFFFFE9A3D3E54F481* SkeletonData_get_DefaultSkin_m43537BC74465E1E4F7FADF6090D9E0D8D7634695_inline (SkeletonData_tB70775C0B4ED6E601C81959ECA4416D51DA72254* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31575,7 +31575,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Skin_t2CEC4C1FD2758B250F60FAAFFFF
 		return L_0;
 	}
 }
-// Method Definition Index: 93708
+// Method Definition Index: 93774
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SlotData_get_Index_m1121CFC71E439C552906D3A9A6FF38A1B76748CC_inline (SlotData_t0301519741B248AFC95ADFF4C882677A25D70548* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31584,7 +31584,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SlotData_get_Index_m1121C
 		return L_0;
 	}
 }
-// Method Definition Index: 93654
+// Method Definition Index: 93720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Skin_get_Name_mDD647BAB12401E297E2FDC61945B56D9229F656A_inline (Skin_t2CEC4C1FD2758B250F60FAAFFFFE9A3D3E54F481* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31593,7 +31593,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Skin_get_Name_mDD647BAB
 		return L_0;
 	}
 }
-// Method Definition Index: 92898
+// Method Definition Index: 92964
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Attachment_get_Name_m3F6ED5BB3D0A221C137F0371ED65AD2815508D4B_inline (Attachment_t6F4F46616094804376EF5CA2056CE92CD2CBDE75* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31602,7 +31602,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Attachment_get_Name_m3F
 		return L_0;
 	}
 }
-// Method Definition Index: 44866
+// Method Definition Index: 44892
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31616,7 +31616,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 44902
+// Method Definition Index: 44928
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31630,7 +31630,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 44867
+// Method Definition Index: 44893
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31644,7 +31644,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 45013
+// Method Definition Index: 45039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -31663,7 +31663,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 93039
+// Method Definition Index: 93105
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* VertexAttachment_get_Vertices_mB5661F9B123FB5BEBA04853B24E72B54C6C61F14_inline (VertexAttachment_t62DFB61B99D73C4C8EDE1597706EC38F0D8ACF27* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31672,7 +31672,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB585701
 		return L_0;
 	}
 }
-// Method Definition Index: 44838
+// Method Definition Index: 44864
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -31685,7 +31685,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 43229
+// Method Definition Index: 43255
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31694,7 +31694,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_center_m891869DD5
 		return;
 	}
 }
-// Method Definition Index: 43242
+// Method Definition Index: 43268
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m1FCA57C58536ADB67B85A703470C6F5BFB837C2F_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31720,7 +31720,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m1FCA57C5
 		return;
 	}
 }
-// Method Definition Index: 43230
+// Method Definition Index: 43256
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31740,7 +31740,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 43231
+// Method Definition Index: 43257
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_size_m950CFB68CDD1BF409E770509A38B958E1AE68128_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31759,7 +31759,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_size_m950CFB68CDD
 		return;
 	}
 }
-// Method Definition Index: 94145
+// Method Definition Index: 94211
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SkeletonGraphic_get_MeshScale_m3F5F4AC731B258510AE0C5BE53EB8359C82C7F90_inline (SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31768,7 +31768,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SkeletonGraphic_get_MeshSca
 		return L_0;
 	}
 }
-// Method Definition Index: 94146
+// Method Definition Index: 94212
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 SkeletonGraphic_get_MeshOffset_m3488769D951770A80201B3A6635FFFEF01E0D8E7_inline (SkeletonGraphic_t16853919DC5368237A1FFFE440DFB70ABAFA2AF1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31777,13 +31777,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 94514
+// Method Definition Index: 94580
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SkeletonUtilityDelegate_Invoke_m721D1AB531E3D6195713B1FAEB54974217B87913_inline (SkeletonUtilityDelegate_tA7917FDB9162E48219AF21F12FA74AE0E30D8C9B* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 93441
+// Method Definition Index: 93507
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t701CF995239AEA9B1FACF4F4CD79DEC59EAAE82E* Skeleton_get_IkConstraints_m0970385B54055379B21BD6B23DCD060DCAF50813_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31792,7 +31792,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t701CF995239AEA9B1F
 		return L_0;
 	}
 }
-// Method Definition Index: 93264
+// Method Definition Index: 93330
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E675558888991F720C090467* IkConstraint_get_Target_mD678E589229345E173B1C0DBA479ED5D3CD170C3_inline (IkConstraint_t867B91BCF3A53FD32760F701E31D9529B1C4F1FC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31801,7 +31801,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E6755588889
 		return L_0;
 	}
 }
-// Method Definition Index: 93444
+// Method Definition Index: 93510
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t1E90C754AE49BD952696404668135EEB57F3EB03* Skeleton_get_TransformConstraints_mB3E6D67AE296835755B6EB8BCA7A5F4451C9184C_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31810,7 +31810,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t1E90C754AE49BD9526
 		return L_0;
 	}
 }
-// Method Definition Index: 93745
+// Method Definition Index: 93811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E675558888991F720C090467* TransformConstraint_get_Target_mBF6FE5BDD443900C2EB3B5AAE162C85664B55F1F_inline (TransformConstraint_tB986A7C993CB0C0B66830AD07FF6D565DB27F5DE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31819,7 +31819,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E6755588889
 		return L_0;
 	}
 }
-// Method Definition Index: 93053
+// Method Definition Index: 93119
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t734F3FFC62C3FB3580CB3758CC2C119B16BD1DDE* Bone_get_Children_m96493DEA01EE42E8A53395715CC22E9625AE20D4_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31828,7 +31828,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t734F3FFC62C3FB3580
 		return L_0;
 	}
 }
-// Method Definition Index: 93050
+// Method Definition Index: 93116
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoneData_t7C92ED1C7AD5AE21594C91B2AAD54DB983902D77* Bone_get_Data_m2ED59BBDEF706C92E1C367DC9340D779DB600B77_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31837,7 +31837,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoneData_t7C92ED1C7AD5AE21594C91B
 		return L_0;
 	}
 }
-// Method Definition Index: 93117
+// Method Definition Index: 93183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BoneData_get_Name_mFA817B4175AB778B999896D2482408B19FCD64DC_inline (BoneData_t7C92ED1C7AD5AE21594C91B2AAD54DB983902D77* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31846,7 +31846,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BoneData_get_Name_mFA81
 		return L_0;
 	}
 }
-// Method Definition Index: 93071
+// Method Definition Index: 93137
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AppliedRotation_mE3F82D70A6D44D9F14CAD461C591C3F94567C0D2_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31855,7 +31855,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AppliedRotation_mE
 		return L_0;
 	}
 }
-// Method Definition Index: 44912
+// Method Definition Index: 44938
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -31873,7 +31873,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 93055
+// Method Definition Index: 93121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_X_mEC9CB3AAE55AFA83AA82CE6E318405F310264A88_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31882,7 +31882,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_X_mEC9CB3AAE55AFA8
 		return L_0;
 	}
 }
-// Method Definition Index: 93057
+// Method Definition Index: 93123
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_Y_mF88B9D57D60E689706A2F1D898A0BEBFF9AA5B57_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31891,7 +31891,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_Y_mF88B9D57D60E689
 		return L_0;
 	}
 }
-// Method Definition Index: 93061
+// Method Definition Index: 93127
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_ScaleX_m540BC2AE2B5FAA143C70EEFCEF344B6D541343E0_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31900,7 +31900,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_ScaleX_m540BC2AE2B
 		return L_0;
 	}
 }
-// Method Definition Index: 93063
+// Method Definition Index: 93129
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_ScaleY_m11A424691956CB1EBE01031F6D1B311E21CA2A92_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31909,7 +31909,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_ScaleY_m11A4246919
 		return L_0;
 	}
 }
-// Method Definition Index: 93054
+// Method Definition Index: 93120
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Bone_get_Active_mC7A9C59029247A090AFCBD4CA28E8F5CDFAFF4FB_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31918,7 +31918,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Bone_get_Active_mC7A9C590292
 		return L_0;
 	}
 }
-// Method Definition Index: 94488
+// Method Definition Index: 94554
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SkeletonUtility_get_PositionScale_m731F77729DB16273B34EFF38475907B8D04EACB5_inline (SkeletonUtility_tD964D26EF3449A9DFD8B208915B9CB11B1028E37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31927,7 +31927,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SkeletonUtility_get_Positio
 		return L_0;
 	}
 }
-// Method Definition Index: 44961
+// Method Definition Index: 44987
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	{
@@ -31946,7 +31946,7 @@ IL_000e:
 		return (1.0f);
 	}
 }
-// Method Definition Index: 93135
+// Method Definition Index: 93201
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneData_get_Inherit_mFE8F74C733BBA246CC580499AB516E3D5D27287B_inline (BoneData_t7C92ED1C7AD5AE21594C91B2AAD54DB983902D77* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31955,7 +31955,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneData_get_Inherit_mFE8
 		return L_0;
 	}
 }
-// Method Definition Index: 93059
+// Method Definition Index: 93125
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_Rotation_m6CE4F553C65C091D012FB16F08375D2503670087_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31964,7 +31964,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_Rotation_m6CE4F553
 		return L_0;
 	}
 }
-// Method Definition Index: 93073
+// Method Definition Index: 93139
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AX_mC5161892D5B7A4FDAF3243FDE1EAAD224B3DF9BE_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31973,7 +31973,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AX_mC5161892D5B7A4
 		return L_0;
 	}
 }
-// Method Definition Index: 93075
+// Method Definition Index: 93141
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AY_mCBA6624A75AAE81B48BE497A3D1973803220650E_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31982,7 +31982,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AY_mCBA6624A75AAE8
 		return L_0;
 	}
 }
-// Method Definition Index: 93077
+// Method Definition Index: 93143
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AScaleX_m8215F427986F1201E24E74A5E34CE31E4594E21D_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31991,7 +31991,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AScaleX_m8215F4279
 		return L_0;
 	}
 }
-// Method Definition Index: 93079
+// Method Definition Index: 93145
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AScaleY_m74B6F771863E7C4EEBFF8A68FA3FFA90890A7EE2_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32000,7 +32000,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Bone_get_AScaleY_m74B6F7718
 		return L_0;
 	}
 }
-// Method Definition Index: 44879
+// Method Definition Index: 44905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -32023,7 +32023,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 44965
+// Method Definition Index: 44991
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	{
@@ -32036,7 +32036,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
 	}
 }
-// Method Definition Index: 93056
+// Method Definition Index: 93122
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_X_m4A643D9A72A10C964E507E98F7321FC074C3B213_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32047,7 +32047,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_X_m4A643D9A72A10C96
 		return;
 	}
 }
-// Method Definition Index: 93058
+// Method Definition Index: 93124
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_Y_m5B63469F4E472827B5F5A64533C32FF60E302910_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32058,7 +32058,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_Y_m5B63469F4E472827
 		return;
 	}
 }
-// Method Definition Index: 44967
+// Method Definition Index: 44993
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_LerpAngle_m0653422E15193C2E4A4E5AF05236B6315C789C23_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -32089,7 +32089,7 @@ IL_001e:
 		return ((float)il2cpp_codegen_add(L_5, ((float)il2cpp_codegen_multiply(L_6, L_8))));
 	}
 }
-// Method Definition Index: 93060
+// Method Definition Index: 93126
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_Rotation_m407851D1668FD4ECE02455B3DC630D058353D2D7_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32100,7 +32100,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_Rotation_m407851D16
 		return;
 	}
 }
-// Method Definition Index: 93072
+// Method Definition Index: 93138
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_AppliedRotation_mCC5522C563DBD6592BC69662D761C5DE3C0B4782_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32111,7 +32111,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_AppliedRotation_mCC
 		return;
 	}
 }
-// Method Definition Index: 93062
+// Method Definition Index: 93128
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_ScaleX_mDB1EDE1DA60C6FCE80571E377B43D186B05D5246_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32122,7 +32122,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_ScaleX_mDB1EDE1DA60
 		return;
 	}
 }
-// Method Definition Index: 93064
+// Method Definition Index: 93130
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_ScaleY_m7A6062C37C2B2C8A14EFA6EE764F4D7BF9AC7480_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32133,7 +32133,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bone_set_ScaleY_m7A6062C37C2
 		return;
 	}
 }
-// Method Definition Index: 44868
+// Method Definition Index: 44894
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -32147,7 +32147,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 44899
+// Method Definition Index: 44925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) 
 {
 	{
@@ -32156,7 +32156,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 93051
+// Method Definition Index: 93117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* Bone_get_Skeleton_mC6916AE48BC59BDA3E8AE85EC25191B9A2AAF813_inline (Bone_tC5BB616A04722279E675558888991F720C090467* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32165,7 +32165,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Skeleton_t6D24E966A8D69348CB28690
 		return L_0;
 	}
 }
-// Method Definition Index: 93440
+// Method Definition Index: 93506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t832DB618999898C4507FEDF55884721C3E514B2C* Skeleton_get_DrawOrder_mA89640FCE8F1F998F81846A80DBB6A41EB7BC2A2_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32174,7 +32174,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_t832DB618999898C450
 		return L_0;
 	}
 }
-// Method Definition Index: 93680
+// Method Definition Index: 93746
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E675558888991F720C090467* Slot_get_Bone_mFEF8A1FFFB05952323119E4EFB990971EDA9F282_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32183,7 +32183,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Bone_tC5BB616A04722279E6755588889
 		return L_0;
 	}
 }
-// Method Definition Index: 93688
+// Method Definition Index: 93754
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_A_m1FB5C342FD9FB97FE5EC82B55397C35C99D49272_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32192,7 +32192,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_A_m1FB5C342FD9FB97
 		return L_0;
 	}
 }
-// Method Definition Index: 93729
+// Method Definition Index: 93795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SlotData_get_BlendMode_mD941BFBAC4358DADF593F4981D9F3C488E4FDC40_inline (SlotData_t0301519741B248AFC95ADFF4C882677A25D70548* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32201,7 +32201,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SlotData_get_BlendMode_mD
 		return L_0;
 	}
 }
-// Method Definition Index: 93700
+// Method Definition Index: 93766
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Attachment_t6F4F46616094804376EF5CA2056CE92CD2CBDE75* Slot_get_Attachment_mB2A78D5EFCC62623B18457E8B38E6A6DB402F4C2_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32210,7 +32210,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Attachment_t6F4F46616094804376EF5
 		return L_0;
 	}
 }
-// Method Definition Index: 93016
+// Method Definition Index: 93082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sequence_tF25EB0E80ED0572E57D242CCC431CFB35A5A54D4* RegionAttachment_get_Sequence_m3FDEAD35809A30453E60B935863FBF7AD347C1A8_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32219,7 +32219,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sequence_tF25EB0E80ED0572E57D242C
 		return L_0;
 	}
 }
-// Method Definition Index: 93012
+// Method Definition Index: 93078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegion_t3AEDB0F0A86A1729EF73677E1D9415ABA2BEC236* RegionAttachment_get_Region_mD9F33109048C092B66E30936E69F6C6D73B16B5A_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32228,7 +32228,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegion_t3AEDB0F0A86A1729EF
 		return L_0;
 	}
 }
-// Method Definition Index: 92952
+// Method Definition Index: 93018
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sequence_tF25EB0E80ED0572E57D242CCC431CFB35A5A54D4* MeshAttachment_get_Sequence_mC020D82667F079C02932AD071CBD3AD9696F69C4_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32237,7 +32237,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sequence_tF25EB0E80ED0572E57D242C
 		return L_0;
 	}
 }
-// Method Definition Index: 92932
+// Method Definition Index: 92998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegion_t3AEDB0F0A86A1729EF73677E1D9415ABA2BEC236* MeshAttachment_get_Region_mF9F8B09A09F647F5F0922988AD1BD64A8B98233C_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32246,7 +32246,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextureRegion_t3AEDB0F0A86A1729EF
 		return L_0;
 	}
 }
-// Method Definition Index: 93041
+// Method Definition Index: 93107
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t VertexAttachment_get_WorldVerticesLength_m18500A21BFC7C7DB4E81B4AC345345F1122B5D44_inline (VertexAttachment_t62DFB61B99D73C4C8EDE1597706EC38F0D8ACF27* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32255,7 +32255,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t VertexAttachment_get_Worl
 		return L_0;
 	}
 }
-// Method Definition Index: 92940
+// Method Definition Index: 93006
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* MeshAttachment_get_Triangles_m8DB2D2F80AEFA0128D4D9111052AAF8B7F4AEC49_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32264,7 +32264,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF31
 		return L_0;
 	}
 }
-// Method Definition Index: 92912
+// Method Definition Index: 92978
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SlotData_t0301519741B248AFC95ADFF4C882677A25D70548* ClippingAttachment_get_EndSlot_m2C67F6526A4FA3635EFB4B4441F6D2BF17CD6418_inline (ClippingAttachment_t4A8DCF410382867BEE0C6101A4C99444491F5205* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32273,7 +32273,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SlotData_t0301519741B248AFC95ADFF
 		return L_0;
 	}
 }
-// Method Definition Index: 93453
+// Method Definition Index: 93519
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_A_m227FF903C89CC109C815B007E933246C39EFAD1C_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32282,7 +32282,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_A_m227FF903C89
 		return L_0;
 	}
 }
-// Method Definition Index: 93447
+// Method Definition Index: 93513
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_R_m957C55591D3D8C9A1F0A5C59D019EC2E71F069D2_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32291,7 +32291,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_R_m957C55591D3
 		return L_0;
 	}
 }
-// Method Definition Index: 93449
+// Method Definition Index: 93515
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_G_m7C34E91BB1A6E7B390DB23151F896A99652F3CC6_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32300,7 +32300,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_G_m7C34E91BB1A
 		return L_0;
 	}
 }
-// Method Definition Index: 93451
+// Method Definition Index: 93517
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_B_mB0A93D0B45200CAA6E8240A7A9ADA53D262CB7BE_inline (Skeleton_t6D24E966A8D69348CB28690C5EF254275266F3E3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32309,7 +32309,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Skeleton_get_B_mB0A93D0B452
 		return L_0;
 	}
 }
-// Method Definition Index: 93015
+// Method Definition Index: 93081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* RegionAttachment_get_UVs_m26B70213531DB777E8F374C3DE68DF782B93806E_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32318,7 +32318,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB585701
 		return L_0;
 	}
 }
-// Method Definition Index: 93002
+// Method Definition Index: 93068
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_R_m7445C818B40C2A8EE25F0E322449C7D36110DFA6_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32327,7 +32327,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_R_m744
 		return L_0;
 	}
 }
-// Method Definition Index: 93004
+// Method Definition Index: 93070
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_G_m2CCFE953B4C43C41AABDF2C4F6A43EE21B056D4D_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32336,7 +32336,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_G_m2CC
 		return L_0;
 	}
 }
-// Method Definition Index: 93006
+// Method Definition Index: 93072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_B_mA934F931230C6AAB6FFAD0D5A90D7522C5C74009_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32345,7 +32345,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_B_mA93
 		return L_0;
 	}
 }
-// Method Definition Index: 93008
+// Method Definition Index: 93074
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_A_m05117209BC3B9AA2B58D597A97C07B3EDBE331A5_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32354,7 +32354,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float RegionAttachment_get_A_m051
 		return L_0;
 	}
 }
-// Method Definition Index: 92938
+// Method Definition Index: 93004
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* MeshAttachment_get_UVs_m65FF5E5C7CA229F1083289CD7906DB5BB97B7880_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32363,7 +32363,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB585701
 		return L_0;
 	}
 }
-// Method Definition Index: 92942
+// Method Definition Index: 93008
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_R_mC6D8DA19828398596A6AB5A93D9CC7FD38E7F659_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32372,7 +32372,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_R_mC6D8D
 		return L_0;
 	}
 }
-// Method Definition Index: 92944
+// Method Definition Index: 93010
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_G_m9DED61D7E52E18C44074B184E3AC115712DDF37B_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32381,7 +32381,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_G_m9DED6
 		return L_0;
 	}
 }
-// Method Definition Index: 92946
+// Method Definition Index: 93012
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_B_m4D3207F0138F1FA9B3109DDC1CB439260F03DEB7_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32390,7 +32390,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_B_m4D320
 		return L_0;
 	}
 }
-// Method Definition Index: 92948
+// Method Definition Index: 93014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_A_m699B94DB8923F85FC6FA6EDDBF1BF6CCF5C39946_inline (MeshAttachment_tF028A69E7B210860B51C439B9196EE352B26AF7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32399,7 +32399,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MeshAttachment_get_A_m699B9
 		return L_0;
 	}
 }
-// Method Definition Index: 93682
+// Method Definition Index: 93748
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_R_m32B8F1985A30590340042C156F1681D82ECAEE5C_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32408,7 +32408,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_R_m32B8F1985A30590
 		return L_0;
 	}
 }
-// Method Definition Index: 93684
+// Method Definition Index: 93750
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_G_m80B6DD9DEB62F4EFEE501C2E34D7E3016F62BF5E_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32417,7 +32417,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_G_m80B6DD9DEB62F4E
 		return L_0;
 	}
 }
-// Method Definition Index: 93686
+// Method Definition Index: 93752
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_B_m4463970E3F74E12ED29B819D5C1332AE328D730E_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32426,7 +32426,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_B_m4463970E3F74E12
 		return L_0;
 	}
 }
-// Method Definition Index: 93564
+// Method Definition Index: 93630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tDD3820FCA0A1AA9D314E2E1FCE0A16BE3CE5E80A* SkeletonClipping_get_ClippedVertices_mF472B48D45BFE5B68934E109767098998AE27041_inline (SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32435,7 +32435,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tDD3820FCA0A1AA9D31
 		return L_0;
 	}
 }
-// Method Definition Index: 93565
+// Method Definition Index: 93631
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tA74F78C5C26C3019503E84FA8D33FF1A952A7800* SkeletonClipping_get_ClippedTriangles_m19A0A245C7AAF40D38BB57567C5FC87168F1ECFA_inline (SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32444,7 +32444,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tA74F78C5C26C301950
 		return L_0;
 	}
 }
-// Method Definition Index: 93566
+// Method Definition Index: 93632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tDD3820FCA0A1AA9D314E2E1FCE0A16BE3CE5E80A* SkeletonClipping_get_ClippedUVs_m796E535BB4CC346BBC26E57071C75248A3734333_inline (SkeletonClipping_t6FF9081EEB99C53F3F236677EEA409C0A05BFE2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32453,7 +32453,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tDD3820FCA0A1AA9D31
 		return L_0;
 	}
 }
-// Method Definition Index: 93691
+// Method Definition Index: 93757
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_R2_mFFF8E092B186942D9EB7B6513511093FB5C07E65_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32462,7 +32462,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_R2_mFFF8E092B18694
 		return L_0;
 	}
 }
-// Method Definition Index: 93693
+// Method Definition Index: 93759
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_G2_m72AB1BBEA9E769AD1FC36FC760751D73B9037843_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32471,7 +32471,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_G2_m72AB1BBEA9E769
 		return L_0;
 	}
 }
-// Method Definition Index: 93695
+// Method Definition Index: 93761
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_B2_mB4BEF912A63EC95AE4EAAB70E686FE198A769B0B_inline (Slot_tC4088BCC7895CF9579A4793C8E42AC122BE5D4F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32480,7 +32480,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Slot_get_B2_mB4BEF912A63EC9
 		return L_0;
 	}
 }
-// Method Definition Index: 44877
+// Method Definition Index: 44903
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -32503,7 +32503,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 44839
+// Method Definition Index: 44865
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m5F87930F9B0828E5652E2D9D01ED907C01122C86_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -32515,7 +32515,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m5F87930F9B082
 		return;
 	}
 }
-// Method Definition Index: 45008
+// Method Definition Index: 45034
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -32536,7 +32536,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 2434
+// Method Definition Index: 2442
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsInfinity_m8D101DE5C104130734F6DCA3E6E86345B064E4AD_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	{
@@ -32546,7 +32546,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsInfinity_m8D101DE5C
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) == ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
-// Method Definition Index: 43233
+// Method Definition Index: 43259
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_extents_m09496358547B86A93EFE7BE6371E7A6FE937C46F_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -32555,7 +32555,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_extents_m09496358
 		return;
 	}
 }
-// Method Definition Index: 44987
+// Method Definition Index: 45013
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -32566,7 +32566,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 44869
+// Method Definition Index: 44895
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_back_mCA5A84170E8DE5CE38C0551B4CCAD647BF215E57_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -32580,7 +32580,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 93014
+// Method Definition Index: 93080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* RegionAttachment_get_Offset_m2353B98B32E89BE95B8DDCE9F6B37E24628CF8D7_inline (RegionAttachment_t1652782BFD9A58A45E7FDDDD62F151C19E36F80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32589,7 +32589,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB585701
 		return L_0;
 	}
 }
-// Method Definition Index: 44693
+// Method Definition Index: 44719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -32604,7 +32604,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 44726
+// Method Definition Index: 44752
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B V_0;
@@ -32643,7 +32643,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 		return L_16;
 	}
 }
-// Method Definition Index: 93037
+// Method Definition Index: 93103
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* VertexAttachment_get_Bones_m22C6003E3CE1F95FF21B2D5C8553460ADD059D81_inline (VertexAttachment_t62DFB61B99D73C4C8EDE1597706EC38F0D8ACF27* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32652,7 +32652,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF31
 		return L_0;
 	}
 }
-// Method Definition Index: 93578
+// Method Definition Index: 93644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tD9E8F9F764BBAD1C9B6D732E8BC1CF67650357DE* SkeletonData_get_Bones_m46C0AB3D18F68B66F2E76AED746F88C3DC2D1018_inline (SkeletonData_tB70775C0B4ED6E601C81959ECA4416D51DA72254* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32661,7 +32661,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExposedList_1_tD9E8F9F764BBAD1C9B
 		return L_0;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32691,7 +32691,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 93254
+// Method Definition Index: 93320
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m498B7803B408E95A6D75A8E951E008D9ABED33DD_gshared_inline (Enumerator_t739C86133C966CD494DA3E584097A6CF08A5F453* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32700,7 +32700,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32708,7 +32708,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -32746,7 +32746,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m43BD26D94946D6415B229283BCB04E7B812BF016_gshared_inline (List_1_t56EDE3B12B8F9DB1D7D9A1750D981702FECA2331* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32766,7 +32766,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mFEAC90B0A664505AEB9B88E0DC0C65215598259F_gshared_inline (List_1_t56EDE3B12B8F9DB1D7D9A1750D981702FECA2331* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32774,7 +32774,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mFEAC90B
 		return L_0;
 	}
 }
-// Method Definition Index: 11372
+// Method Definition Index: 11395
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32788,7 +32788,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Func_2_Invoke_m2014423FB900F
 	typedef bool (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA020F5DC32002D2B49681B9A9B89FDDAE89B02CE_gshared_inline (List_1_t9EE7608557D85B436337C4557E5BD0C41347E81E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32796,7 +32796,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA020F5D
 		return L_0;
 	}
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m826916E7409D4B2F2FD2A146DDB42F0F37AB20DE_gshared_inline (List_1_t67D41494EB5C5F9ACB4E83D26FC44610EF60AD34* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32804,7 +32804,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m826916E
 		return L_0;
 	}
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m749AF3D16B42633A710EA74C713DC84AB43552C2_gshared_inline (List_1_tE446475D799E55603962C3CFB5A832F8D0615F5B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32812,7 +32812,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m749AF3D
 		return L_0;
 	}
 }
-// Method Definition Index: 11309
+// Method Definition Index: 11332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m41D4D1E42BDCDC15FD142D0F32FF6EE2A6D5C0D3_gshared_inline (List_1_t0020DC89CE0604B60264C9D7951E7EEC169C178B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32820,7 +32820,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m41D4D1E
 		return L_0;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m455780C5A45049F9BDC25EAD3BA10A681D16385D_gshared_inline (List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32840,7 +32840,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m79E50C4F592B1703F4B76A8BE7B4855515460CA1_gshared_inline (List_1_t77B94703E05C519A9010DD0614F757F974E1CD8B* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_item, const RuntimeMethod* method) 
 {
 	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* V_0 = NULL;
@@ -32878,7 +32878,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m4F04D407852735E68667980C26DA866BAE103B37_gshared_inline (List_1_t8F3790B7F8C471B3A1336522C7415FB0AC36D47B* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32898,7 +32898,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mB5FDF069171C4CB1778BFAC3B9015A22EA7DFBCD_gshared_inline (List_1_t8F3790B7F8C471B3A1336522C7415FB0AC36D47B* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_item, const RuntimeMethod* method) 
 {
 	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* V_0 = NULL;
@@ -32936,7 +32936,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mFDB80CB6324618F5E9CB3D1560F68450443E32E0_gshared_inline (List_1_t3517D52AE25CA3B19051E691E9C06ED03A3AB9B8* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32956,7 +32956,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11320
+// Method Definition Index: 11343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m12EA472BE606F0FD31EFAED0313D13E7FDB9819E_gshared_inline (List_1_t3517D52AE25CA3B19051E691E9C06ED03A3AB9B8* __this, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___0_item, const RuntimeMethod* method) 
 {
 	Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* V_0 = NULL;
@@ -32994,7 +32994,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11328
+// Method Definition Index: 11351
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mF6795DE5F49C1D0B91D6A0955F448B22970D67A9_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -33014,7 +33014,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 43234
+// Method Definition Index: 43260
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -33040,7 +33040,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 44863
+// Method Definition Index: 44889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Min_m8E66B8A553166603505B72F5011ED9E0A2CB1413_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -33072,7 +33072,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 43236
+// Method Definition Index: 43262
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -33098,7 +33098,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 44865
+// Method Definition Index: 44891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Max_m60E53C4131016B84E7E592A8D950DADA96F526EC_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -33130,7 +33130,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 43241
+// Method Definition Index: 43267
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_SetMinMax_m42AF5C7723187A09BACEB4AF46292F8BDEFFDE56_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_min, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_max, const RuntimeMethod* method) 
 {
 	{
@@ -33173,7 +33173,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_SetMinMax_m42AF5C7723
 		return;
 	}
 }
-// Method Definition Index: 44964
+// Method Definition Index: 44990
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -33205,7 +33205,7 @@ IL_0018:
 		return (0.0f);
 	}
 }
-// Method Definition Index: 44972
+// Method Definition Index: 44998
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA_inline (float ___0_t, float ___1_length, const RuntimeMethod* method) 
 {
 	{
@@ -33221,7 +33221,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Repeat_m6F1560A163481
 		return L_6;
 	}
 }
-// Method Definition Index: 1037
+// Method Definition Index: 1038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -33229,7 +33229,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt3
 		return L_0;
 	}
 }
-// Method Definition Index: 44946
+// Method Definition Index: 44972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -33251,7 +33251,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 44948
+// Method Definition Index: 44974
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -33273,7 +33273,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 44962
+// Method Definition Index: 44988
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	{

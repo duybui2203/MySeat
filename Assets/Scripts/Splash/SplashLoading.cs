@@ -27,9 +27,7 @@ public class SplashLoading : MonoBehaviour
         if (clearDataOnLaunch)
         {
             GameDataManager.ResetData();
-            // Tặng ngay 20 xu làm vốn khởi nghiệp cho người chơi mới
-            GameDataManager.TotalCoins = 20;
-            Debug.Log("[Splash] Đã xóa sạch Data game (Tặng 20 xu khởi nghiệp)");
+            Debug.Log("[Splash] Đã xóa sạch Data game (Bắt đầu với 0 xu)");
         }
 
         // Đảm bảo thanh bắt đầu từ 0

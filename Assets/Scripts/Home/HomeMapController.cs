@@ -98,7 +98,7 @@ public class HomeMapController : MonoBehaviour
         
         // TỰ ĐỘNG ĐO CHIỀU CAO THỰC TẾ (Không fix cứng số 238 nữa vì kích thước Prefab thực tế là 195)
         float seatHeight = seatPrefab.GetComponent<RectTransform>().rect.height + spacing; 
-        
+
         int bleedCount = 2; 
         float peekAmount = seatHeight / 2f; 
         float hiddenPadding = (bleedCount * seatHeight) + peekAmount;
@@ -165,11 +165,19 @@ public class HomeMapController : MonoBehaviour
         // 1. Chờ người chơi định hình màn hình 0.5 giây
         yield return new WaitForSeconds(0.5f);
 
-        // 2. Bắn 10 đồng tiền (tượng trưng cho 20 xu thưởng) từ Ghế 1 bay lên TopBar
-        // Tối ưu RAM/CPU: Chỉ đẻ 10 đồng, mỗi đồng gánh giá trị 2 xu
-        int rewardAmount = 20; 
-        int coinsToSpawn = 10;
-        int coinValue = rewardAmount / coinsToSpawn; // Mỗi đồng = 2 xu
+        // 2. Bắn tiền từ Ghế bay lên TopBar
+        // Đọc số tiền thưởng thực tế đã được WinPanelController ghi lại
+        int rewardAmount = GameDataManager.PendingCoinReward;
+        if (rewardAmount <= 0) rewardAmount = GameDataManager.RemoteLevelRewardCoin; // Fallback an toàn
+
+        // Xóa nợ để lần sau không bị cộng dồn
+        GameDataManager.PendingCoinReward = 0;
+
+        // Số xu đẻ ra bằng đúng số tiền thưởng (nếu = 10 thì đẻ 10, = 20 thì đẻ 20)
+        // Nhưng tối đa chỉ đẻ 30 xu để chống lag/treo máy nếu chỉnh Remote Config lên 1000 vàng
+        int coinsToSpawn = Mathf.Min(rewardAmount, 30); 
+        int coinValue = (coinsToSpawn > 0) ? (rewardAmount / coinsToSpawn) : 0; 
+        
         int coinsArrived = 0;
         
         // Tọa độ xuất phát là cái ghế dưới cùng (index 0)

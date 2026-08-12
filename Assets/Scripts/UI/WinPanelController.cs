@@ -1,8 +1,43 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+using TMPro;
 
 public class WinPanelController : MonoBehaviour
 {
+    [Header("UI References")]
+    public Button x2RewardBtn;
+    public TextMeshProUGUI continueCoinText; // Gắn cục countCoint của nút Continue vào đây
+    public TextMeshProUGUI x2RewardCoinText; // Gắn cục countCoint của nút Reward vào đây
+
+    private void OnEnable()
+    {
+        // Kiểm tra xem nút X2 có nên được hiển thị/bấm được hay không
+        if (x2RewardBtn != null)
+        {
+            // Điều kiện để được bấm: Remote Config cho phép hiển thị quảng cáo (IsRemoteAdsEnabled == true)
+            // VÀ AdManager phải có sẵn 1 cái video Reward đang sẵn sàng để chiếu.
+            bool canShowAd = GameDataManager.IsRemoteAdsEnabled && 
+                             AdManager.Instance != null && 
+                             AdManager.Instance.IsRewardedAdReady();
+            
+            // Hàm này tự động làm mờ nút (xám đi) và vô hiệu hóa các cú bấm (ko phản hồi) nếu false
+            x2RewardBtn.interactable = canShowAd;
+        }
+
+        // Cập nhật số tiền hiển thị trên 2 nút dựa trên Remote Config
+        int baseReward = GameDataManager.RemoteLevelRewardCoin;
+        
+        if (continueCoinText != null)
+        {
+            continueCoinText.text = "+" + baseReward.ToString();
+        }
+
+        if (x2RewardCoinText != null)
+        {
+            x2RewardCoinText.text = "+" + (baseReward * 2).ToString();
+        }
+    }
     // Hàm này sẽ được gán vào sự kiện OnClick() của Nút Continue
     public void OnContinueClicked()
     {

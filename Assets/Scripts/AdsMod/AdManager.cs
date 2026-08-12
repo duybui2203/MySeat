@@ -34,6 +34,7 @@ public class AdManager : MonoBehaviour
     private DateTime _appOpenExpireTime;
     public bool isFirstLoad = true;
     public bool isShowingAppOpenAd = false;
+    public static bool isShowingFullScreenAd = false; // Cờ theo dõi xem có đang bật Ads to không
     private DateTime _lastAdCloseTime = DateTime.MinValue; // Chống bật Open Ad liên tục
 
     public bool IsAppOpenAdAvailable
@@ -96,8 +97,12 @@ public class AdManager : MonoBehaviour
 
 
         // TRICK TRÁNH GIẬT UI: Dùng lại chiều cao của Banner lần trước lưu trong bộ nhớ
-        // để đẩy UI lên NGAY LẬP TỨC tạo khoảng trống, trong lúc chờ mạng load Banner về.
-        float savedHeight = PlayerPrefs.GetFloat("SavedBannerHeight", 0f);
+        // Nếu là lần đầu mở game (chưa có lưu), lấy mặc định 50dp quy ra pixel của máy hiện tại.
+        float defaultDpi = Screen.dpi == 0 ? 160f : Screen.dpi;
+        float defaultHeightPixels = 50f * (defaultDpi / 160f);
+        
+        float savedHeight = PlayerPrefs.GetFloat("SavedBannerHeight", defaultHeightPixels);
+        
         if (savedHeight > 0)
         {
             OnBannerLoadedEvent?.Invoke(savedHeight);
@@ -182,6 +187,7 @@ public class AdManager : MonoBehaviour
             _interstitialAd.OnAdFullScreenContentClosed += () => 
             {
                 Debug.Log("[AdManager] ✖️ Đã đóng Interstitial Ad. Đang load lại cái mới...");
+                isShowingFullScreenAd = false;
                 _lastAdCloseTime = DateTime.Now;
                 _onInterstitialClosed?.Invoke();
                 _onInterstitialClosed = null;
@@ -204,6 +210,7 @@ public class AdManager : MonoBehaviour
         if (_interstitialAd != null && _interstitialAd.CanShowAd())
         {
             Debug.Log("[AdManager] 🚀 Bắn Interstitial Ad lên màn hình!");
+            isShowingFullScreenAd = true;
             _onInterstitialClosed = onClosed;
             _interstitialAd.Show();
         }
@@ -239,6 +246,7 @@ public class AdManager : MonoBehaviour
             _rewardedAd.OnAdFullScreenContentClosed += () => 
             {
                 Debug.Log("[AdManager] ✖️ Đã đóng Rewarded Ad. Đang load lại cái mới...");
+                isShowingFullScreenAd = false;
                 _lastAdCloseTime = DateTime.Now;
                 _onRewardedClosed?.Invoke();
                 _onRewardedClosed = null;
@@ -249,16 +257,21 @@ public class AdManager : MonoBehaviour
 
     private Action _onRewardedClosed;
 
+    public bool IsRewardedAdReady()
+    {
+        return _rewardedAd != null && _rewardedAd.CanShowAd();
+    }
+
     public void ShowRewardedAd(Action onSuccess, Action onClosed = null)
     {
         if (_rewardedAd != null && _rewardedAd.CanShowAd())
         {
             Debug.Log("[AdManager] 🚀 Bắn Rewarded Ad lên màn hình!");
+            isShowingFullScreenAd = true;
             _onRewardedClosed = onClosed;
             _rewardedAd.Show((Reward reward) =>
             {
-                Debug.Log("[AdManager] 🎁 Người chơi xem xong nhận phần thưởng!");
-                // Người chơi xem xong video, gọi Action trả thưởng
+                Debug.Log("[AdManager] 🎁 Đã nhận được thưởng từ Rewarded Ad!");
                 onSuccess?.Invoke();
             });
         }
@@ -330,16 +343,27 @@ public class AdManager : MonoBehaviour
     {
         if (!paused) // Khi quay lại game
         {
-            // TRÁNH LỖI NGỚ NGẨN CỦA UNITY: Khi tắt 1 quảng cáo bất kỳ (Full/Reward/Open), 
-            // game sẽ tự động Unpause, nếu không chặn lại thì Open Ad sẽ nhảy ra liên tục!
-            // Giải pháp: Chờ ít nhất 2 giây sau khi tắt quảng cáo cũ thì mới cho phép bật Open Ad.
-            if ((DateTime.Now - _lastAdCloseTime).TotalSeconds < 2) 
+            // TÌNH HUỐNG 1: Unity tỉnh dậy TRƯỚC KHI AdMob kịp báo sự kiện Close
+            if (isShowingFullScreenAd)
             {
-                Debug.Log("[AdManager] Vừa mới tắt quảng cáo khác xong, bỏ qua không bật Open Ad nữa!");
+                Debug.Log("[AdManager] Vừa quay lại từ Full/Reward Ad (Biến cờ). Bỏ qua Open Ad.");
+                isShowingFullScreenAd = false; 
+                _lastAdCloseTime = DateTime.Now; // Chốt lại thời gian cho an toàn
                 return;
             }
 
+            // TÌNH HUỐNG 2: AdMob báo Close TRƯỚC, sau đó Unity mới tỉnh dậy
+            if ((DateTime.Now - _lastAdCloseTime).TotalSeconds < 5) 
+            {
+                Debug.Log("[AdManager] Vừa mới tắt quảng cáo khác xong (Time check), bỏ qua Open Ad!");
+                return;
+            }
+
+#if !UNITY_EDITOR
             ShowAppOpenAd();
+#else
+            Debug.Log("[AdManager] Bỏ qua App Open Ad khi Unpause trong Editor để tránh phiền phức.");
+#endif
         }
     }
 }

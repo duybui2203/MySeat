@@ -13,7 +13,7 @@ public class BannerPaddingAdapter : MonoBehaviour
     public RectAdjustMode adjustMode = RectAdjustMode.MovePosition;
 
     [Tooltip("Hệ số nhân chiều cao (Ví dụ: 0.7 nghĩa là đẩy lên 70% chiều cao gốc của Banner).")]
-    public float heightMultiplier = 0.7f;
+    public float heightMultiplier = 0.5f;
 
     [Tooltip("Điều chỉnh khoảng cách cộng thêm/trừ đi (pixel).")]
     public float heightOffset = 0f;
